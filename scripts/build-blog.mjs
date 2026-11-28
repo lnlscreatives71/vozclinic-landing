@@ -311,6 +311,8 @@ ${hero}
 ${main}
   </main>
 ${footer}
+  <!-- WhatsApp chat widget (VoidFix) -->
+  <script src="https://wa.voidfix.com/widget.js" data-widget-id="b43e0e83-6aee-4878-b9c3-85eabf13fe2f"></script>
 </body>
 </html>
 `;
