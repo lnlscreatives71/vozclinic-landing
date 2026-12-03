@@ -123,7 +123,7 @@ Stop picking a channel. Cover your patients. [Book a demo with Mateo →](/book-
         {
           "@type": "Question",
           "name": "Can one AI voice agent handle WhatsApp, phone calls, and my website?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Yes. VozClinic's agent, Sofia, answers on WhatsApp, picks up phone calls, and books through a widget embedded on your website, and can also run on Telegram and SMS. It is one agent across every channel, so a patient gets the same fast, correct answer whether they messaged, called, or clicked."}
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. VozClinic's agent, Sofía, answers on WhatsApp, picks up phone calls, and books through a widget embedded on your website, and can also run on Telegram and SMS. It is one agent across every channel, so a patient gets the same fast, correct answer whether they messaged, called, or clicked."}
         },
         {
           "@type": "Question",
