@@ -329,6 +329,7 @@ function pickPlan(id){planId=id;buildPlans();calc();}
 function setLang(l){
   lang=l;
   document.documentElement.lang=l;
+  $('ctaBtn').href=l==='en'?'https://www.vozclinic.com/book-demo/':'https://www.vozclinic.com/agendar-demo/';
   document.querySelectorAll('[data-i]').forEach(el=>{
     const v=T[l][el.getAttribute('data-i')];
     if(typeof v==='string') el.textContent=v;
