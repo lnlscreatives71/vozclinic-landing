@@ -48,7 +48,7 @@ Muchos pacientes se quedan callados, no porque perdieran el interés sino porque
 
 ## El patrón detrás de las ocho
 
-Cada razón de esta lista se reduce a lo mismo: la clínica que responde rápido, claro y en dos idiomas, por el canal que el paciente ya usa, es la que eligen. Eso es exactamente lo que hace un agente de voz con IA bilingüe, en WhatsApp, voz, SMS y Telegram. Es el mismo agente que atrapa tus [llamadas perdidas y fuera de horario](/blog/llamadas-perdidas-fuera-de-horario-turismo-medico-tijuana/) y [corre tus promociones del mensaje a la cita agendada](/blog/promociones-clinica-whatsapp-automatizadas/). Para el panorama completo, mira la [guía del agente de voz bilingüe para clínicas de turismo médico en Tijuana](/blog/agente-de-voz-ia-whatsapp-turismo-medico-tijuana/).
+Cada razón de esta lista se reduce a lo mismo: la clínica que responde rápido, claro y en dos idiomas, por el canal que el paciente ya usa, es la que eligen. Eso es exactamente lo que hace un agente de voz con IA bilingüe, en WhatsApp, voz, SMS y Telegram. Es el mismo agente que atrapa tus [llamadas perdidas y fuera de horario](/blog/costos-ocultos-llamada-perdida-clinica/) y [corre tus promociones del mensaje a la cita agendada](/blog/promociones-clinica-whatsapp-automatizadas/). Para el panorama completo, mira la [guía del agente de voz bilingüe para clínicas de turismo médico en Tijuana](/blog/agente-de-voz-ia-whatsapp-turismo-medico-tijuana/).
 
 ## Agenda una demo
 

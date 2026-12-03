@@ -29,7 +29,7 @@ Para una clínica, la diferencia es la conversión. Un chatbot desvía una pregu
 
 La mayor fuga en casi todas las clínicas es el contacto sin responder. Las llamadas entran mientras el personal está con pacientes, y los pacientes investigan de noche y en fin de semana, cuando la recepción está cerrada. Cada contacto perdido o fuera de horario es muchas veces un paciente listo para agendar que se va con la siguiente clínica.
 
-Un agente de voz contesta en su propio número dedicado y funciona 24/7, así nada cae al buzón y ninguna consulta espera hasta la mañana. Las cuentas de lo que eso recupera están en [la fuga de ingresos transfronteriza](/blog/llamadas-perdidas-fuera-de-horario-turismo-medico-tijuana/).
+Un agente de voz contesta en su propio número dedicado y funciona 24/7, así nada cae al buzón y ninguna consulta espera hasta la mañana. Las cuentas de lo que eso recupera están en [la fuga de ingresos transfronteriza](/blog/costos-ocultos-llamada-perdida-clinica/).
 
 ## Agenda la cita mientras el paciente está interesado
 

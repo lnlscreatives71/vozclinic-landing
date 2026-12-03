@@ -29,7 +29,7 @@ For a clinic, the difference is conversion. A chatbot deflects a question. A voi
 
 The single biggest leak at most clinics is unanswered contact. Calls come in while staff are with patients, and patients do their research at night and on weekends when the desk is closed. Each missed or after-hours contact is often a ready-to-book patient who moves on to the next clinic.
 
-A voice agent answers on its own dedicated number and runs 24/7, so nothing goes to voicemail and no inquiry waits until morning. The math on what that recovers is in [the cross-border revenue leak](/en/blog/missed-after-hours-calls-tijuana-medical-tourism/).
+A voice agent answers on its own dedicated number and runs 24/7, so nothing goes to voicemail and no inquiry waits until morning. The math on what that recovers is in [the cross-border revenue leak](/en/blog/hidden-costs-missed-patient-call-clinic/).
 
 ## It books the appointment while the patient is engaged
 
