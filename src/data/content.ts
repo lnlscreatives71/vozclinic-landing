@@ -102,7 +102,9 @@ export const testimonial = {
       en: 'From his public Google review.',
     } as Bilingual,
   },
-  reviewUrl: 'https://maps.google.com/?q=VozClinic+Tijuana',
+  // VozClinic Google Business Profile, opened on its Reviews tab.
+  reviewUrl:
+    'https://www.google.com/search?q=VozClinic&stick=H4sIAAAAAAAA_-NgU1IxqDAxNTFITTEwtUxLTTEzSUuxMqhIMTQ1Mk5JNEy2SAVSpotYOcPyq5xzMvMykwGAThT8NAAAAA#mpd=~4070429573264505798/customers/reviews',
   fullReview: {
     summary: {
       es: 'Leer la reseña completa (en inglés)',
