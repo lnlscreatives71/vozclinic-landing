@@ -171,7 +171,7 @@ function CTA() {
           {t({ es: 'Prepárate para dejar de perder llamadas en septiembre', en: 'Get ready to stop losing calls in September' })}
         </h2>
         <p className="text-white/75 text-lg max-w-xl mx-auto mb-8">
-          {t({ es: 'Una llamada de 20 minutos. Te enseñamos a Sofía trabajando con los casos de tu clínica.', en: 'A 20-minute call. We show you Sofía working through your clinic\'s own cases.' })}
+          {t({ es: 'Una llamada de 25 minutos. Te enseñamos a Sofía trabajando con los casos de tu clínica.', en: 'A 25-minute call. We show you Sofía working through your clinic\'s own cases.' })}
         </p>
         <a
           href={bookDemoUrl(lang)}
