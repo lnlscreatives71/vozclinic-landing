@@ -104,6 +104,26 @@
       "source": "/en/blog/numbers-to-watch-weekly-voice-agent-report/",
       "destination": "/en/blog/clinic-weekly-whatsapp-report-explained/",
       "permanent": true
+    },
+    {
+      "source": "/blog/llamadas-perdidas-fuera-de-horario-turismo-medico-tijuana",
+      "destination": "/blog/costos-ocultos-llamada-perdida-clinica/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/llamadas-perdidas-fuera-de-horario-turismo-medico-tijuana/",
+      "destination": "/blog/costos-ocultos-llamada-perdida-clinica/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/missed-after-hours-calls-tijuana-medical-tourism",
+      "destination": "/en/blog/hidden-costs-missed-patient-call-clinic/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/missed-after-hours-calls-tijuana-medical-tourism/",
+      "destination": "/en/blog/hidden-costs-missed-patient-call-clinic/",
+      "permanent": true
     }
   ],
   "rewrites": [

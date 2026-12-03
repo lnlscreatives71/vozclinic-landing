@@ -42,7 +42,7 @@ The clearest sign is the one you hear out loud. When a patient who does book men
 
 Every one of these signs points at the same gap: the distance between when a patient reaches out and when they get a real answer. Close that gap and the other problems shrink with it, fewer lost leads, fewer after-hours misses, more of your paid inquiries turning into booked chairs. That is the whole job of a bilingual AI receptionist. It answers in seconds, in both languages, on WhatsApp, on the phone, and on your website, and it hands the complicated cases to your team, so slow response stops quietly draining your calendar.
 
-For a closer look at where this leak starts, see how [missed and after-hours calls become a cross-border revenue leak](/en/blog/missed-after-hours-calls-tijuana-medical-tourism/), and for the messages worth automating first, see the [7 WhatsApp messages every medical tourism clinic should automate](/en/blog/whatsapp-messages-clinics-should-automate/). For the full picture of what the receptionist does, start with the guide to [AI for medical clinics](/en/blog/ai-voice-agent-whatsapp-medical-tourism-tijuana/).
+For a closer look at where this leak starts, see how [missed and after-hours calls become a cross-border revenue leak](/en/blog/hidden-costs-missed-patient-call-clinic/), and for the messages worth automating first, see the [7 WhatsApp messages every medical tourism clinic should automate](/en/blog/whatsapp-messages-clinics-should-automate/). For the full picture of what the receptionist does, start with the guide to [AI for medical clinics](/en/blog/ai-voice-agent-whatsapp-medical-tourism-tijuana/).
 
 ## Book a demo
 

@@ -56,7 +56,7 @@ Autopilot does not mean flying blind. VozClinic sends a weekly WhatsApp report s
 
 ## Where promotions fit with the rest of the agent
 
-Promotions are one piece of a bigger pattern: the same VozClinic agent that runs your campaigns also catches your [missed and after-hours calls](/en/blog/missed-after-hours-calls-tijuana-medical-tourism/) and quietly [reactivates past patients for annual recall](/en/blog/patient-reactivation-recall-tijuana-clinic/). Reactivation refills your calendar from patients you already won, promotions bring new and lapsed patients in around a specific offer, and both run on the same bilingual agent across WhatsApp, voice, SMS, or Telegram. For the full picture, see the [pillar overview of the bilingual voice agent for Tijuana medical tourism clinics](/en/blog/ai-voice-agent-whatsapp-medical-tourism-tijuana/).
+Promotions are one piece of a bigger pattern: the same VozClinic agent that runs your campaigns also catches your [missed and after-hours calls](/en/blog/hidden-costs-missed-patient-call-clinic/) and quietly [reactivates past patients for annual recall](/en/blog/patient-reactivation-recall-tijuana-clinic/). Reactivation refills your calendar from patients you already won, promotions bring new and lapsed patients in around a specific offer, and both run on the same bilingual agent across WhatsApp, voice, SMS, or Telegram. For the full picture, see the [pillar overview of the bilingual voice agent for Tijuana medical tourism clinics](/en/blog/ai-voice-agent-whatsapp-medical-tourism-tijuana/).
 
 ## Book a demo
 
