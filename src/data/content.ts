@@ -449,3 +449,15 @@ export const footerData = {
     ],
   },
 };
+
+// Sofía's demo lines: patients and clinic owners can try her by phone or
+// WhatsApp, not only in the browser. +52 663 315 4686 elsewhere on the site is
+// Lainie's own WhatsApp, not a Sofía line.
+export const sofiaLines = {
+  heading: { es: '¿Prefieres probarla por teléfono o WhatsApp?', en: 'Rather try her by phone or WhatsApp?' } as Bilingual,
+  lines: [
+    { label: { es: 'Llamar (EE. UU.)', en: 'Call (US)' } as Bilingual, display: '+1 (619) 775-1668', href: 'tel:+16197751668' },
+    { label: { es: 'WhatsApp', en: 'WhatsApp' } as Bilingual, display: '+1 (619) 379-9701', href: 'https://wa.me/16193799701' },
+    { label: { es: 'Llamar (México)', en: 'Call (Mexico)' } as Bilingual, display: '+52 664 913 7255', href: 'tel:+526649137255' },
+  ],
+};

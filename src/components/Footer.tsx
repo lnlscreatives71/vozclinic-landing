@@ -1,5 +1,5 @@
 import { useLang } from '../context/LangContext';
-import { footerData } from '../data/content';
+import { footerData, sofiaLines } from '../data/content';
 import type { Bilingual } from '../types/lang';
 
 export default function Footer() {
@@ -35,6 +35,14 @@ export default function Footer() {
               <a href="tel:+526633154686" className="block hover:text-white transition-colors">
                 +52 663 315 4686
               </a>
+            </div>
+            <div className="mt-4 space-y-1 text-sm">
+              <p className="text-gray-500">{t({ es: 'Prueba a Sofía:', en: 'Try Sofía:' })}</p>
+              {sofiaLines.lines.map((line) => (
+                <a key={line.href} href={line.href} className="block hover:text-white transition-colors">
+                  {t(line.label)}: {line.display}
+                </a>
+              ))}
             </div>
             <p className="text-xs mt-4 text-gray-600">
               {t(footerData.tagline)}
