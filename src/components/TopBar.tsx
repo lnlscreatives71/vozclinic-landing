@@ -45,7 +45,7 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
   // read as the menu following you down the page.
   return (
     <header className="absolute top-0 left-0 right-0 z-40 bg-white/95 border-b">
-      <div className="section-container px-4 sm:px-6 flex items-center justify-between h-20 sm:h-32 gap-3 sm:gap-4">
+      <div className="section-container px-4 max-[359px]:px-3 sm:px-6 flex items-center justify-between h-20 sm:h-32 gap-3 max-[359px]:gap-2 sm:gap-4">
         {/* Logo */}
         <a
           href="/"
@@ -55,7 +55,7 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
           <img
             src="/brand/vozclinic-logo-color.svg"
             alt="VozClinic"
-            className="h-7 sm:h-12 w-auto"
+            className="h-7 max-[359px]:h-6 sm:h-12 w-auto"
             width="660"
             height="170"
           />
