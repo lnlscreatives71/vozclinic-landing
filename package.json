@@ -16,7 +16,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource-variable/geist": "^5.2.9",
     "@livekit/components-react": "^2.9.21",
     "@tailwindcss/vite": "^4.2.4",
     "@vercel/analytics": "^2.0.1",
