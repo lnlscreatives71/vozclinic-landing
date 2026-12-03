@@ -79,7 +79,7 @@ Las clínicas que le sacan más al agente son las que dedican diez minutos al re
 
 ## Dónde seguir leyendo
 
-Empieza por el hub, [IA para clínicas médicas: qué hace en realidad un agente de voz bilingüe](https://www.vozclinic.com/blog/ia-para-clinicas-medicas), para el panorama completo de lo que maneja el agente. Luego lee el listado complementario, [6 números que debes vigilar en el reporte semanal del agente de voz de tu clínica](https://www.vozclinic.com/blog/numeros-reporte-semanal-agente-de-voz/), para una versión de referencia rápida de las métricas de arriba, y [9 cosas que debes tener listas antes de que el agente de voz de tu clínica entre en operación](https://www.vozclinic.com/blog/checklist-onboarding-agente-voz-clinica/) para configurar al agente de modo que sus reportes sean precisos desde la primera semana.
+Empieza por el hub, [IA para clínicas médicas: qué hace en realidad un agente de voz bilingüe](https://www.vozclinic.com/blog/ia-para-clinicas-medicas/), para el panorama completo de lo que maneja el agente. Luego lee el listado complementario, [6 números que debes vigilar en el reporte semanal del agente de voz de tu clínica](https://www.vozclinic.com/blog/numeros-reporte-semanal-agente-de-voz/), para una versión de referencia rápida de las métricas de arriba, y [9 cosas que debes tener listas antes de que el agente de voz de tu clínica entre en operación](https://www.vozclinic.com/blog/checklist-onboarding-agente-voz-clinica/) para configurar al agente de modo que sus reportes sean precisos desde la primera semana.
 
 ## Preguntas frecuentes
 

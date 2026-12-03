@@ -53,7 +53,7 @@ La verificación de primera línea es exactamente eso: la primera línea. VozCli
 
 ## Dónde encaja el ingreso con el resto del agente
 
-La verificación y el ingreso son el trabajo silencioso debajo de todo lo demás que hace el agente. El mismo agente de VozClinic que atrapa tus [llamadas perdidas y fuera de horario](/blog/llamadas-perdidas-fuera-horario-turismo-medico-tijuana/) también se asegura de que los pacientes que agenda lleguen listos, que es una de las razones por las que [los pacientes eligen una clínica sobre otra](/blog/por-que-pacientes-eligen-clinica-tijuana/): las dudas de cobertura se resuelven antes de la visita en lugar de volverse un motivo para dudar. Es el mismo agente, el mismo número de WhatsApp, trabajando en WhatsApp, voz, SMS y Telegram. Para el panorama completo, mira la [guía del agente de voz bilingüe para clínicas de turismo médico en Tijuana](/blog/agente-de-voz-bilingue-turismo-medico-tijuana/).
+La verificación y el ingreso son el trabajo silencioso debajo de todo lo demás que hace el agente. El mismo agente de VozClinic que atrapa tus [llamadas perdidas y fuera de horario](/blog/llamadas-perdidas-fuera-de-horario-turismo-medico-tijuana/) también se asegura de que los pacientes que agenda lleguen listos, que es una de las razones por las que [los pacientes eligen una clínica sobre otra](/blog/por-que-pacientes-eligen-clinica-tijuana/): las dudas de cobertura se resuelven antes de la visita en lugar de volverse un motivo para dudar. Es el mismo agente, el mismo número de WhatsApp, trabajando en WhatsApp, voz, SMS y Telegram. Para el panorama completo, mira la [guía del agente de voz bilingüe para clínicas de turismo médico en Tijuana](/blog/agente-de-voz-bilingue-turismo-medico-tijuana/).
 
 ## Agenda una demo
 

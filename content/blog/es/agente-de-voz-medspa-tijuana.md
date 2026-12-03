@@ -65,7 +65,7 @@ Súmalo. Los mensajes que antes llegaban mientras cada especialista estaba en ca
 
 ## Qué leer a continuación
 
-Para los momentos de reserva específicos que un agente de voz captura mientras tu equipo está ocupado, lee [6 reservas de med spa que un agente de voz bilingüe captura mientras estás con una clienta](https://www.vozclinic.com/blog/formas-agente-voz-agenda-med-spa/), y para la explicación en lenguaje sencillo de cómo funciona la parte de voz por dentro, ve [voice AI para clínicas, explicado](https://www.vozclinic.com/blog/ia-de-voz-para-clinicas-explicada/). Para el panorama completo de todo lo que un agente bilingüe maneja en una clínica, empieza por la guía de [IA para clínicas médicas](https://www.vozclinic.com/blog/ia-para-clinicas-medicas).
+Para los momentos de reserva específicos que un agente de voz captura mientras tu equipo está ocupado, lee [6 reservas de med spa que un agente de voz bilingüe captura mientras estás con una clienta](https://www.vozclinic.com/blog/formas-agente-voz-agenda-med-spa/), y para la explicación en lenguaje sencillo de cómo funciona la parte de voz por dentro, ve [voice AI para clínicas, explicado](https://www.vozclinic.com/blog/ia-de-voz-para-clinicas-explicada/). Para el panorama completo de todo lo que un agente bilingüe maneja en una clínica, empieza por la guía de [IA para clínicas médicas](https://www.vozclinic.com/blog/ia-para-clinicas-medicas/).
 
 ## Preguntas frecuentes
 
