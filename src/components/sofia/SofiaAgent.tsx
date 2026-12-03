@@ -322,6 +322,7 @@ export default function SofiaAgent() {
   return (
     <section
       id="sofia"
+      aria-labelledby="sofia-title"
       className="relative bg-charcoal text-white pt-32 sm:pt-40 pb-20 sm:pb-28 overflow-hidden"
     >
       <div className="dot-grid absolute inset-0 opacity-[0.06]" aria-hidden="true" />
@@ -330,9 +331,12 @@ export default function SofiaAgent() {
           <span className="inline-flex items-center gap-2 bg-teal/20 text-teal-light text-sm font-bold px-4 py-1.5 rounded-full mb-6 border border-teal/40 tracking-wide uppercase">
             {t({ es: 'Demostración en vivo', en: 'Live demo' })}
           </span>
-          <h2 className="font-display text-4xl sm:text-5xl font-semibold leading-tight mb-5">
+          {/* Not a heading: this demo sits above the hero, and the page's one
+              H1 (the tagline in Hero) must be the first heading. The section
+              is still named by this line through aria-labelledby. */}
+          <p id="sofia-title" className="font-display text-4xl sm:text-5xl font-semibold leading-tight mb-5">
             {t({ es: 'Habla con Sofía ahora mismo', en: 'Talk to Sofía right now' })}
-          </h2>
+          </p>
           <p className="text-lg sm:text-xl text-gray-300 leading-relaxed">
             {t({
               es: 'Tu recepcionista con IA, en vivo. Pulsa para hablar: responde en segundos, en español o inglés.',

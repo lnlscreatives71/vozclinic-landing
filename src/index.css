@@ -54,6 +54,16 @@
   h1 {
     font-family: var(--font-display);
   }
+
+  /* One keyboard focus ring for every surface: a charcoal ring with a white
+     halo outside it, so it reads on the off-white canvas, the charcoal and
+     teal bands, gold, and on teal buttons alike. Keyboard only
+     (:focus-visible); mouse clicks show nothing. */
+  :focus-visible {
+    outline: 2px solid var(--vc-light-fg);
+    outline-offset: 0;
+    box-shadow: 0 0 0 4px #fff;
+  }
   /* Default border color for border utilities without an explicit color. */
   * {
     border-color: var(--vc-light-border);

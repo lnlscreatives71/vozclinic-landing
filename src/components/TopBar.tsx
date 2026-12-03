@@ -67,7 +67,7 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
           <div className="relative group">
             <a
               href={featureNavPages[0].path[lang]}
-              className="inline-flex items-center gap-1 hover:text-teal transition-colors"
+              className="inline-flex items-center gap-1 min-h-[44px] hover:text-teal transition-colors"
               aria-haspopup="true"
             >
               {t({ es: 'Funciones', en: 'Features' })}
@@ -90,16 +90,16 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
               </div>
             </div>
           </div>
-          <a href={solutionsPage.path[lang]} className="hover:text-teal transition-colors">
+          <a href={solutionsPage.path[lang]} className="inline-flex items-center min-h-[44px] hover:text-teal transition-colors">
             {t({ es: 'Soluciones', en: 'Solutions' })}
           </a>
-          <a href={calculatorUrl(lang)} className="hover:text-teal transition-colors">
+          <a href={calculatorUrl(lang)} className="inline-flex items-center min-h-[44px] hover:text-teal transition-colors">
             {t({ es: 'Calculadora', en: 'Calculator' })}
           </a>
-          <a href={lang === 'en' ? '/en/blog/' : '/blog/'} className="hover:text-teal transition-colors">
+          <a href={lang === 'en' ? '/en/blog/' : '/blog/'} className="inline-flex items-center min-h-[44px] hover:text-teal transition-colors">
             Blog
           </a>
-          <a href={contactHref} className="hover:text-teal transition-colors">
+          <a href={contactHref} className="inline-flex items-center min-h-[44px] hover:text-teal transition-colors">
             {t({ es: 'Contacto', en: 'Contact' })}
           </a>
         </nav>
@@ -116,9 +116,9 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
             <a
               href={langHrefs.es}
               hrefLang="es"
-              className={`px-1.5 sm:px-2 py-1 rounded transition-colors ${
+              className={`inline-flex items-center justify-center min-h-[44px] min-w-[44px] px-1.5 sm:px-2 rounded transition-colors ${
                 lang === 'es'
-                  ? 'hidden sm:inline text-teal-dark bg-teal/10'
+                  ? 'hidden sm:inline-flex text-teal-dark bg-teal/10'
                   : 'text-gray-600 hover:text-charcoal'
               }`}
               aria-current={lang === 'es' ? 'page' : undefined}
@@ -129,9 +129,9 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
             <a
               href={langHrefs.en}
               hrefLang="en"
-              className={`px-1.5 sm:px-2 py-1 rounded transition-colors ${
+              className={`inline-flex items-center justify-center min-h-[44px] min-w-[44px] px-1.5 sm:px-2 rounded transition-colors ${
                 lang === 'en'
-                  ? 'hidden sm:inline text-teal-dark bg-teal/10'
+                  ? 'hidden sm:inline-flex text-teal-dark bg-teal/10'
                   : 'text-gray-600 hover:text-charcoal'
               }`}
               aria-current={lang === 'en' ? 'page' : undefined}
@@ -143,7 +143,7 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
           {/* CTA */}
           <a
             href={bookDemoUrl(lang)}
-            className="inline-flex items-center whitespace-nowrap bg-teal text-white text-xs sm:text-sm font-semibold px-2.5 py-2 sm:px-4 rounded-xl hover:bg-teal-dark transition-colors"
+            className="inline-flex items-center min-h-[44px] whitespace-nowrap bg-teal text-white text-xs sm:text-sm font-semibold px-2.5 py-2 sm:px-4 rounded-xl hover:bg-teal-dark transition-colors"
           >
             {/* The arrow is dropped on phones so the bar fits a 320px screen. */}
             {t(nav.cta).replace(/\s*→$/, '')}
@@ -153,7 +153,7 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
           {/* Mobile / tablet menu: the full nav only fits from 1280px (xl). */}
           <details ref={menuRef} className="group/menu xl:hidden">
             <summary
-              className="list-none [&::-webkit-details-marker]:hidden cursor-pointer flex items-center justify-center w-9 sm:w-10 h-10 -mr-1.5 rounded-xl text-charcoal hover:bg-gray-100 transition-colors"
+              className="list-none [&::-webkit-details-marker]:hidden cursor-pointer flex items-center justify-center w-[44px] h-[44px] -mr-1.5 rounded-xl text-charcoal hover:bg-gray-100 transition-colors"
               aria-label={t({ es: 'Menú', en: 'Menu' })}
             >
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
