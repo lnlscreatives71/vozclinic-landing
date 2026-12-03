@@ -1,7 +1,7 @@
 ---
 title: "Clinic Communication Channels: WhatsApp vs Voice vs SMS vs Telegram"
 meta_title: "Clinic Communication Channels: WhatsApp vs Voice vs SMS | VozClinic"
-description: "WhatsApp, voice calls, SMS, or Telegram? A plain guide to clinic communication channels for a bilingual, cross-border practice, and how one AI voice agent can cover all of them at once. Book a demo with Mateo and get your first month free."
+description: "WhatsApp, voice calls, SMS, or Telegram? A plain guide to clinic communication channels for a bilingual, cross-border practice, and how one AI voice agent can cover all of them at once. Book a 25-minute demo."
 primary_keyword: "clinic communication channels"
 author: Lainie Mayfield
 date: 2026-09-05
@@ -89,13 +89,13 @@ VozClinic starts at $299 USD per month for a single doctor and location, with hi
 
 ## VozClinic is available now
 
-VozClinic is live and open to clinics today. Book a 20-minute demo with Mateo and watch Sofía handle your clinic's real cases in English and Spanish, and if it fits you can start onboarding the same week, with most clinics answering live patients within about a week. Book your demo with Mateo and your first month is free.
+VozClinic is live and open to clinics today. Book a 25-minute demo and watch Sofía handle your clinic's real cases in English and Spanish, and if it fits you can start onboarding the same week, with most clinics answering live patients within about a week. Sign up in December and there's no setup fee ($399 USD).
 
 [Book a demo →](/book-demo/)
 
 Questions? Email us at [hola@vozclinic.com](mailto:hola@vozclinic.com) and tell us which channels your patients use most. We will show you how one agent would cover them.
 
-Stop picking a channel. Cover your patients. [Book a demo with Mateo →](/book-demo/)
+Stop picking a channel. Cover your patients. [Book a demo →](/book-demo/)
 
 <script type="application/ld+json">
 {
@@ -123,7 +123,7 @@ Stop picking a channel. Cover your patients. [Book a demo with Mateo →](/book-
         {
           "@type": "Question",
           "name": "Can one AI voice agent handle WhatsApp, phone calls, and my website?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Yes. VozClinic's agent, Sofia, answers on WhatsApp, picks up phone calls, and books through a widget embedded on your website, and can also run on Telegram and SMS. It is one agent across every channel, so a patient gets the same fast, correct answer whether they messaged, called, or clicked."}
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. VozClinic's agent, Sofía, answers on WhatsApp, picks up phone calls, and books through a widget embedded on your website, and can also run on Telegram and SMS. It is one agent across every channel, so a patient gets the same fast, correct answer whether they messaged, called, or clicked."}
         },
         {
           "@type": "Question",

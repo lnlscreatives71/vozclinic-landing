@@ -1,7 +1,7 @@
 ---
 title: "8 momentos fuera de horario donde un agente de voz salva una cita"
 meta_title: "8 momentos fuera de horario donde un agente de voz salva una cita | VozClinic"
-description: "La cita fuera de horario que nunca ves es la que se te fue a las 11pm. Aquí hay 8 momentos reales fuera de horario donde un agente de voz con IA bilingüe convierte un mensaje en una cita confirmada. Agenda una demo con Mateo y tu primer mes es gratis."
+description: "La cita fuera de horario que nunca ves es la que se te fue a las 11pm. Aquí hay 8 momentos reales fuera de horario donde un agente de voz con IA bilingüe convierte un mensaje en una cita confirmada. Agenda una demo de 25 minutos."
 primary_keyword: "citas fuera de horario clínica"
 author: Lainie Mayfield
 date: 2026-09-05
@@ -65,7 +65,7 @@ Un paciente completamente nuevo encuentra tu clínica un sábado por la noche y 
 
 Mira los ocho juntos y el tema es idéntico: la intención aparece fuera de horario, y la intención no espera. Cada uno de estos momentos es un paciente que estaba listo en ese instante, y la única variable es si había alguien ahí para contestar. Un agente de voz bilingüe está ahí para todos ellos, de forma correcta y en el idioma del paciente, y le pasa la estafeta a tu equipo en cuanto algo requiere intervención humana (una emergencia o un caso genuinamente complejo) en segundos. Los datos del paciente se manejan conforme a la LFPDPPP, con el consentimiento capturado en la conversación y registros auditables, y cada lunes recibes un reporte por WhatsApp de exactamente qué se salvó durante la noche.
 
-Para conocer a fondo lo que el silencio fuera de horario realmente le cuesta a una clínica transfronteriza, lee [la fuga de ingresos transfronterizos por llamadas perdidas y fuera de horario](https://www.vozclinic.com/blog/llamadas-perdidas-fuera-de-horario-turismo-medico-tijuana/), y para revisar si la respuesta lenta ya te está costando pacientes, consulta [5 señales de que tu clínica está perdiendo pacientes por respuesta lenta](https://www.vozclinic.com/blog/senales-clinica-pierde-pacientes-respuesta-lenta/). Para ver el panorama completo de todo lo que maneja el agente, comienza con la guía de [IA para clínicas médicas](https://www.vozclinic.com/blog/ia-para-clinicas-medicas).
+Para conocer a fondo lo que el silencio fuera de horario realmente le cuesta a una clínica transfronteriza, lee [la fuga de ingresos transfronterizos por llamadas perdidas y fuera de horario](https://www.vozclinic.com/blog/llamadas-perdidas-fuera-de-horario-turismo-medico-tijuana/), y para revisar si la respuesta lenta ya te está costando pacientes, consulta [5 señales de que tu clínica está perdiendo pacientes por respuesta lenta](https://www.vozclinic.com/blog/senales-clinica-pierde-pacientes-respuesta-lenta/). Para ver el panorama completo de todo lo que maneja el agente, comienza con la guía de [IA para clínicas médicas](https://www.vozclinic.com/blog/ia-para-clinicas-medicas/).
 
 ## Preguntas frecuentes
 
@@ -91,13 +91,13 @@ Sí. Es bilingüe por diseño, identifica el idioma del paciente, y responde de 
 
 ## VozClinic ya está disponible
 
-VozClinic está en vivo y abierto para las clínicas hoy. Agenda una demo de 20 minutos con Mateo y observa a Sofía atender los casos reales de tu clínica fuera de horario, en español e inglés, y si te queda puedes arrancar el onboarding esa misma semana. Agenda tu demo con Mateo y tu primer mes es gratis.
+VozClinic está en vivo y abierto para las clínicas hoy. Agenda una demo de 25 minutos y observa a Sofía atender los casos reales de tu clínica fuera de horario, en español e inglés, y si te queda puedes arrancar el onboarding esa misma semana. Si contratas en diciembre, no pagas la implementación ($399 USD).
 
 [Agenda una demo →](/agendar-demo/)
 
 ¿Preguntas? Escríbenos a [hola@vozclinic.com](mailto:hola@vozclinic.com) y te mostramos qué habrían agendado los mensajes fuera de horario de tu propia clínica.
 
-Deja de perder la cita de las 11pm. [Agenda una demo con Mateo →](/agendar-demo/)
+Deja de perder la cita de las 11pm. [Agenda una demo →](/agendar-demo/)
 
 <script type="application/ld+json">
 {

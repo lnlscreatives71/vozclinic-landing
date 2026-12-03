@@ -54,7 +54,7 @@ Las promociones son una pieza de un patrón más grande: el mismo agente de VozC
 
 ## Agenda una demo
 
-Agenda una llamada de 20 minutos y te enseñamos a Sofía contestando los casos reales de tu clínica, en español e inglés.
+Agenda una llamada de 25 minutos y te enseñamos a Sofía contestando los casos reales de tu clínica, en español e inglés.
 
 [Agenda una demo →](/agendar-demo/)
 

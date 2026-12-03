@@ -53,11 +53,11 @@ Para una clínica que atiende pacientes transfronterizos en dos idiomas, ese cam
 
 ## Qué leer después
 
-Para la lista completa de tareas que el agente le quita a tu equipo, mira las [7 tareas de recepción que un agente de voz con IA bilingüe le quita a tu equipo](/blog/tareas-recepcion-agente-voz-ia-clinica/), y para la explicación en lenguaje claro de cómo funciona el lado de la voz por debajo, lee [IA de voz para clínicas, explicada](/blog/ia-de-voz-para-clinicas-explicada/). Para el panorama completo de todo lo que hace el agente, empieza con la guía de [IA para clínicas médicas](/blog/ia-para-clinicas-medicas).
+Para la lista completa de tareas que el agente le quita a tu equipo, mira las [7 tareas de recepción que un agente de voz con IA bilingüe le quita a tu equipo](/blog/tareas-recepcion-agente-voz-ia-clinica/), y para la explicación en lenguaje claro de cómo funciona el lado de la voz por debajo, lee [IA de voz para clínicas, explicada](/blog/ia-de-voz-para-clinicas-explicada/). Para el panorama completo de todo lo que hace el agente, empieza con la guía de [IA para clínicas médicas](/blog/ia-para-clinicas-medicas/).
 
 ## Agenda una demo
 
-Agenda una llamada de 20 minutos y te enseñamos a Sofía contestando los casos reales de tu clínica, en español e inglés.
+Agenda una llamada de 25 minutos y te enseñamos a Sofía contestando los casos reales de tu clínica, en español e inglés.
 
 [Agenda una demo →](/agendar-demo/)
 

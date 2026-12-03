@@ -55,11 +55,11 @@ Con un agente de voz, ella abre WhatsApp, que ya tiene, y simplemente pregunta. 
 
 Si tus pacientes son locales, de un solo idioma, y contentos de teclear en horario de oficina, un buen chatbot puede ser suficiente, y no hay pena en empezar ahí. Pero si atiendes pacientes transfronterizos, operas en dos idiomas, y pierdes la mayoría de las citas fuera de horario y en el teléfono, un agente de voz con IA bilingüe no es un chatbot más elegante, es una opción distinta y mejor para el trabajo que de verdad tienes. El resumen honesto: los chatbots ganan en tareas de texto baratas y simples, los agentes de voz ganan en cómo te contactan de verdad los pacientes de una clínica, y para una clínica bilingüe en Tijuana el cimiento bilingüe es lo que inclina la balanza.
 
-Para el recorrido en lenguaje claro de cómo funciona el lado de la voz, lee [IA de voz para clínicas, explicada](/blog/ia-de-voz-para-clinicas-explicada/), y para las cosas específicas que desbloquea el manejo de dos idiomas, mira las [6 cosas que un agente bilingüe hace y un chatbot traducido no puede](/blog/agente-bilingue-vs-chatbot-traducido/). Para el panorama completo de todo lo que hace el agente, empieza con la guía de [IA para clínicas médicas](/blog/ia-para-clinicas-medicas).
+Para el recorrido en lenguaje claro de cómo funciona el lado de la voz, lee [IA de voz para clínicas, explicada](/blog/ia-de-voz-para-clinicas-explicada/), y para las cosas específicas que desbloquea el manejo de dos idiomas, mira las [6 cosas que un agente bilingüe hace y un chatbot traducido no puede](/blog/agente-bilingue-vs-chatbot-traducido/). Para el panorama completo de todo lo que hace el agente, empieza con la guía de [IA para clínicas médicas](/blog/ia-para-clinicas-medicas/).
 
 ## Agenda una demo
 
-Agenda una llamada de 20 minutos y te enseñamos a Sofía contestando los casos reales de tu clínica, en español e inglés.
+Agenda una llamada de 25 minutos y te enseñamos a Sofía contestando los casos reales de tu clínica, en español e inglés.
 
 [Agenda una demo →](/agendar-demo/)
 

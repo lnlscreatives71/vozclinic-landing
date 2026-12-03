@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/blog/agente-de-voz-cumple-lfpdppp-clinicas/
 hreflang_alternate: https://www.vozclinic.com/en/blog/lfpdppp-compliant-voice-agent-clinics/
 title: "¿Un agente de voz con IA cumple la LFPDPPP? Datos del paciente, consentimiento y registros, explicados"
 meta_title: "¿Un agente de voz con IA cumple la LFPDPPP? | VozClinic"
-description: "Antes de dejar que una IA conteste a tus pacientes, la pregunta real es el cumplimiento. Así maneja un agente de voz bilingüe los datos del paciente, el consentimiento y los registros auditables bajo la LFPDPPP. Agenda una demo con Mateo y tu primer mes es gratis."
+description: "Antes de dejar que una IA conteste a tus pacientes, la pregunta real es el cumplimiento. Así maneja un agente de voz bilingüe los datos del paciente, el consentimiento y los registros auditables bajo la LFPDPPP. Agenda una demo de 25 minutos."
 primary_keyword: "recepcionista con IA que cumple la LFPDPPP"
 author: Lainie Mayfield
 date: 2026-10-10
@@ -69,7 +69,7 @@ Una herramienta que cumple la ley no saca a la clínica del cuadro, y no deberí
 
 ## Qué leer después
 
-Empieza por el hub, [IA para clínicas médicas: qué hace de verdad un agente de voz bilingüe](https://www.vozclinic.com/blog/ia-para-clinicas-medicas), para el panorama completo de lo que maneja el agente. Luego lee [7 preguntas que hacerle a cualquier proveedor de agente de voz con IA antes de firmar](https://www.vozclinic.com/blog/preguntas-para-elegir-agente-de-voz/), donde el cumplimiento es uno de los criterios de evaluación, y [por qué WhatsApp es el canal para las clínicas de México y la frontera](https://www.vozclinic.com/blog/recepcionista-ia-whatsapp-clinicas-mexico/), que cubre la API oficial de WhatsApp Business sobre la que corre el agente.
+Empieza por el hub, [IA para clínicas médicas: qué hace de verdad un agente de voz bilingüe](https://www.vozclinic.com/blog/ia-para-clinicas-medicas/), para el panorama completo de lo que maneja el agente. Luego lee [7 preguntas que hacerle a cualquier proveedor de agente de voz con IA antes de firmar](https://www.vozclinic.com/blog/preguntas-para-elegir-agente-de-voz/), donde el cumplimiento es uno de los criterios de evaluación, y [por qué WhatsApp es el canal para las clínicas de México y la frontera](https://www.vozclinic.com/blog/recepcionista-ia-whatsapp-clinicas-mexico/), que cubre la API oficial de WhatsApp Business sobre la que corre el agente.
 
 ## Preguntas frecuentes
 
@@ -93,9 +93,9 @@ La HIPAA es una ley de Estados Unidos, y VozClinic está hecho para clínicas qu
 
 ## VozClinic ya está disponible
 
-VozClinic ya está disponible. Agenda una demo de 20 minutos con Mateo y tu clínica obtiene su primer mes gratis. Mira exactamente cómo el agente captura el consentimiento, trabaja bajo tu aviso de privacidad y registra cada conversación en [www.vozclinic.com](https://www.vozclinic.com), o manda tus dudas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic ya está disponible. Agenda una demo de 25 minutos. Si contratas en diciembre, no pagas la implementación ($399 USD). Mira exactamente cómo el agente captura el consentimiento, trabaja bajo tu aviso de privacidad y registra cada conversación en [www.vozclinic.com](https://www.vozclinic.com), o manda tus dudas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
-[Agenda una demo con Mateo →](/agendar-demo/)
+[Agenda una demo →](/agendar-demo/)
 
 <script type="application/ld+json">
 {

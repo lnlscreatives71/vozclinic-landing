@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/blog/costos-ocultos-llamada-perdida-clinica
 hreflang_alternate: https://www.vozclinic.com/en/blog/hidden-costs-missed-patient-call-clinic/
 title: "7 costos ocultos de una llamada perdida en una clínica de Tijuana"
 meta_title: "7 costos ocultos de una llamada perdida en una clínica | VozClinic"
-description: "Una llamada perdida le cuesta a tu clínica mucho más que la cita que sí ves. Aquí están los 7 costos ocultos de una llamada perdida en una clínica de Tijuana y cómo un agente de voz bilingüe cierra la fuga. Agenda una demo con Mateo y tu primer mes es gratis."
+description: "Una llamada perdida le cuesta a tu clínica mucho más que la cita que sí ves. Aquí están los 7 costos ocultos de una llamada perdida en una clínica de Tijuana y cómo un agente de voz bilingüe cierra la fuga. Agenda una demo de 25 minutos."
 primary_keyword: "costo de llamadas perdidas en una clínica"
 author: Lainie Mayfield
 date: 2026-10-10
@@ -51,7 +51,7 @@ No toda llamada valiosa es de entrada. Los pacientes pasados que deberían volve
 Cada costo de arriba tiene su reflejo del otro lado de la ciudad: la clínica que sí contestó. En un mercado del otro lado donde los pacientes escriben a varias clínicas a la vez, una llamada perdida rara vez es una demora neutral. Es entregarle directo a ese paciente a cualquier competidor que haya contestado primero, en el idioma del paciente, con una respuesta real. El costo oculto más profundo de una llamada perdida no es solo el paciente que perdiste, es el paciente que ganó tu competidor, junto con sus reseñas, sus recomendaciones y sus visitas repetidas. Ser la clínica que siempre contesta primero es todo el juego, y es justo el que un agente de voz está hecho para ganar.
 
 ## Ponle números reales a tu propia fuga
-Cada punto de esta lista es lógica, no una cifra que inventamos, porque los números reales son los tuyos: tu valor promedio por caso, tu volumen de llamadas, cuántas se quedan sin contestar fuera de horario. El punto de nombrar los siete costos es mostrar que la cita perdida visible es una fracción del total. Puedes ponerle números reales a tu propia situación con la calculadora de ROI de VozClinic en [vozclinic.com/calculadora](https://www.vozclinic.com/calculadora/), y ver el panorama completo de lo que maneja un agente bilingüe en el pilar, [el agente de voz bilingüe hecho para las clínicas de turismo médico de Tijuana](https://www.vozclinic.com/blog/agente-de-voz-bilingue-turismo-medico-tijuana).
+Cada punto de esta lista es lógica, no una cifra que inventamos, porque los números reales son los tuyos: tu valor promedio por caso, tu volumen de llamadas, cuántas se quedan sin contestar fuera de horario. El punto de nombrar los siete costos es mostrar que la cita perdida visible es una fracción del total. Puedes ponerle números reales a tu propia situación con la calculadora de ROI de VozClinic en [vozclinic.com/calculadora](https://www.vozclinic.com/calculadora/), y ver el panorama completo de lo que maneja un agente bilingüe en el pilar, [el agente de voz bilingüe hecho para las clínicas de turismo médico de Tijuana](https://www.vozclinic.com/blog/agente-de-voz-bilingue-turismo-medico-tijuana/).
 
 ## Preguntas frecuentes
 
@@ -72,9 +72,9 @@ No. Contesta llamadas y mensajes de WhatsApp de entrada, y también corre la rea
 
 ## VozClinic ya está disponible
 
-VozClinic ya está disponible. Agenda una demo de 20 minutos con Mateo y tu clínica obtiene su primer mes gratis. Mira cómo un agente de voz bilingüe cierra la fuga en cada llamada perdida en [www.vozclinic.com](https://www.vozclinic.com), o manda tus dudas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic ya está disponible. Agenda una demo de 25 minutos. Si contratas en diciembre, no pagas la implementación ($399 USD). Mira cómo un agente de voz bilingüe cierra la fuga en cada llamada perdida en [www.vozclinic.com](https://www.vozclinic.com), o manda tus dudas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
-[Agenda una demo con Mateo →](/agendar-demo/)
+[Agenda una demo →](/agendar-demo/)
 
 <script type="application/ld+json">
 {

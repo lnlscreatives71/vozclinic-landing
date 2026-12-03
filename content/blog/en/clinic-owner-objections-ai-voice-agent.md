@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/en/blog/clinic-owner-objections-ai-voice-ag
 hreflang_alternate: https://www.vozclinic.com/blog/objeciones-dueno-clinica-agente-de-voz/
 title: "7 Objections Clinic Owners Have About an AI Voice Agent (and the Honest Answer)"
 meta_title: "7 Objections to an AI Voice Agent for Clinics, Answered | VozClinic"
-description: "Are AI voice agents worth it for clinics? Here are the 7 real objections clinic owners raise, from 'it will sound robotic' to 'it will replace my staff', each with the honest answer. Book a demo with Mateo and get your first month free."
+description: "Are AI voice agents worth it for clinics? Here are the 7 real objections clinic owners raise, from 'it will sound robotic' to 'it will replace my staff', each with the honest answer. Book a 25-minute demo."
 primary_keyword: "are AI voice agents worth it for clinics"
 author: Lainie Mayfield
 date: 2026-10-17
@@ -32,7 +32,7 @@ So this is the opposite of a hype piece. Below are the seven objections we actua
 Here are the seven, in the order owners usually raise them.
 
 ## 1. "It will sound robotic"
-This is almost always the first objection, and it is a fair one, because most of us have been trapped in a terrible phone tree. The honest answer is that the gap between an old touch-tone menu and a modern bilingual voice agent is enormous. VozClinic's agent, Sofia, holds a natural conversation over WhatsApp voice and chat in Spanish or English, understands what the patient actually asked, and responds in plain language rather than reading a script. It is not a human, and we do not pretend it is one. But the experience most patients have is "that was easy," not "I was talking to a robot." The real test is not our description, it is hearing it, which is exactly what a demo is for.
+This is almost always the first objection, and it is a fair one, because most of us have been trapped in a terrible phone tree. The honest answer is that the gap between an old touch-tone menu and a modern bilingual voice agent is enormous. VozClinic's agent, Sofía, holds a natural conversation over WhatsApp voice and chat in Spanish or English, understands what the patient actually asked, and responds in plain language rather than reading a script. It is not a human, and we do not pretend it is one. But the experience most patients have is "that was easy," not "I was talking to a robot." The real test is not our description, it is hearing it, which is exactly what a demo is for.
 
 ## 2. "My patients will hate talking to a machine"
 The fear underneath this one is that automation will feel cold to patients who came to you for care. The honest answer has two parts. First, what most patients actually hate is not a machine, it is waiting: the unanswered call, the voicemail nobody returns, the message that sits unread until Monday. An instant, correct answer in their own language at 9pm usually beats a human callback they never get. Second, for the patients who do want a person, the agent is built to escalate to your staff instead of trapping them. So the choice is not "machine versus human," it is "an instant answer now, with a human for anything that needs one," which is a better experience than most clinics can offer live.
@@ -77,9 +77,9 @@ VozClinic is built to be LFPDPPP-compliant: it captures patient consent in the c
 
 ## VozClinic is available now
 
-VozClinic is available now. Book a 20-minute demo with Mateo and your clinic gets its first month free. Bring your toughest objection and hear the honest answer, and the agent itself, at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic is available now. Book a 25-minute demo. Sign up in December and there's no setup fee ($399 USD). Bring your toughest objection and hear the honest answer, and the agent itself, at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
-[Book a demo with Mateo →](/book-demo/)
+[Book a demo →](/book-demo/)
 
 <script type="application/ld+json">
 {

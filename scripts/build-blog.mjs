@@ -475,6 +475,30 @@ async function writeFile(p, html) {
   await fs.writeFile(p, html, 'utf-8');
 }
 
+// Fail the build on any Markdown link to a blog post that doesn't exist.
+// Valid forms: /blog/<es-slug>/ and /en/blog/<en-slug>/ (optionally with
+// https://www.vozclinic.com in front), always with the trailing slash, which is
+// the canonical URL. Anything else (an /es/ prefix, an English slug under
+// /blog/, a typo, a missing slash) 404s or duplicates a page, so stop here.
+function checkInternalBlogLinks(postsByLocale, bySlug) {
+  const linkRe = /\]\((?:https:\/\/(?:www\.)?vozclinic\.com)?((?:\/[a-z]{2})?\/blog\/[^)#?\s]*)[^)]*\)/g;
+  const problems = [];
+  for (const loc of ['es', 'en']) {
+    for (const p of postsByLocale[loc]) {
+      for (const [, href] of p.body.matchAll(linkRe)) {
+        if (href === '/blog/' || href === '/en/blog/') continue;
+        const m = href.match(/^(\/en)?\/blog\/([a-z0-9-]+)\/$/);
+        if (!m) { problems.push(`${loc}/${p.slug}: ${href} (not a /blog/<slug>/ or /en/blog/<slug>/ URL)`); continue; }
+        const target = m[1] ? 'en' : 'es';
+        if (!bySlug[target].has(m[2])) problems.push(`${loc}/${p.slug}: ${href} (no ${target} post with that slug)`);
+      }
+    }
+  }
+  if (problems.length) {
+    throw new Error(`Broken internal blog links:\n  ${problems.join('\n  ')}`);
+  }
+}
+
 async function main() {
   // ensure folders exist so the first run never fails
   await fs.mkdir(path.join(contentRoot, 'es'), { recursive: true });
@@ -485,6 +509,8 @@ async function main() {
     es: new Set(postsByLocale.es.map(p => p.slug)),
     en: new Set(postsByLocale.en.map(p => p.slug)),
   };
+  checkInternalBlogLinks(postsByLocale, bySlug);
+
   // pair key -> { es: slug, en: slug } so ES/EN posts with different slugs link
   const pairIndex = {};
   for (const loc of ['es', 'en']) {

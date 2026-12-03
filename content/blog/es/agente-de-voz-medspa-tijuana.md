@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/blog/agente-de-voz-medspa-tijuana/
 hreflang_alternate: https://www.vozclinic.com/en/blog/voice-agent-medspa-tijuana/
 title: "Un agente de voz con IA bilingüe para un med spa en Tijuana: qué hace de verdad"
 meta_title: "Agente de voz con IA para med spas en Tijuana | VozClinic"
-description: "Un agente de voz con IA para med spas contesta cada llamada y mensaje de WhatsApp en español e inglés mientras tus especialistas están en cabina, agenda consultas y cotiza tus paquetes. Esto es lo que hace por un med spa en Tijuana. Agenda una demo con Mateo y tu primer mes es gratis."
+description: "Un agente de voz con IA para med spas contesta cada llamada y mensaje de WhatsApp en español e inglés mientras tus especialistas están en cabina, agenda consultas y cotiza tus paquetes. Esto es lo que hace por un med spa en Tijuana. Agenda una demo de 25 minutos."
 primary_keyword: "agente de voz con IA para med spas"
 author: Lainie Mayfield
 date: 2026-09-26
@@ -65,7 +65,7 @@ Súmalo. Los mensajes que antes llegaban mientras cada especialista estaba en ca
 
 ## Qué leer a continuación
 
-Para los momentos de reserva específicos que un agente de voz captura mientras tu equipo está ocupado, lee [6 reservas de med spa que un agente de voz bilingüe captura mientras estás con una clienta](https://www.vozclinic.com/blog/formas-agente-voz-agenda-med-spa/), y para la explicación en lenguaje sencillo de cómo funciona la parte de voz por dentro, ve [voice AI para clínicas, explicado](https://www.vozclinic.com/blog/ia-de-voz-para-clinicas-explicada/). Para el panorama completo de todo lo que un agente bilingüe maneja en una clínica, empieza por la guía de [IA para clínicas médicas](https://www.vozclinic.com/blog/ia-para-clinicas-medicas).
+Para los momentos de reserva específicos que un agente de voz captura mientras tu equipo está ocupado, lee [6 reservas de med spa que un agente de voz bilingüe captura mientras estás con una clienta](https://www.vozclinic.com/blog/formas-agente-voz-agenda-med-spa/), y para la explicación en lenguaje sencillo de cómo funciona la parte de voz por dentro, ve [voice AI para clínicas, explicado](https://www.vozclinic.com/blog/ia-de-voz-para-clinicas-explicada/). Para el panorama completo de todo lo que un agente bilingüe maneja en una clínica, empieza por la guía de [IA para clínicas médicas](https://www.vozclinic.com/blog/ia-para-clinicas-medicas/).
 
 ## Preguntas frecuentes
 
@@ -91,13 +91,13 @@ Sí, porque se mantiene dentro de una frontera estricta. Sofía contesta pregunt
 
 ## VozClinic ya está disponible
 
-VozClinic está en vivo y abierto para med spas hoy. Agenda una demo de 20 minutos con Mateo y mira a Sofía atender los casos reales de tu spa en español e inglés, y si te acomoda puedes arrancar el onboarding esa misma semana, con la mayoría de las clínicas contestando clientes en vivo en aproximadamente una semana. Agenda tu demo con Mateo y tu primer mes es gratis.
+VozClinic está en vivo y abierto para med spas hoy. Agenda una demo de 25 minutos y mira a Sofía atender los casos reales de tu spa en español e inglés, y si te acomoda puedes arrancar el onboarding esa misma semana, con la mayoría de las clínicas contestando clientes en vivo en aproximadamente una semana. Si contratas en diciembre, no pagas la implementación ($399 USD).
 
 [Agenda una demo →](/agendar-demo/)
 
 ¿Preguntas? Escríbenos a [hola@vozclinic.com](mailto:hola@vozclinic.com) y te mostramos exactamente cómo contestaría Sofía las llamadas más comunes de tu med spa.
 
-Mantén la agenda llena. [Agenda una demo con Mateo →](/agendar-demo/)
+Mantén la agenda llena. [Agenda una demo →](/agendar-demo/)
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

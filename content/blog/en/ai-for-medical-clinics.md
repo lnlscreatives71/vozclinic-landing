@@ -23,13 +23,13 @@ The short version is that a bilingual AI voice agent works the front line of pat
 
 Most "AI" a clinic has seen is a website chatbot that answers typed questions with canned replies. A voice agent is a different tool. It holds a real spoken or messaged conversation, understands what the patient means rather than matching keywords, and can actually complete the task, booking the appointment, not just pointing at a contact form.
 
-For a clinic, the difference is conversion. A chatbot deflects a question. A voice agent turns an inquiry into a confirmed appointment. We break down the full comparison in [AI voice agent vs chatbot for clinics](/blog/ai-voice-agent-vs-chatbot-clinics).
+For a clinic, the difference is conversion. A chatbot deflects a question. A voice agent turns an inquiry into a confirmed appointment. We break down the full comparison in [AI voice agent vs chatbot for clinics](/en/blog/ai-voice-agent-vs-chatbot-clinics/).
 
 ## It answers every call and message, day or night
 
 The single biggest leak at most clinics is unanswered contact. Calls come in while staff are with patients, and patients do their research at night and on weekends when the desk is closed. Each missed or after-hours contact is often a ready-to-book patient who moves on to the next clinic.
 
-A voice agent answers on its own dedicated number and runs 24/7, so nothing goes to voicemail and no inquiry waits until morning. The math on what that recovers is in [the cross-border revenue leak](/blog/missed-after-hours-calls-tijuana-medical-tourism).
+A voice agent answers on its own dedicated number and runs 24/7, so nothing goes to voicemail and no inquiry waits until morning. The math on what that recovers is in [the cross-border revenue leak](/en/blog/missed-after-hours-calls-tijuana-medical-tourism/).
 
 ## It books the appointment while the patient is engaged
 
@@ -37,15 +37,15 @@ Interest cools fast. A patient who has to wait for a callback to get a date is a
 
 ## It verifies insurance and handles intake before the visit
 
-Coverage and payment questions eat front-desk time and create friction, especially for cross-border patients unsure what applies. A voice agent runs first-line insurance verification, collects the intake details your team needs, and answers common coverage questions, so staff walk into the appointment already prepared instead of starting from zero. More in [insurance verification for clinics](/blog/insurance-verification-medical-tourism-clinic).
+Coverage and payment questions eat front-desk time and create friction, especially for cross-border patients unsure what applies. A voice agent runs first-line insurance verification, collects the intake details your team needs, and answers common coverage questions, so staff walk into the appointment already prepared instead of starting from zero. More in [insurance verification for clinics](/en/blog/insurance-verification-medical-tourism-clinic/).
 
 ## It answers the same questions your staff repeat all day
 
-Price ranges, hours, parking, what to bring, recovery time, whether you speak English. Your team answers the same handful of questions constantly, and every one is time taken from the patient in front of them. The agent answers these instantly and consistently, in either language, on whatever channel the patient used. See [front-desk FAQ automation](/blog/front-desk-faq-automation-clinic).
+Price ranges, hours, parking, what to bring, recovery time, whether you speak English. Your team answers the same handful of questions constantly, and every one is time taken from the patient in front of them. The agent answers these instantly and consistently, in either language, on whatever channel the patient used. See [front-desk FAQ automation](/en/blog/front-desk-faq-automation-clinic/).
 
 ## It follows up and reactivates patients on its own
 
-Most clinics sit on a list of past patients who never came back and never got a follow-up. A voice agent places outbound calls and messages to follow up on interested leads and to reactivate patients due for a return visit, so warm leads do not go cold and dormant patients rebook without anyone on staff having to chase them. More in [patient reactivation and recall](/blog/patient-reactivation-recall-tijuana-clinic).
+Most clinics sit on a list of past patients who never came back and never got a follow-up. A voice agent places outbound calls and messages to follow up on interested leads and to reactivate patients due for a return visit, so warm leads do not go cold and dormant patients rebook without anyone on staff having to chase them. More in [patient reactivation and recall](/en/blog/patient-reactivation-recall-tijuana-clinic/).
 
 ## It runs your promotions end to end
 
@@ -53,7 +53,7 @@ A campaign only works if patients hear about it and can book on the spot. The ag
 
 ## It works on the channels your patients actually use
 
-In Mexico and along the border that means WhatsApp above all, but it also covers voice calls on a dedicated number, SMS, Telegram, and a voice widget embedded on your website so visitors can book by talking. One agent stays consistent across all of them. See the [channel guide](/blog/clinic-communication-channels-guide).
+In Mexico and along the border that means WhatsApp above all, but it also covers voice calls on a dedicated number, SMS, Telegram, and a voice widget embedded on your website so visitors can book by talking. One agent stays consistent across all of them. See the [channel guide](/en/blog/clinic-communication-channels-guide/).
 
 ## Bilingual is the part generic AI gets wrong
 
@@ -65,7 +65,7 @@ If your front desk is missing calls, losing after-hours inquiries, answering the
 
 ## Book a demo
 
-Book a 20-minute call and we'll show you Sofía handling your clinic's real cases, in Spanish and English.
+Book a 25-minute call and we'll show you Sofía handling your clinic's real cases, in Spanish and English.
 
 [Book a demo →](/book-demo/)
 

@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/en/blog/lfpdppp-compliant-voice-agent-clini
 hreflang_alternate: https://www.vozclinic.com/blog/agente-de-voz-cumple-lfpdppp-clinicas/
 title: "Is an AI Voice Agent LFPDPPP-Compliant? Patient Data, Consent, and Logs Explained"
 meta_title: "Is an AI Voice Agent LFPDPPP-Compliant? | VozClinic"
-description: "Before a Mexican clinic lets an AI voice agent answer patients, the real question is compliance. Here is how a bilingual AI receptionist handles patient data, consent, and auditable logs under Mexico's LFPDPPP. Book a demo with Mateo and get your first month free."
+description: "Before a Mexican clinic lets an AI voice agent answer patients, the real question is compliance. Here is how a bilingual AI receptionist handles patient data, consent, and auditable logs under Mexico's LFPDPPP. Book a 25-minute demo."
 primary_keyword: "LFPDPPP compliant AI receptionist"
 author: Lainie Mayfield
 date: 2026-10-10
@@ -33,11 +33,11 @@ The good news is that compliance here is not mysterious. The LFPDPPP asks for a 
 
 It can be, and the compliance lives in the design, not in a certificate you hang on the wall. The LFPDPPP does not ban automation or AI. What it requires is that whoever handles personal data does so lawfully: with a privacy notice, with consent, with a clear purpose, with reasonable security, and with a way for the person to access, rectify, cancel, or object to the use of their data, the ARCO rights. An AI voice agent meets the law when it is configured to do each of those things, and falls short when it is a generic bot scraping conversations with no notice and no consent.
 
-VozClinic is built for the first case. The agent, Sofia, is configured to capture consent in the conversation, to act under your clinic's privacy notice, and to log every exchange so there is an auditable record. The clinic remains the data controller, the responsable, which is as it should be, because the patients are your patients and the relationship is yours. The agent is the tool that carries out the data handling correctly on your behalf.
+VozClinic is built for the first case. The agent, Sofía, is configured to capture consent in the conversation, to act under your clinic's privacy notice, and to log every exchange so there is an auditable record. The clinic remains the data controller, the responsable, which is as it should be, because the patients are your patients and the relationship is yours. The agent is the tool that carries out the data handling correctly on your behalf.
 
 ## How does the agent capture patient consent?
 
-Inside the conversation, before it does anything with the data. The LFPDPPP treats consent as the hinge of lawful processing, so the agent is designed to obtain it at the point of contact rather than assume it. When a new patient reaches out, Sofia presents the clinic's privacy notice and asks the patient to agree before their information is used to book, qualify, or follow up. The consent is captured in the same thread, in the patient's language, which means it is both clear to the patient and recorded for you.
+Inside the conversation, before it does anything with the data. The LFPDPPP treats consent as the hinge of lawful processing, so the agent is designed to obtain it at the point of contact rather than assume it. When a new patient reaches out, Sofía presents the clinic's privacy notice and asks the patient to agree before their information is used to book, qualify, or follow up. The consent is captured in the same thread, in the patient's language, which means it is both clear to the patient and recorded for you.
 
 This matters because consent given in a natural WhatsApp exchange is consent the patient actually understood, not a checkbox buried in a form nobody reads. It also means the record of that consent lives in the same log as the rest of the conversation, timestamped and attributable. If a patient later asks what they agreed to, or you need to show that consent was obtained, the evidence is already there.
 
@@ -93,9 +93,9 @@ HIPAA is a US law, and VozClinic is built for clinics operating in Mexico under 
 
 ## VozClinic is available now
 
-VozClinic is available now. Book a 20-minute demo with Mateo and your clinic gets its first month free. See exactly how the agent captures consent, works under your privacy notice, and logs every conversation at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic is available now. Book a 25-minute demo. Sign up in December and there's no setup fee ($399 USD). See exactly how the agent captures consent, works under your privacy notice, and logs every conversation at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
-[Book a demo with Mateo →](/book-demo/)
+[Book a demo →](/book-demo/)
 
 <script type="application/ld+json">
 {

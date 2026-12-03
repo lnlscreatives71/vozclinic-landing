@@ -53,11 +53,11 @@ Y no está aquí para reemplazar tu recepción. Está para quitarle a tu equipo 
 
 ## Dónde encaja la IA de voz en tu clínica
 
-Piensa en la IA de voz como una sola recepción que nunca cierra y contesta en todos los canales a la vez. Para verla haciendo el trabajo más común, lee cómo un [agente de voz para reservar en tu sitio web deja que el paciente agende hablando, sin formulario](/blog/agente-voz-reservar-sitio-web-clinicas/), y para el costo de no tenerla, mira las [señales de que tu clínica está perdiendo pacientes por responder lento](/blog/senales-clinica-pierde-pacientes-respuesta-lenta/). Para el panorama completo de todo lo que hace el agente en tu clínica, empieza con la guía de [IA para clínicas médicas](/blog/ia-para-clinicas-medicas).
+Piensa en la IA de voz como una sola recepción que nunca cierra y contesta en todos los canales a la vez. Para verla haciendo el trabajo más común, lee cómo un [agente de voz para reservar en tu sitio web deja que el paciente agende hablando, sin formulario](/blog/agente-voz-reservar-sitio-web-clinicas/), y para el costo de no tenerla, mira las [señales de que tu clínica está perdiendo pacientes por responder lento](/blog/senales-clinica-pierde-pacientes-respuesta-lenta/). Para el panorama completo de todo lo que hace el agente en tu clínica, empieza con la guía de [IA para clínicas médicas](/blog/ia-para-clinicas-medicas/).
 
 ## Agenda una demo
 
-Agenda una llamada de 20 minutos y te enseñamos a Sofía contestando los casos reales de tu clínica, en español e inglés.
+Agenda una llamada de 25 minutos y te enseñamos a Sofía contestando los casos reales de tu clínica, en español e inglés.
 
 [Agenda una demo →](/agendar-demo/)
 

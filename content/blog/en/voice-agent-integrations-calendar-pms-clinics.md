@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/en/blog/voice-agent-integrations-calendar-p
 hreflang_alternate: https://www.vozclinic.com/blog/integraciones-agente-de-voz-calendario-software-clinica/
 title: "Does an AI Voice Agent Work With My Calendar and Clinic Software? Integrations Explained"
 meta_title: "Does an AI Voice Agent Integrate With My Clinic Software? | VozClinic"
-description: "Before a clinic buys an AI voice agent, the real question is whether it works with the calendar and software they already run. Here is how a bilingual AI voice agent connects to Google Calendar, Outlook, and Open Dental, and books appointments straight in. Book a demo with Mateo and get your first month free."
+description: "Before a clinic buys an AI voice agent, the real question is whether it works with the calendar and software they already run. Here is how a bilingual AI voice agent connects to Google Calendar, Outlook, and Open Dental, and books appointments straight in. Book a 25-minute demo."
 primary_keyword: "AI voice agent calendar integration clinic"
 author: Lainie Mayfield
 date: 2026-10-17
@@ -37,7 +37,7 @@ The reason this list matters is that it tells you whether the agent books into y
 
 ## How does the agent actually book an appointment into my calendar?
 
-In the conversation, while the patient is still there. When a patient reaches out on WhatsApp or by phone, the agent, Sofia, checks real availability on your connected calendar, offers the open times in the patient's language, and writes the confirmed appointment straight into that calendar. The patient gets a confirmation, your schedule gets the booking, and nobody on your staff had to retype anything. From the patient's side it feels like talking to a receptionist who had the appointment book open the whole time, because functionally that is what happened.
+In the conversation, while the patient is still there. When a patient reaches out on WhatsApp or by phone, the agent, Sofía, checks real availability on your connected calendar, offers the open times in the patient's language, and writes the confirmed appointment straight into that calendar. The patient gets a confirmation, your schedule gets the booking, and nobody on your staff had to retype anything. From the patient's side it feels like talking to a receptionist who had the appointment book open the whole time, because functionally that is what happened.
 
 This is the difference between an agent that reduces work and one that just moves it. A message-taker collects a request that someone on your team still has to read, understand, and manually enter, which means the booking is only as fast as your next free moment at the front desk. An integrated agent closes the loop itself, so the appointment is real the instant the patient agrees to it. That closed loop is also what lets the agent send the right reminders later, at 24 hours and 2 hours before the visit, because it knows about the appointment it created.
 
@@ -95,9 +95,9 @@ About 48 hours to set up the connection, followed by a 90-minute training sessio
 
 ## VozClinic is available now
 
-VozClinic is available now. Book a 20-minute demo with Mateo and your clinic gets its first month free. Bring the name of the calendar and software you run, and see the agent book a real appointment into it at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic is available now. Book a 25-minute demo. Sign up in December and there's no setup fee ($399 USD). Bring the name of the calendar and software you run, and see the agent book a real appointment into it at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
-[Book a demo with Mateo →](/book-demo/)
+[Book a demo →](/book-demo/)
 
 <script type="application/ld+json">
 {

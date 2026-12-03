@@ -53,11 +53,11 @@ Finally, read the deal, not just the monthly number. Ask what the price includes
 
 Notice the pattern. Every one of these questions is really asking the same thing: will this vendor tell you the plain truth, and does the product hold up when a real bilingual patient contacts your clinic at eleven at night. The vendors worth signing with answer all seven without spin, and the ones that dodge are telling you something. Ask them of everyone, including us, and hold every vendor to the same bar.
 
-For the deeper comparison behind question one and question five, read [AI voice agent vs chatbot for clinics](/en/blog/ai-voice-agent-vs-chatbot-clinics/), and for exactly how the bilingual foundation changes what the tool can do, see [6 things a bilingual agent does that a translated chatbot cannot](/en/blog/bilingual-agent-vs-translated-chatbot/). For the full picture of everything a clinic agent handles, start with the guide to [AI for medical clinics](/blog/ai-for-medical-clinics).
+For the deeper comparison behind question one and question five, read [AI voice agent vs chatbot for clinics](/en/blog/ai-voice-agent-vs-chatbot-clinics/), and for exactly how the bilingual foundation changes what the tool can do, see [6 things a bilingual agent does that a translated chatbot cannot](/en/blog/bilingual-agent-vs-translated-chatbot/). For the full picture of everything a clinic agent handles, start with the guide to [AI for medical clinics](/en/blog/ai-for-medical-clinics/).
 
 ## Book a demo
 
-Book a 20-minute call and we'll show you Sofía handling your clinic's real cases, in Spanish and English.
+Book a 25-minute call and we'll show you Sofía handling your clinic's real cases, in Spanish and English.
 
 [Book a demo →](/book-demo/)
 

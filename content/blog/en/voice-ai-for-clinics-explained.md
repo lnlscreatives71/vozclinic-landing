@@ -53,11 +53,11 @@ And it is not here to replace your front desk. It is there to take the repetitiv
 
 ## Where voice AI fits in your clinic
 
-Think of voice AI as one front desk that never closes and answers on every channel at once. To see it doing the most common job, read how a [website voice booking agent lets patients book by talking with no form](/en/blog/website-voice-booking-agent-clinics/), and for the cost of not having it, see the [signs your clinic is losing patients to slow response times](/en/blog/signs-clinic-losing-patients-slow-response/). For the full picture of everything the agent handles across your clinic, start with the guide to [AI for medical clinics](/blog/ai-for-medical-clinics).
+Think of voice AI as one front desk that never closes and answers on every channel at once. To see it doing the most common job, read how a [website voice booking agent lets patients book by talking with no form](/en/blog/website-voice-booking-agent-clinics/), and for the cost of not having it, see the [signs your clinic is losing patients to slow response times](/en/blog/signs-clinic-losing-patients-slow-response/). For the full picture of everything the agent handles across your clinic, start with the guide to [AI for medical clinics](/en/blog/ai-for-medical-clinics/).
 
 ## Book a demo
 
-Book a 20-minute call and we'll show you Sofía handling your clinic's real cases, in Spanish and English.
+Book a 25-minute call and we'll show you Sofía handling your clinic's real cases, in Spanish and English.
 
 [Book a demo →](/book-demo/)
 

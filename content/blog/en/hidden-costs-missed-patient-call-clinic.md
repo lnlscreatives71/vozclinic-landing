@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/en/blog/hidden-costs-missed-patient-call-cl
 hreflang_alternate: https://www.vozclinic.com/blog/costos-ocultos-llamada-perdida-clinica/
 title: "7 Hidden Costs of a Missed Patient Call at a Tijuana Clinic"
 meta_title: "7 Hidden Costs of a Missed Patient Call at a Clinic | VozClinic"
-description: "A missed call costs a clinic far more than the one booking you can see. Here are the 7 hidden costs of a missed patient call at a Tijuana clinic, and how a bilingual voice agent stops the leak. Book a demo with Mateo and get your first month free."
+description: "A missed call costs a clinic far more than the one booking you can see. Here are the 7 hidden costs of a missed patient call at a Tijuana clinic, and how a bilingual voice agent stops the leak. Book a 25-minute demo."
 primary_keyword: "cost of missed calls clinic"
 author: Lainie Mayfield
 date: 2026-10-10
@@ -72,9 +72,9 @@ No. It answers inbound calls and WhatsApp messages, and it also runs outbound re
 
 ## VozClinic is available now
 
-VozClinic is available now. Book a 20-minute demo with Mateo and your clinic gets its first month free. See how a bilingual voice agent closes the leak on every missed call at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic is available now. Book a 25-minute demo. Sign up in December and there's no setup fee ($399 USD). See how a bilingual voice agent closes the leak on every missed call at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
-[Book a demo with Mateo →](/book-demo/)
+[Book a demo →](/book-demo/)
 
 <script type="application/ld+json">
 {

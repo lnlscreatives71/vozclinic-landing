@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/en/blog/clinic-weekly-whatsapp-report-expla
 hreflang_alternate: https://www.vozclinic.com/blog/reporte-semanal-whatsapp-clinica-explicado/
 title: "What Your Clinic's Weekly WhatsApp Report Actually Tells You (and How to Act on It)"
 meta_title: "What Your Clinic's Weekly AI Voice Agent Report Tells You | VozClinic"
-description: "Once your AI voice agent is running, the weekly WhatsApp report is how you know it is working. Here is what every line of your clinic's Monday report means, how to read it in two minutes, and the action each number should trigger. Book a demo with Mateo and get your first month free."
+description: "Once your AI voice agent is running, the weekly WhatsApp report is how you know it is working. Here is what every line of your clinic's Monday report means, how to read it in two minutes, and the action each number should trigger. Book a 25-minute demo."
 primary_keyword: "AI voice agent reporting for clinics"
 author: Lainie Mayfield
 date: 2026-10-24
@@ -23,7 +23,7 @@ contact: hola@vozclinic.com
 
 Most of the attention goes to the setup. Will the agent sound natural, will it connect to your calendar, will your patients accept it. Those are the right questions to ask before you buy. But the question that decides whether the tool earns its place is one you only ask after it is live: how do I know it is actually working? A voice agent that quietly answers messages all week is doing you no good if you cannot see what it caught, what it booked, and where it needed a human. The report is the window into all of that, and reading it is a skill worth ten minutes to learn.
 
-So this post is about the part that happens after onboarding, once the agent, Sofia, is running on your clinic's WhatsApp. Every Monday you get a summary of the week, and every morning you get a shorter summary of the last 24 hours. This is what those reports contain, what each line is really telling you, and the specific move each number should prompt. Read it once and your Monday report stops being a notification you glance at and becomes the two minutes that tell you where your clinic is leaking and where it is already winning.
+So this post is about the part that happens after onboarding, once the agent, Sofía, is running on your clinic's WhatsApp. Every Monday you get a summary of the week, and every morning you get a shorter summary of the last 24 hours. This is what those reports contain, what each line is really telling you, and the specific move each number should prompt. Read it once and your Monday report stops being a notification you glance at and becomes the two minutes that tell you where your clinic is leaking and where it is already winning.
 
 **Short answer:** Your clinic's weekly VozClinic report, delivered every Monday on WhatsApp, shows you the conversations the agent handled, the appointments it booked, the messages it answered, the potential revenue it surfaced, the after-hours inquiries it caught, and the conversations it escalated to your staff. A shorter daily summary each morning covers the last 24 hours. Read together, they tell you whether the agent is recovering bookings you used to lose and where your team still needs to step in, without you having to log into anything.
 
@@ -103,9 +103,9 @@ A spike usually clusters around one new thing, a service you just started offeri
 
 ## VozClinic is available now
 
-VozClinic is available now. Book a 20-minute demo with Mateo and your clinic gets its first month free. Ask to see a sample weekly report and the daily summary, so you know exactly what you will be reading every Monday, at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic is available now. Book a 25-minute demo. Sign up in December and there's no setup fee ($399 USD). Ask to see a sample weekly report and the daily summary, so you know exactly what you will be reading every Monday, at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
-[Book a demo with Mateo →](/book-demo/)
+[Book a demo →](/book-demo/)
 
 <script type="application/ld+json">
 {

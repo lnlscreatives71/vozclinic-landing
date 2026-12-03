@@ -53,11 +53,11 @@ For a clinic serving cross-border patients in two languages, that shift is not a
 
 ## Where to read next
 
-For the full list of jobs the agent takes off your team, see [7 front-desk tasks a bilingual AI voice agent takes off your staff's plate](/en/blog/ai-voice-agent-front-desk-tasks-clinic/), and for the plain-language explanation of how the voice side works under the hood, read [voice AI for clinics, explained](/en/blog/voice-ai-for-clinics-explained/). For the complete picture of everything the agent handles, start with the guide to [AI for medical clinics](/blog/ai-for-medical-clinics).
+For the full list of jobs the agent takes off your team, see [7 front-desk tasks a bilingual AI voice agent takes off your staff's plate](/en/blog/ai-voice-agent-front-desk-tasks-clinic/), and for the plain-language explanation of how the voice side works under the hood, read [voice AI for clinics, explained](/en/blog/voice-ai-for-clinics-explained/). For the complete picture of everything the agent handles, start with the guide to [AI for medical clinics](/en/blog/ai-for-medical-clinics/).
 
 ## Book a demo
 
-Book a 20-minute call and we'll show you Sofía handling your clinic's real cases, in Spanish and English.
+Book a 25-minute call and we'll show you Sofía handling your clinic's real cases, in Spanish and English.
 
 [Book a demo →](/book-demo/)
 
