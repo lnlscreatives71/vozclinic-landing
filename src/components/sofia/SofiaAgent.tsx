@@ -4,6 +4,7 @@ import { useSession, useAgent } from '@livekit/components-react';
 import { AgentSessionProvider } from '@/components/agents-ui/agent-session-provider';
 import { AgentAudioVisualizerAura } from '@/components/agents-ui/agent-audio-visualizer-aura';
 import { useLang } from '@/context/LangContext';
+import { sofiaLines } from '@/data/content';
 import { normalizeVisitorEmail } from '@/lib/visitor-email';
 import { websiteParticipantAttributes } from '@/lib/website-token';
 
@@ -338,6 +339,23 @@ export default function SofiaAgent() {
               en: 'Your AI receptionist, live. Tap to talk — she answers in seconds, in Spanish or English.',
             })}
           </p>
+        </div>
+
+        <div className="max-w-2xl mx-auto text-center -mt-4 mb-10 sm:mb-12">
+          <p className="text-sm text-gray-400 mb-3">{t(sofiaLines.heading)}</p>
+          <div className="flex flex-wrap justify-center gap-3">
+            {sofiaLines.lines.map((line) => (
+              <a
+                key={line.href}
+                href={line.href}
+                {...(line.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                className="inline-flex items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-sm font-semibold text-white hover:border-teal hover:text-teal-light transition-colors"
+              >
+                <span className="text-gray-400 font-normal">{t(line.label)}</span>
+                {line.display}
+              </a>
+            ))}
+          </div>
         </div>
 
         {phase === 'live' && email && proof ? (
