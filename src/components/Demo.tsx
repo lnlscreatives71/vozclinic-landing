@@ -47,7 +47,7 @@ export default function Demo() {
           {/* CTA link */}
           <a
             href={bookingUrl}
-            className="inline-flex items-center gap-2 text-gold font-semibold hover:underline underline-offset-2"
+            className="inline-flex items-center gap-2 text-teal-dark font-semibold hover:underline underline-offset-2"
           >
             {t({ es: 'Agenda una llamada de demo →', en: 'Book a demo call →' })}
           </a>

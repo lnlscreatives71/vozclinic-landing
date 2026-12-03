@@ -39,7 +39,7 @@ export default function Calculator() {
             </p>
             <a
               href={calculatorUrl(lang)}
-              className="inline-flex items-center gap-2 bg-gold hover:bg-gold-muted text-white font-bold text-base px-8 py-4 rounded-xl transition-colors"
+              className="inline-flex items-center gap-2 bg-white hover:bg-teal-light text-teal-dark font-bold text-base px-8 py-4 rounded-xl transition-colors"
             >
               {t({ es: 'Abrir la calculadora →', en: 'Open the calculator →' })}
             </a>

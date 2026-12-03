@@ -76,7 +76,7 @@ export default function TopBar() {
                     className="block rounded-xl px-3.5 py-2.5 hover:bg-teal/5 transition-colors"
                   >
                     <span className="block text-charcoal">{p.label[lang]}</span>
-                    <span className="block text-gray-400 text-xs font-normal mt-0.5">
+                    <span className="block text-gray-600 text-xs font-normal mt-0.5">
                       {p.blurb[lang]}
                     </span>
                   </a>
@@ -112,21 +112,21 @@ export default function TopBar() {
               hrefLang="es"
               className={`px-1.5 sm:px-2 py-1 rounded transition-colors ${
                 lang === 'es'
-                  ? 'hidden sm:inline text-teal bg-teal/10'
-                  : 'text-gray-400 hover:text-charcoal'
+                  ? 'hidden sm:inline text-teal-dark bg-teal/10'
+                  : 'text-gray-600 hover:text-charcoal'
               }`}
               aria-current={lang === 'es' ? 'page' : undefined}
             >
               ES
             </a>
-            <span className="hidden sm:inline text-gray-300 select-none">|</span>
+            <span className="hidden sm:inline text-gray-300 select-none" aria-hidden="true">|</span>
             <a
               href="/en/"
               hrefLang="en"
               className={`px-1.5 sm:px-2 py-1 rounded transition-colors ${
                 lang === 'en'
-                  ? 'hidden sm:inline text-teal bg-teal/10'
-                  : 'text-gray-400 hover:text-charcoal'
+                  ? 'hidden sm:inline text-teal-dark bg-teal/10'
+                  : 'text-gray-600 hover:text-charcoal'
               }`}
               aria-current={lang === 'en' ? 'page' : undefined}
             >
@@ -160,7 +160,7 @@ export default function TopBar() {
               aria-label={t({ es: 'Menú principal', en: 'Main menu' })}
             >
               <div className="section-container px-4 sm:px-6 py-3 text-sm font-semibold text-charcoal">
-                <p className="px-3 pt-2 pb-1 text-xs font-semibold uppercase tracking-wide text-gray-400">
+                <p className="px-3 pt-2 pb-1 text-xs font-semibold uppercase tracking-wide text-gray-600">
                   {t({ es: 'Funciones', en: 'Features' })}
                 </p>
                 {featureNavPages.map((p) => (

@@ -47,7 +47,7 @@ export default function FinalCTA() {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
           <a
             href={bookDemoUrl(lang)}
-            className="w-full sm:w-auto inline-flex items-center justify-center bg-gold text-white font-bold px-8 py-4 rounded-xl text-base hover:bg-gold-muted transition-colors shadow-2xl shadow-black/20"
+            className="w-full sm:w-auto inline-flex items-center justify-center bg-white text-teal-dark font-bold px-8 py-4 rounded-xl text-base hover:bg-teal-light transition-colors shadow-2xl shadow-black/20"
           >
             {t(finalCta.ctaDemo)}
           </a>
