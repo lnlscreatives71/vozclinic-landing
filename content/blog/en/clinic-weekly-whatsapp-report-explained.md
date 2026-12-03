@@ -7,6 +7,7 @@ description: "Once your AI voice agent is running, the weekly WhatsApp report is
 primary_keyword: "AI voice agent reporting for clinics"
 author: Lainie Mayfield
 date: 2026-10-24
+updated: 2026-12-02
 slug: clinic-weekly-whatsapp-report-explained
 pair: clinic-weekly-whatsapp-report-explained
 image: vozclinic-weekly-whatsapp-report-hero-EN.webp
@@ -71,6 +72,12 @@ After-hours catches are the proof of the leak you were living with. This line co
 
 Escalations are the opposite kind of signal, and just as valuable. An escalation is the agent correctly deciding a conversation needs a human and handing it to your staff. A steady, modest escalation rate is healthy: it means the agent knows its limits. A spike is information. If escalations jump, read a few of them, because they usually cluster around one new thing, a service you started offering, a question you never taught the agent, a situation that genuinely needs a person. Either you teach the agent the answer and the escalations drop, or you confirm that those conversations should always reach a human. Both outcomes make your setup better, which is why the escalation line is the one that quietly improves the agent over time.
 
+## What do response speed and reactivations tell me?
+
+Two more lines are worth a glance. The first is how fast the agent responded. In cross-border booking the clinic that answers first usually wins the patient, and the agent replies the moment a message or call comes in, day or night, instead of whenever your front desk has a free minute. Treat that immediate response as the baseline you are paying for, and notice if anything ever slows it, such as a flood of escalations pulling conversations to your staff.
+
+The second is reactivations of past patients, the number most clinics never used to track because nobody had time to chase inactive patients by hand. It tells you whether you are winning back patients you already earned, which is almost always cheaper than finding new ones. If it is low, the agent usually has not been pointed at your inactive-patient list yet, or the recall rules need tightening; both are quick fixes. If it is healthy, watch it month over month, because a steady trickle of returning patients adds up quietly over a year.
+
 ## Where your judgment still sits
 
 The report hands you the facts; the decisions are still yours. The agent will tell you bookings dipped, but you decide whether that is a pricing problem, a seasonal lull, or a service gap. It will tell you escalations spiked, but you decide what to teach it and what to keep human. It will estimate potential revenue, but you decide what that is really worth against your own books. None of that is a weakness of the tool. It is the correct division of labor: the agent counts and surfaces, you interpret and act. A tool that claimed to make those calls for you would be overstepping, and you would be right not to trust it.
@@ -79,7 +86,7 @@ The clinics that get the most from the agent are the ones that spend ten minutes
 
 ## Where to read next
 
-Start with the hub, [AI for medical clinics: what a bilingual voice agent actually does](https://www.vozclinic.com/en/blog/ai-for-medical-clinics/), for the full picture of what the agent handles. Then read the companion listicle, [6 numbers to watch in your clinic's weekly voice agent report](https://www.vozclinic.com/en/blog/numbers-to-watch-weekly-voice-agent-report/), for a quick-reference version of the metrics above, and [9 things to have ready before your clinic's AI voice agent goes live](https://www.vozclinic.com/en/blog/clinic-voice-agent-onboarding-checklist/) to set the agent up so its reports are accurate from week one.
+Start with the hub, [AI for medical clinics: what a bilingual voice agent actually does](https://www.vozclinic.com/en/blog/ai-for-medical-clinics/), for the full picture of what the agent handles. Then read [9 things to have ready before your clinic's AI voice agent goes live](https://www.vozclinic.com/en/blog/clinic-voice-agent-onboarding-checklist/) to set the agent up so its reports are accurate from week one.
 
 ## Frequently asked questions
 
