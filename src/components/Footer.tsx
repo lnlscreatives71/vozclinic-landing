@@ -22,7 +22,7 @@ export default function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
           {/* Brand column */}
           <div className="col-span-2 md:col-span-1">
-            <a href="/" className="inline-block" aria-label="VozClinic">
+            <a href="/" className="inline-flex items-center min-h-[44px]" aria-label="VozClinic">
               <img
                 src="/brand/vozclinic-logo-white.svg"
                 alt="VozClinic"
@@ -35,18 +35,18 @@ export default function Footer() {
             <p className="text-sm mt-3 leading-relaxed text-gray-400">
               Tijuana, Baja California, MX
             </p>
-            <div className="mt-3 space-y-1 text-sm">
-              <a href="mailto:hola@vozclinic.com" className="block hover:text-white transition-colors">
+            <div className="mt-2 text-sm">
+              <a href="mailto:hola@vozclinic.com" className="flex items-center min-h-[44px] hover:text-white transition-colors">
                 hola@vozclinic.com
               </a>
-              <a href="https://wa.me/526633154686" target="_blank" rel="noopener noreferrer" className="block hover:text-white transition-colors">
+              <a href="https://wa.me/526633154686" target="_blank" rel="noopener noreferrer" className="flex items-center min-h-[44px] hover:text-white transition-colors">
                 WhatsApp +52 663 315 4686
               </a>
             </div>
-            <div className="mt-4 space-y-1 text-sm">
+            <div className="mt-3 text-sm">
               <p className="text-gray-400">{t({ es: 'Prueba a Sofía:', en: 'Try Sofía:' })}</p>
               {sofiaLines.lines.map((line) => (
-                <a key={line.href} href={line.href} className="block hover:text-white transition-colors">
+                <a key={line.href} href={line.href} className="flex items-center min-h-[44px] hover:text-white transition-colors">
                   {t(line.label)}: {line.display}
                 </a>
               ))}
@@ -59,15 +59,15 @@ export default function Footer() {
           {/* Link columns */}
           {linkGroups.map((group, gIdx) => (
             <div key={gIdx}>
-              <h3 className="text-white font-semibold text-sm mb-4">
+              <h3 className="text-white font-semibold text-sm mb-2">
                 {t(group.label)}
               </h3>
-              <ul className="space-y-2.5">
+              <ul>
                 {group.links.map((link, lIdx) => (
                   <li key={lIdx}>
                     <a
                       href={localizeHref(link.href)}
-                      className="text-sm hover:text-white transition-colors"
+                      className="inline-flex items-center min-h-[44px] text-sm hover:text-white transition-colors"
                     >
                       {t(link.label)}
                     </a>
