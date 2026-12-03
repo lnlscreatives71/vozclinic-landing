@@ -1,0 +1,38 @@
+/* VozClinic brand tokens: the one place colors, type and shape are defined.
+   The site mixes light and dark sections (owner decision, 2026-12-02), so
+   there are two surfaces; a section picks one, there is no global swap.
+   Values match what the site uses today; later redesign PRs change them here.
+   Contrast notes are WCAG ratios for normal-size text. */
+:root {
+  /* Light surface */
+  --vc-light-bg: #FAFAF7;        /* off-white page canvas */
+  --vc-light-surface: #FFFFFF;   /* cards on the light canvas */
+  --vc-light-fg: #1F2937;        /* charcoal text, 14.6:1 on bg */
+  --vc-light-muted: #4B5563;     /* secondary text, 7.3:1 on bg */
+  --vc-light-border: #E5E7EB;
+
+  /* Dark surface */
+  --vc-dark-bg: #1F2937;         /* charcoal sections, footer */
+  --vc-dark-surface: #2B3748;
+  --vc-dark-fg: #FFFFFF;         /* 14.7:1 on bg */
+  --vc-dark-muted: #9CA3AF;      /* secondary text, 6.4:1 on bg */
+  --vc-dark-border: rgba(255, 255, 255, 0.12);
+
+  /* Brand accents */
+  --vc-accent: #008080;          /* teal: CTAs and key accents. White on it: 4.8:1 */
+  --vc-accent-hover: #006666;    /* teal-dark: hover, and teal text on light (7.3:1) */
+  --vc-accent-tint: #E0F2F2;     /* teal-light: tints, teal-band button hover */
+  --vc-accent-2: #C9A961;        /* gold: links on dark, premium badges. Never a fill under white text */
+  --vc-accent-2-deep: #B8943E;   /* gold-muted */
+  --vc-whatsapp: #25D366;        /* third-party mark: WhatsApp button only */
+
+  /* Type: DM Sans everywhere, weights 400 and 700 */
+  --vc-font-display: "DM Sans", system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --vc-font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --vc-weight-regular: 400;
+  --vc-weight-bold: 700;
+
+  /* Shape and spacing */
+  --vc-radius: 8px;
+  --vc-space: 8px;               /* baseline grid unit */
+}
