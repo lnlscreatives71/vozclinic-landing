@@ -67,7 +67,7 @@ export default function Footer() {
                   <li key={lIdx}>
                     <a
                       href={localizeHref(link.href)}
-                      className="inline-flex items-center min-h-[44px] text-sm hover:text-white transition-colors"
+                      className="inline-flex items-center min-h-[44px] min-w-[44px] text-sm hover:text-white transition-colors"
                     >
                       {t(link.label)}
                     </a>
