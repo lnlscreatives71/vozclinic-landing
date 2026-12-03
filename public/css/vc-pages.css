@@ -1,12 +1,17 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,700;1,9..40,700&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;1,14..32,400;1,14..32,500&display=swap');
+/* Content styles for the standalone pages in public/ (legal, booking,
+   referral). Ported from the retired css/style.css onto brand/tokens.css:
+   DM Sans, token colors, no header/footer/background rules. The site header,
+   footer and WhatsApp launcher come from scripts/inject-chrome.mjs and are
+   styled by the main CSS bundle, which every page loads before this file.
+   Element rules are scoped to main.vc-page so they never reach the chrome. */
 
 /* ==========================================================================
-   Design Tokens & Modern Mesh Backgrounds
+   Legacy variable names, now aliases of brand/tokens.css
    ========================================================================== */
 :root {
-  --bg-color: #FAFAF7;         /* Warm Off-white */
-  --primary-teal: #008080;     /* Primary Brand Teal */
-  --text-charcoal: #1F2937;    /* Body text Charcoal */
+  --bg-color: var(--vc-light-bg);         /* Warm Off-white */
+  --primary-teal: var(--vc-accent);     /* Primary Brand Teal */
+  --text-charcoal: var(--vc-light-fg);    /* Body text Charcoal */
   --card-bg: rgba(255, 255, 255, 0.85);
   
   /* Borders */
@@ -16,7 +21,7 @@
   /* Accent & Semantic Colors */
   --color-success: #16A34A;    /* Semantic Green for YES fit */
   --color-error: #DC2626;      /* Semantic Red for errors */
-  --accent-gold: #D4AF37;      /* Gold reserved for premium moments */
+  --accent-gold: var(--vc-accent-2);      /* Gold reserved for premium moments */
   
   /* Layout constraints */
   --max-width: 1040px;         /* Expanded to fit two-column hero beautifully */
@@ -30,61 +35,7 @@
   }
 }
 
-/* ==========================================================================
-   Reset & Core Styles
-   ========================================================================== */
-*, *::before, *::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-html {
-  font-size: 16px;
-  scroll-behavior: smooth;
-  background-color: var(--bg-color);
-  color: var(--text-charcoal);
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  -webkit-font-smoothing: antialiased;
-}
-
-body {
-  font-size: 1rem;
-  line-height: 1.6;
-  font-weight: 400;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  position: relative;
-  overflow-x: hidden;
-}
-
-/* Glowing Mesh Background Auras */
-body::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  right: -10%;
-  width: 50vw;
-  height: 50vw;
-  background: radial-gradient(circle, rgba(0, 128, 128, 0.08) 0%, rgba(0, 128, 128, 0) 70%);
-  z-index: -1;
-  pointer-events: none;
-}
-
-body::after {
-  content: '';
-  position: absolute;
-  top: 60vh;
-  left: -10%;
-  width: 45vw;
-  height: 45vw;
-  background: radial-gradient(circle, rgba(212, 175, 87, 0.04) 0%, rgba(212, 175, 87, 0) 70%);
-  z-index: -1;
-  pointer-events: none;
-}
-
-main {
+main.vc-page {
   flex: 1;
   width: 100%;
   max-width: var(--max-width);
@@ -95,20 +46,20 @@ main {
 /* ==========================================================================
    Typography Rules
    ========================================================================== */
-h1, h2, h3, h4, .font-heading {
-  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+.vc-page h1, .vc-page h2, .vc-page h3, .vc-page h4, .font-heading {
+  font-family: var(--vc-font-display);
   font-weight: 700;
   color: var(--text-charcoal);
   line-height: 1.15;
 }
 
-h1 {
+.vc-page h1 {
   font-size: clamp(2.5rem, 5.5vw, 3.5rem); /* Extremely bold premium h1 */
   margin-bottom: 1.25rem;
   letter-spacing: -0.03em;
 }
 
-h2 {
+.vc-page h2 {
   font-size: clamp(1.75rem, 4vw, 2.25rem);
   margin-bottom: 1.75rem;
   letter-spacing: -0.02em;
@@ -116,7 +67,7 @@ h2 {
   position: relative;
 }
 
-h2::after {
+.vc-page h2::after {
   content: '';
   display: block;
   width: 40px;
@@ -126,18 +77,18 @@ h2::after {
   border-radius: 2px;
 }
 
-h3 {
+.vc-page h3 {
   font-size: 1.3rem;
   margin-bottom: 0.75rem;
   letter-spacing: -0.01em;
 }
 
-p, li, label, textarea, input {
-  font-family: 'Inter', sans-serif;
+.vc-page p, .vc-page li, .vc-page label, .vc-page textarea, .vc-page input {
+  font-family: var(--vc-font-body);
 }
 
-p {
-  color: #4B5563;
+.vc-page p {
+  color: var(--vc-light-muted);
   font-size: 1.025rem;
   margin-bottom: 1.5rem;
 }
@@ -146,7 +97,7 @@ p {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  font-family: 'Inter', sans-serif;
+  font-family: var(--vc-font-body);
   font-size: 0.8125rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -159,69 +110,9 @@ p {
 }
 
 /* ==========================================================================
-   Interactive Navigation & Header
-   ========================================================================== */
-header {
-  width: 100%;
-  border-bottom: 1px solid var(--border-card);
-  background-color: rgba(250, 250, 247, 0.75);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  position: sticky;
-  top: 0;
-  z-index: 100;
-}
-
-.nav-container {
-  max-width: var(--max-width);
-  margin: 0 auto;
-  padding: 1.125rem 1.5rem;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.logo-link {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  text-decoration: none;
-  color: var(--text-charcoal);
-  transition: transform 0.2s ease;
-}
-
-.logo-link:hover {
-  transform: scale(1.02);
-}
-
-.logo-text {
-  font-family: 'DM Sans', sans-serif;
-  font-weight: 700;
-  font-size: 1.35rem;
-  letter-spacing: -0.02em;
-}
-
-.lang-toggle {
-  font-family: 'Inter', sans-serif;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--primary-teal);
-  text-decoration: none;
-  padding: 0.45rem 1rem;
-  border: 1.5px solid var(--primary-teal);
-  border-radius: 9999px;
-  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.lang-toggle:hover {
-  background-color: var(--primary-teal);
-  color: #FFFFFF;
-}
-
-/* ==========================================================================
    Section Layouts & 2-Column Hero
    ========================================================================== */
-section {
+.vc-page section {
   padding-block-start: var(--section-gap);
   display: flex;
   flex-direction: column;
@@ -251,7 +142,7 @@ section {
 .hero-subhead {
   font-size: clamp(1.125rem, 3.5vw, 1.3rem);
   line-height: 1.55;
-  color: #4B5563;
+  color: var(--vc-light-muted);
   margin-top: 0.75rem;
   margin-bottom: 2rem;
 }
@@ -261,7 +152,7 @@ section {
   display: inline-flex;
   align-items: center;
   gap: 0.75rem;
-  font-family: 'Inter', sans-serif;
+  font-family: var(--vc-font-body);
   font-weight: 600;
   font-size: 1.05rem;
   color: #FFFFFF;
@@ -275,7 +166,7 @@ section {
 }
 
 .hero-cta:hover {
-  background-color: #006666;
+  background-color: var(--vc-accent-hover);
   transform: translateY(-2px);
   box-shadow: 0 15px 30px -5px rgba(0, 128, 128, 0.4);
 }
@@ -426,7 +317,7 @@ section {
 }
 
 .step-num {
-  font-family: 'DM Sans', sans-serif;
+  font-family: var(--vc-font-display);
   font-size: 1.5rem;
   font-weight: 700;
   color: var(--primary-teal);
@@ -445,7 +336,7 @@ section {
 
 .step-description {
   font-size: 0.95rem;
-  color: #4B5563;
+  color: var(--vc-light-muted);
   line-height: 1.55;
   margin-bottom: 0;
 }
@@ -488,7 +379,7 @@ section {
 }
 
 .fit-title.no {
-  color: #4B5563;
+  color: var(--vc-light-muted);
 }
 
 .fit-list {
@@ -502,7 +393,7 @@ section {
   display: flex;
   gap: 0.75rem;
   font-size: 0.95rem;
-  color: #374151;
+  color: var(--vc-light-fg);
   line-height: 1.5;
 }
 
@@ -517,7 +408,7 @@ section {
   margin-top: 2rem;
   font-size: 0.95rem;
   line-height: 1.6;
-  color: #4B5563;
+  color: var(--vc-light-muted);
   padding: 1rem 1.25rem;
   border-left: 3px solid var(--primary-teal);
   background-color: rgba(0, 128, 128, 0.03);
@@ -554,7 +445,7 @@ section {
 .calc-subtitle {
   text-align: center;
   font-size: 0.95rem;
-  color: #6B7280;
+  color: var(--vc-light-muted);
   margin-bottom: 2rem;
 }
 
@@ -627,7 +518,7 @@ section {
 }
 
 .calc-reward {
-  font-family: 'DM Sans', sans-serif;
+  font-family: var(--vc-font-display);
   font-size: clamp(2.25rem, 5vw, 3rem);
   font-weight: 700;
   color: var(--primary-teal);
@@ -636,7 +527,7 @@ section {
 }
 
 .calc-value-badge {
-  font-family: 'Inter', sans-serif;
+  font-family: var(--vc-font-body);
   font-size: 0.8125rem;
   font-weight: 600;
   color: var(--accent-gold);
@@ -651,7 +542,7 @@ section {
 
 .calc-explainer {
   font-size: 0.95rem;
-  color: #4B5563;
+  color: var(--vc-light-muted);
   max-width: 480px;
   margin-bottom: 0;
 }
@@ -703,10 +594,10 @@ section {
 }
 
 .form-label {
-  font-family: 'Inter', sans-serif;
+  font-family: var(--vc-font-body);
   font-size: 0.875rem;
   font-weight: 600;
-  color: #374151;
+  color: var(--vc-light-fg);
 }
 
 .form-label span.required {
@@ -741,20 +632,20 @@ section {
   box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.15);
 }
 
-textarea.input-field {
+.vc-page textarea.input-field {
   resize: vertical;
   min-height: 110px;
 }
 
 .field-description {
   font-size: 0.8125rem;
-  color: #6B7280;
+  color: var(--vc-light-muted);
   margin-top: 0.25rem;
 }
 
 .char-counter {
   font-size: 0.75rem;
-  color: #9CA3AF;
+  color: var(--vc-light-muted);
   align-self: flex-end;
   margin-top: 0.25rem;
 }
@@ -794,7 +685,7 @@ textarea.input-field {
   cursor: pointer;
   font-size: 0.95rem;
   font-weight: 500;
-  color: #374151;
+  color: var(--vc-light-fg);
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
   min-height: 48px;
   user-select: none;
@@ -850,7 +741,7 @@ textarea.input-field {
 
 /* Submit Button */
 .btn-submit {
-  font-family: 'Inter', sans-serif;
+  font-family: var(--vc-font-body);
   font-weight: 600;
   font-size: 1.05rem;
   color: #FFFFFF;
@@ -870,7 +761,7 @@ textarea.input-field {
 }
 
 .btn-submit:hover {
-  background-color: #006666;
+  background-color: var(--vc-accent-hover);
   transform: translateY(-2px);
   box-shadow: 0 15px 30px -5px rgba(0, 128, 128, 0.3);
 }
@@ -880,7 +771,7 @@ textarea.input-field {
 }
 
 .btn-submit:disabled {
-  background-color: #9CA3AF;
+  background-color: var(--vc-light-muted);
   cursor: not-allowed;
   transform: none;
   box-shadow: none;
@@ -962,7 +853,7 @@ textarea.input-field {
 .faq-content {
   padding: 0 1.75rem 1.35rem 1.75rem;
   font-size: 0.975rem;
-  color: #4B5563;
+  color: var(--vc-light-muted);
   line-height: 1.6;
   border-top: 1px solid transparent;
 }
@@ -974,65 +865,6 @@ textarea.input-field {
 
 .faq-item[open] .faq-content {
   border-top-color: var(--border-card);
-}
-
-/* ==========================================================================
-   Footer & Legal (Section 6)
-   ========================================================================== */
-footer {
-  margin-block-start: var(--section-gap);
-  border-top: 1px solid var(--border-card);
-  padding: 4rem 0;
-  text-align: center;
-  background-color: rgba(250, 250, 247, 0.5);
-  backdrop-filter: blur(10px);
-}
-
-.footer-content {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 0 1.5rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1.25rem;
-}
-
-.footer-text {
-  font-size: 1.05rem;
-  color: #4B5563;
-  line-height: 1.6;
-  max-width: 580px;
-}
-
-.footer-text a {
-  color: var(--primary-teal);
-  text-decoration: none;
-  font-weight: 600;
-  border-bottom: 2px solid rgba(0, 128, 128, 0.15);
-  padding-bottom: 2px;
-  transition: all 0.2s ease;
-}
-
-.footer-text a:hover {
-  color: #006666;
-  border-bottom-color: #006666;
-}
-
-.footer-signature {
-  font-weight: 600;
-  color: var(--text-charcoal);
-  margin-top: 0.5rem;
-}
-
-.footer-legal {
-  font-size: 0.75rem; /* 12px small print */
-  color: #9CA3AF;
-  line-height: 1.6;
-  max-width: 680px;
-  margin-top: 2rem;
-  border-top: 1px dashed var(--border-card);
-  padding-top: 2rem;
 }
 
 /* ==========================================================================
@@ -1069,7 +901,7 @@ footer {
 }
 
 .btn-secondary {
-  font-family: 'Inter', sans-serif;
+  font-family: var(--vc-font-body);
   font-weight: 600;
   font-size: 0.95rem;
   color: var(--primary-teal);
@@ -1090,3 +922,15 @@ footer {
   background-color: var(--primary-teal);
   color: #FFFFFF;
 }
+
+/* Page-specific notes that used to sit in each page's own footer (contact
+   line, referral-program fine print). The shared site footer follows. */
+.page-note {
+  border-top: 1px solid var(--vc-light-border);
+  margin: 3rem 0 0;
+  padding: 2rem 0 3rem;
+  text-align: center;
+}
+.vc-page .page-note p { margin: 0 auto 0.75rem; max-width: 40rem; }
+.page-note a { color: var(--vc-accent-hover); font-weight: 600; }
+.vc-page .page-note .page-note-fine { font-size: 0.85rem; line-height: 1.6; }

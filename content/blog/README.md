@@ -40,5 +40,5 @@ omits that image (the post still builds). Keep them small (WebP, well under
 To run only the blog: `npm run build:blog`.
 
 Each post gets an `Article`/`BlogPosting` JSON-LD block, a self-referencing
-canonical, `hreflang` alternates, and a sitemap entry. Pages reuse the shared
-`/css/style.css` so they match the privacy/terms pages.
+canonical, `hreflang` alternates, and a sitemap entry. Pages use the site header, footer and CSS
+bundle (rendered by `renderChrome` in `src/entry-server.tsx`).
