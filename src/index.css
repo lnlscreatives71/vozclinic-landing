@@ -79,11 +79,6 @@
     padding-right: 1.5rem;
   }
 
-  .dot-grid {
-    background-image: radial-gradient(circle, #CBD5E1 1.5px, transparent 1.5px);
-    background-size: 28px 28px;
-  }
-
   /* Gentle nudge so the "Talk to Sofía" callout catches the eye without
      being annoying. */
   .sofia-nudge {

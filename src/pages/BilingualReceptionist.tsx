@@ -71,7 +71,7 @@ export default function BilingualReceptionist({ initialLang = 'es' }: { initialL
         }}
         items={[
           {
-            icon: '🌐',
+            icon: 'globe',
             t: { es: 'Detecta el idioma', en: 'Detects the language' },
             d: {
               es: 'Identifica si el paciente escribe en español o en inglés y contesta igual, por WhatsApp o por teléfono.',
@@ -79,7 +79,7 @@ export default function BilingualReceptionist({ initialLang = 'es' }: { initialL
             },
           },
           {
-            icon: '🗣️',
+            icon: 'languages',
             t: { es: 'Inglés natural, no traducción', en: 'Natural English, not translation' },
             d: {
               es: 'Probada con pacientes reales de San Diego, Los Ángeles y Phoenix.',
@@ -87,7 +87,7 @@ export default function BilingualReceptionist({ initialLang = 'es' }: { initialL
             },
           },
           {
-            icon: '📅',
+            icon: 'calendar-days',
             t: { es: 'Agenda la cita', en: 'Books the appointment' },
             d: {
               es: 'Revisa disponibilidad real y confirma la cita en la misma conversación.',
@@ -95,7 +95,7 @@ export default function BilingualReceptionist({ initialLang = 'es' }: { initialL
             },
           },
           {
-            icon: '🔔',
+            icon: 'bell-ring',
             t: { es: 'Recordatorios en su idioma', en: 'Reminders in the patient’s language' },
             d: {
               es: 'Cada paciente recibe sus recordatorios y seguimientos en el idioma en que te habló.',
@@ -103,7 +103,7 @@ export default function BilingualReceptionist({ initialLang = 'es' }: { initialL
             },
           },
           {
-            icon: '🧭',
+            icon: 'compass',
             t: { es: 'Indicaciones para cruzar la frontera', en: 'Border-crossing directions' },
             d: {
               es: 'Envía en inglés cómo cruzar, dónde estacionarse y qué tomar en cuenta antes de llegar.',
@@ -111,7 +111,7 @@ export default function BilingualReceptionist({ initialLang = 'es' }: { initialL
             },
           },
           {
-            icon: '🛡️',
+            icon: 'shield-check',
             t: { es: 'Escala cuando importa', en: 'Escalates when it matters' },
             d: {
               es: 'Emergencias, quejas y casos complejos pasan a tu equipo en segundos.',

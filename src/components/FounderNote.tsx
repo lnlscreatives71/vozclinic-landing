@@ -28,8 +28,7 @@ export default function FounderNote() {
                   loading="eager"
                 />
                 {/* Overlay label */}
-                <div className="absolute bottom-0 left-0 right-0 rounded-b-2xl px-3 py-2 text-center"
-                  style={{ background: 'linear-gradient(to top, rgba(0,0,0,0.6), transparent)' }}>
+                <div className="absolute bottom-0 left-0 right-0 rounded-b-2xl px-3 py-2 text-center bg-charcoal/75">
                   <p className="text-white text-xs font-semibold">Lainie Mayfield</p>
                   <p className="text-white/70 text-[10px]">Tijuana, BC</p>
                 </div>

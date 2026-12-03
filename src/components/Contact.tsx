@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from 'react';
+import Icon from './Icon';
 import { useLang } from '../context/LangContext';
 import { waUrl } from '../utils/links';
 
@@ -81,11 +82,11 @@ export default function Contact() {
               WhatsApp
             </a>
             <a href="mailto:hola@vozclinic.com" className="flex items-center gap-3 text-charcoal font-semibold hover:text-teal transition-colors">
-              <span className="w-9 h-9 rounded-full bg-teal/10 text-teal flex items-center justify-center" aria-hidden="true">@</span>
+              <span className="w-9 h-9 rounded-full bg-teal/10 text-teal flex items-center justify-center"><Icon name="mail" className="w-5 h-5" /></span>
               hola@vozclinic.com
             </a>
             <a href="tel:+526633154686" className="flex items-center gap-3 text-charcoal font-semibold hover:text-teal transition-colors">
-              <span className="w-9 h-9 rounded-full bg-teal/10 text-teal flex items-center justify-center" aria-hidden="true">☎</span>
+              <span className="w-9 h-9 rounded-full bg-teal/10 text-teal flex items-center justify-center"><Icon name="phone" className="w-5 h-5" /></span>
               +52 663 315 4686
             </a>
           </div>

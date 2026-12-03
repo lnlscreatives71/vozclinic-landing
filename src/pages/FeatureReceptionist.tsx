@@ -1,4 +1,5 @@
 import { LangProvider, useLang } from '../context/LangContext';
+import Icon, { type IconName } from '../components/Icon';
 import type { Lang } from '../types/lang';
 import TopBar from '../components/TopBar';
 import FloatingWhatsApp from '../components/FloatingWhatsApp';
@@ -87,16 +88,16 @@ function Hero() {
 function Capabilities() {
   const { t } = useLang();
   const items = [
-    { icon: '📞', t: { es: 'Contesta 24/7', en: 'Answers 24/7' }, d: { es: 'Cada llamada y mensaje, sin buzón y sin horario de oficina.', en: 'Every call and message, no voicemail and no office-hours gap.' } },
-    { icon: '📅', t: { es: 'Agenda citas', en: 'Books appointments' }, d: { es: 'Califica al paciente y agenda directo en tu calendario.', en: 'Qualifies the patient and books straight into your calendar.' } },
-    { icon: '🔁', t: { es: 'Reactivación de listas', en: 'List reactivation' }, d: { es: 'Contacta a pacientes dormidos y los vuelve a agendar.', en: 'Reaches dormant patients and gets them booked again.' } },
-    { icon: '🔔', t: { es: 'Recall de pacientes', en: 'Patient recall' }, d: { es: 'Avisa a quien ya toca limpieza, retoque o seguimiento.', en: 'Nudges anyone due for a cleaning, touch-up, or follow-up.' } },
-    { icon: '💬', t: { es: 'Seguimientos post-cita', en: 'Post-appointment follow-ups' }, d: { es: 'Da seguimiento después del tratamiento, en su idioma.', en: 'Follows up after treatment, in the patient’s language.' } },
-    { icon: '🗓️', t: { es: 'Reagenda y cancelaciones', en: 'Reschedules & cancellations' }, d: { es: 'Mueve, confirma y llena huecos sin llamadas manuales.', en: 'Moves, confirms, and fills gaps with no manual calls.' } },
-    { icon: '🎁', t: { es: 'Promociones y campañas', en: 'Promotions & campaigns' }, d: { es: 'Lanza una oferta, responde dudas y agenda a quien dice que sí.', en: 'Launches an offer, answers questions, and books the yeses.' } },
-    { icon: '🛡️', t: { es: 'Verificación de seguros e intake', en: 'Insurance verification & intake' }, d: { es: 'Recopila datos y resuelve dudas de cobertura antes de la cita.', en: 'Collects details and clears coverage questions before the visit.' } },
-    { icon: '🌐', t: { es: 'Bilingüe de verdad', en: 'Genuinely bilingual' }, d: { es: 'Detecta el idioma y cambia a media conversación.', en: 'Detects the language and switches mid-conversation.' } },
-  ];
+    { icon: 'phone', t: { es: 'Contesta 24/7', en: 'Answers 24/7' }, d: { es: 'Cada llamada y mensaje, sin buzón y sin horario de oficina.', en: 'Every call and message, no voicemail and no office-hours gap.' } },
+    { icon: 'calendar-days', t: { es: 'Agenda citas', en: 'Books appointments' }, d: { es: 'Califica al paciente y agenda directo en tu calendario.', en: 'Qualifies the patient and books straight into your calendar.' } },
+    { icon: 'repeat', t: { es: 'Reactivación de listas', en: 'List reactivation' }, d: { es: 'Contacta a pacientes dormidos y los vuelve a agendar.', en: 'Reaches dormant patients and gets them booked again.' } },
+    { icon: 'bell-ring', t: { es: 'Recall de pacientes', en: 'Patient recall' }, d: { es: 'Avisa a quien ya toca limpieza, retoque o seguimiento.', en: 'Nudges anyone due for a cleaning, touch-up, or follow-up.' } },
+    { icon: 'message-circle', t: { es: 'Seguimientos post-cita', en: 'Post-appointment follow-ups' }, d: { es: 'Da seguimiento después del tratamiento, en su idioma.', en: 'Follows up after treatment, in the patient’s language.' } },
+    { icon: 'calendar-clock', t: { es: 'Reagenda y cancelaciones', en: 'Reschedules & cancellations' }, d: { es: 'Mueve, confirma y llena huecos sin llamadas manuales.', en: 'Moves, confirms, and fills gaps with no manual calls.' } },
+    { icon: 'gift', t: { es: 'Promociones y campañas', en: 'Promotions & campaigns' }, d: { es: 'Lanza una oferta, responde dudas y agenda a quien dice que sí.', en: 'Launches an offer, answers questions, and books the yeses.' } },
+    { icon: 'shield-check', t: { es: 'Verificación de seguros e intake', en: 'Insurance verification & intake' }, d: { es: 'Recopila datos y resuelve dudas de cobertura antes de la cita.', en: 'Collects details and clears coverage questions before the visit.' } },
+    { icon: 'globe', t: { es: 'Bilingüe de verdad', en: 'Genuinely bilingual' }, d: { es: 'Detecta el idioma y cambia a media conversación.', en: 'Detects the language and switches mid-conversation.' } },
+  ] satisfies ({ icon: IconName } & Record<string, unknown>)[];
   return (
     <section className="bg-offwhite py-24" id="capacidades">
       <div className="section-container">
@@ -111,7 +112,7 @@ function Capabilities() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {items.map((it, i) => (
             <div key={i} className="bg-white border border-gray-100 rounded-2xl p-6 hover:border-teal/30 hover:shadow-lg transition-all">
-              <div className="w-11 h-11 grid place-items-center rounded-xl bg-teal/10 text-xl mb-4" aria-hidden="true">{it.icon}</div>
+              <div className="w-11 h-11 grid place-items-center rounded-xl bg-teal/10 text-teal mb-4"><Icon name={it.icon} /></div>
               <h3 className="font-semibold text-charcoal mb-1.5">{t(it.t)}</h3>
               <p className="text-gray-500 text-sm leading-relaxed">{t(it.d)}</p>
             </div>
@@ -125,13 +126,13 @@ function Capabilities() {
 function Channels() {
   const { t } = useLang();
   const channels = [
-    { icon: '🟢', name: 'WhatsApp', d: { es: 'Voz y texto, el canal que tus pacientes ya usan.', en: 'Voice and text, the channel your patients already use.' } },
-    { icon: '✈️', name: 'Telegram', d: { es: 'Misma recepcionista, misma consistencia.', en: 'Same receptionist, same consistency.' } },
-    { icon: '💼', name: 'Slack', d: { es: 'Para equipos que coordinan por Slack.', en: 'For teams that coordinate over Slack.' } },
-    { icon: '💬', name: 'SMS', d: { es: 'Cuando tu clínica prefiere mensaje de texto.', en: 'When your clinic prefers a text message.' } },
-    { icon: '📱', name: { es: 'Línea de voz', en: 'Voice line' }, d: { es: 'Número dedicado para llamadas entrantes y salientes.', en: 'A dedicated number for inbound and outbound calls.' } },
-    { icon: '🌐', name: { es: 'Tu sitio web', en: 'Your website' }, d: { es: 'Integrada para agendar por voz sin salir de la página.', en: 'Embedded to book by voice without leaving the page.' } },
-  ];
+    { icon: 'message-circle', name: 'WhatsApp', d: { es: 'Voz y texto, el canal que tus pacientes ya usan.', en: 'Voice and text, the channel your patients already use.' } },
+    { icon: 'send', name: 'Telegram', d: { es: 'Misma recepcionista, misma consistencia.', en: 'Same receptionist, same consistency.' } },
+    { icon: 'briefcase', name: 'Slack', d: { es: 'Para equipos que coordinan por Slack.', en: 'For teams that coordinate over Slack.' } },
+    { icon: 'message-circle', name: 'SMS', d: { es: 'Cuando tu clínica prefiere mensaje de texto.', en: 'When your clinic prefers a text message.' } },
+    { icon: 'smartphone', name: { es: 'Línea de voz', en: 'Voice line' }, d: { es: 'Número dedicado para llamadas entrantes y salientes.', en: 'A dedicated number for inbound and outbound calls.' } },
+    { icon: 'globe', name: { es: 'Tu sitio web', en: 'Your website' }, d: { es: 'Integrada para agendar por voz sin salir de la página.', en: 'Embedded to book by voice without leaving the page.' } },
+  ] satisfies ({ icon: IconName } & Record<string, unknown>)[];
   return (
     <section className="bg-white py-24" id="canales">
       <div className="section-container">
@@ -149,7 +150,7 @@ function Channels() {
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-5">
           {channels.map((c, i) => (
             <div key={i} className="flex items-start gap-4 bg-offwhite border border-gray-100 rounded-2xl p-5">
-              <span className="text-2xl shrink-0" aria-hidden="true">{c.icon}</span>
+              <span className="shrink-0 text-teal"><Icon name={c.icon} className="w-7 h-7" /></span>
               <div>
                 <div className="font-semibold text-charcoal">{typeof c.name === 'string' ? c.name : t(c.name)}</div>
                 <p className="text-gray-500 text-sm leading-relaxed mt-0.5">{t(c.d)}</p>

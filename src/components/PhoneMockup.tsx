@@ -1,12 +1,8 @@
+import Icon from './Icon';
+
 export default function PhoneMockup() {
   return (
     <div className="relative mx-auto" style={{ width: 285, maxWidth: '100%' }}>
-      {/* Subtle glow behind phone */}
-      <div
-        className="absolute inset-0 rounded-[44px] blur-2xl opacity-25"
-        style={{ background: 'radial-gradient(ellipse, #008080 0%, transparent 70%)' }}
-        aria-hidden="true"
-      />
 
       {/* Phone outer frame */}
       <div className="relative rounded-[44px] bg-[#0D0D0D] p-[10px] shadow-2xl shadow-black/50">
@@ -31,7 +27,7 @@ export default function PhoneMockup() {
             </div>
             {/* Icons placeholder */}
             <div className="flex gap-3 text-[#7FD4C6] text-xs shrink-0">
-              <span>📞</span>
+              <Icon name="phone" className="w-4 h-4" />
               <span>⋮</span>
             </div>
           </div>
@@ -98,7 +94,7 @@ export default function PhoneMockup() {
               Mensaje
             </div>
             <div className="w-8 h-8 rounded-full bg-[#075E54] flex items-center justify-center text-white text-xs">
-              ➤
+              <Icon name="send" className="w-4 h-4" />
             </div>
           </div>
         </div>
@@ -110,7 +106,7 @@ export default function PhoneMockup() {
         style={{ minWidth: 130 }}
       >
         <div className="flex items-center gap-2">
-          <span className="text-teal text-lg">⚡</span>
+          <span className="text-teal"><Icon name="zap" className="w-5 h-5" /></span>
           <div>
             <p className="text-[10px] font-bold text-charcoal leading-none">Respuesta</p>
             <p className="text-[10px] text-teal font-semibold mt-0.5">&lt; 2 segundos</p>

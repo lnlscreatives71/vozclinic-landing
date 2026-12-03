@@ -68,7 +68,7 @@ export default function DentalAnsweringService({ initialLang = 'es' }: { initial
         }}
         items={[
           {
-            icon: '📞',
+            icon: 'phone',
             t: { es: 'Contesta fuera de horario', en: 'Answers after hours' },
             d: {
               es: 'Llamadas y WhatsApp de noche, en fin de semana y a la hora de la comida, sin buzón.',
@@ -76,7 +76,7 @@ export default function DentalAnsweringService({ initialLang = 'es' }: { initial
             },
           },
           {
-            icon: '📅',
+            icon: 'calendar-days',
             t: { es: 'Agenda la cita', en: 'Books the appointment' },
             d: {
               es: 'Ofrece un horario abierto y lo confirma en tu calendario o en Open Dental.',
@@ -84,7 +84,7 @@ export default function DentalAnsweringService({ initialLang = 'es' }: { initial
             },
           },
           {
-            icon: '🦷',
+            icon: 'smile',
             t: { es: 'Recall de limpiezas', en: 'Cleaning recall' },
             d: {
               es: 'Avisa a los pacientes a quienes ya les toca limpieza o revisión anual y los agenda.',
@@ -92,7 +92,7 @@ export default function DentalAnsweringService({ initialLang = 'es' }: { initial
             },
           },
           {
-            icon: '🗓️',
+            icon: 'calendar-clock',
             t: { es: 'Llena huecos de cancelación', en: 'Fills cancellation gaps' },
             d: {
               es: 'Cuando alguien cancela, ofrece el espacio a quien espera cita.',
@@ -100,7 +100,7 @@ export default function DentalAnsweringService({ initialLang = 'es' }: { initial
             },
           },
           {
-            icon: '🛡️',
+            icon: 'shield-check',
             t: { es: 'Datos del seguro antes de la cita', en: 'Insurance details before the visit' },
             d: {
               es: 'Recopila los datos del seguro dental para que tu equipo esté listo antes de que llegue el paciente.',
@@ -108,7 +108,7 @@ export default function DentalAnsweringService({ initialLang = 'es' }: { initial
             },
           },
           {
-            icon: '🚨',
+            icon: 'siren',
             t: { es: 'Urgencias a tu equipo', en: 'Emergencies to your team' },
             d: {
               es: 'Una urgencia dental escala a tu línea designada en segundos. Sofía nunca da diagnósticos.',
