@@ -73,7 +73,7 @@ const practices: Practice[] = [
     ],
   },
   {
-    icon: 'heart',
+    icon: 'sprout',
     name: { es: 'Clínicas de fertilidad', en: 'Fertility clinics' },
     pain: {
       es: 'Parejas de Estados Unidos que investigan tratamientos en México escriben de noche con preguntas delicadas sobre costos, tiempos y el primer paso, y necesitan una respuesta clara y discreta en su idioma.',
