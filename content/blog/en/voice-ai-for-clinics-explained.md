@@ -3,6 +3,7 @@ title: "Voice AI for Clinics, Explained: What It Is and How It Works"
 meta_title: "Voice AI for Clinics: What It Is and How It Works | VozClinic"
 description: "Voice AI for clinics is a bilingual agent that talks with patients, books appointments, and answers questions in real time. Here is what it actually is and how it works, in plain language. Book a demo."
 date: 2026-08-15
+updated: 2026-12-02
 author: Lainie Mayfield
 slug: voice-ai-for-clinics-explained
 pair: voice-ai-explained
@@ -35,9 +36,7 @@ That loop, listen, understand, respond, repeats for the length of the conversati
 
 ## Why "bilingual" is not a feature, it is the point
 
-For a Tijuana clinic, the single most useful thing about voice AI is that one agent handles English and Spanish equally well, and can switch mid-sentence when a patient does. More than 70 percent of medical tourism patients in Mexico come from the United States, so a large share of the people reaching your clinic will open in English or slide between the two languages without warning. A human front desk usually solves this with one bilingual staff member who becomes a bottleneck the moment they step away.
-
-Voice AI removes that bottleneck because the language is built in, not bolted on. It is not translating your Spanish answers into clumsy English on the fly. It holds a real conversation in each language, with the border-crossing details a San Diego or Phoenix patient actually asks about. That is why we treat bilingual as the foundation of the product rather than a checkbox on a feature list. In this market, an agent that only works smoothly in one language is only doing half the job.
+For a Tijuana clinic, the most useful thing about voice AI is that one agent handles English and Spanish equally well and switches mid-sentence when a patient does. More than 70 percent of medical tourism patients in Mexico come from the United States, and a human front desk usually covers that with one bilingual staff member who becomes a bottleneck the moment they step away. Voice AI removes the bottleneck because the language is built in, not bolted on. For what that looks like in a real conversation, see [6 things a bilingual agent does that a translated chatbot cannot](/en/blog/bilingual-agent-vs-translated-chatbot/).
 
 ## What it looks like when a patient uses it
 
