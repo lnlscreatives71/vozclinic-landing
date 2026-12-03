@@ -71,7 +71,7 @@ export default function FAQ() {
         {/* Two-column accordion */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-12 gap-y-0">
           {/* Column 1 */}
-          <div className="bg-white rounded-2xl px-6 py-2 border border-gray-100">
+          <div className="bg-white rounded-lg px-6 py-2 border border-gray-100">
             {col1.map((item, idx) => (
               <FAQItem
                 key={idx}
@@ -85,7 +85,7 @@ export default function FAQ() {
           </div>
 
           {/* Column 2 */}
-          <div className="bg-white rounded-2xl px-6 py-2 border border-gray-100 mt-4 lg:mt-0">
+          <div className="bg-white rounded-lg px-6 py-2 border border-gray-100 mt-4 lg:mt-0">
             {col2.map((item, idx) => (
               <FAQItem
                 key={idx + half}

@@ -26,7 +26,7 @@ export default function Demo() {
 
           {/* Product video */}
           <div
-            className="relative rounded-3xl overflow-hidden mb-8 bg-charcoal shadow-2xl shadow-charcoal/20 ring-1 ring-charcoal/5"
+            className="relative rounded-lg overflow-hidden mb-8 bg-charcoal ring-1 ring-charcoal/5"
             style={{ aspectRatio: '16 / 9' }}
           >
             <video

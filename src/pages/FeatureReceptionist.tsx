@@ -54,13 +54,13 @@ function Hero() {
         <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
           <a
             href={bookDemoUrl(lang)}
-            className="inline-flex items-center bg-teal text-white font-semibold px-6 py-3.5 rounded-xl hover:bg-teal-dark transition-colors"
+            className="inline-flex items-center bg-teal text-white font-semibold px-6 py-3.5 rounded-lg hover:bg-teal-dark transition-colors"
           >
             {t({ es: 'Agenda una demo →', en: 'Book a demo →' })}
           </a>
           <a
             href={calculatorUrl(lang)}
-            className="inline-flex items-center border border-gray-300 text-charcoal font-semibold px-6 py-3.5 rounded-xl hover:bg-charcoal/5 transition-colors"
+            className="inline-flex items-center border border-gray-300 text-charcoal font-semibold px-6 py-3.5 rounded-lg hover:bg-charcoal/5 transition-colors"
           >
             {t({ es: 'Calcula tu ROI', en: 'Calculate your ROI' })}
           </a>
@@ -111,8 +111,8 @@ function Capabilities() {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {items.map((it, i) => (
-            <div key={i} className="bg-white border border-gray-100 rounded-2xl p-6 hover:border-teal/30 hover:shadow-lg transition-all">
-              <div className="w-11 h-11 grid place-items-center rounded-xl bg-teal/10 text-teal mb-4"><Icon name={it.icon} /></div>
+            <div key={i} className="bg-white border border-gray-100 rounded-lg p-6 hover:border-teal/30 transition-all">
+              <div className="w-11 h-11 grid place-items-center rounded-lg bg-teal/10 text-teal mb-4"><Icon name={it.icon} /></div>
               <h3 className="font-semibold text-charcoal mb-1.5">{t(it.t)}</h3>
               <p className="text-gray-500 text-sm leading-relaxed">{t(it.d)}</p>
             </div>
@@ -149,7 +149,7 @@ function Channels() {
         </div>
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-5">
           {channels.map((c, i) => (
-            <div key={i} className="flex items-start gap-4 bg-offwhite border border-gray-100 rounded-2xl p-5">
+            <div key={i} className="flex items-start gap-4 bg-offwhite border border-gray-100 rounded-lg p-5">
               <span className="shrink-0 text-teal"><Icon name={c.icon} className="w-7 h-7" /></span>
               <div>
                 <div className="font-semibold text-charcoal">{typeof c.name === 'string' ? c.name : t(c.name)}</div>
@@ -176,7 +176,7 @@ function CTA() {
         </p>
         <a
           href={bookDemoUrl(lang)}
-          className="inline-flex items-center bg-white text-teal font-bold px-8 py-4 rounded-xl hover:bg-white/90 transition-colors"
+          className="inline-flex items-center bg-white text-teal font-bold px-8 py-4 rounded-lg hover:bg-white/90 transition-colors"
         >
           {t({ es: 'Agenda una demo →', en: 'Book a demo →' })}
         </a>

@@ -40,7 +40,7 @@
   .vc-doc .lede { font-size: 18px; color: #374151; }
 
   .vc-doc .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin: 18px 0 4px; }
-  .vc-doc .card { background: #fff; border-radius: 14px; padding: 24px; box-shadow: 0 1px 4px rgba(31,41,55,0.08); border-top: 4px solid var(--teal); }
+  .vc-doc .card { background: #fff; border: 1px solid var(--muted); border-radius: var(--vc-radius); padding: 24px; border-top: 4px solid var(--teal); }
   .vc-doc .card.addon { border-top-color: var(--gold); }
   .vc-doc .card .tag { font-family: var(--heading); font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px; color: var(--teal); }
   .vc-doc .card.addon .tag { color: var(--gold); }
@@ -49,17 +49,16 @@
   .vc-doc .note { font-size: 13.5px; color: #6B7280; margin-top: 10px; }
 
   .vc-doc ul.inc { list-style: none; margin: 14px 0 4px; }
-  .vc-doc ul.inc li { padding: 12px 16px 12px 42px; position: relative; background: #fff; border: 1px solid var(--muted); border-radius: 10px; margin-bottom: 10px; font-size: 15.5px; color: #374151; }
+  .vc-doc ul.inc li { padding: 12px 16px 12px 42px; position: relative; background: #fff; border: 1px solid var(--muted); border-radius: var(--vc-radius); margin-bottom: 10px; font-size: 15.5px; color: #374151; }
   .vc-doc ul.inc li::before { content: ""; position: absolute; left: 16px; top: 20px; width: 9px; height: 9px; border-radius: 50%; background: var(--teal); }
 
   .vc-doc .final-cta {
     margin-top: 56px;
     background: var(--teal);
-    border-radius: 18px;
+    border-radius: var(--vc-radius);
     color: var(--offwhite);
     padding: 44px 32px;
     text-align: center;
-    box-shadow: 0 10px 25px rgba(0, 128, 128, 0.2);
   }
   .vc-doc .final-cta h3 { font-family: var(--heading); font-size: 26px; font-weight: 700; margin-bottom: 10px; color: #fff; }
   .vc-doc .final-cta p { margin: 0 auto 24px; font-size: 16.5px; color: rgba(250,250,247,0.92); max-width: 580px; }
@@ -71,11 +70,11 @@
     font-weight: 700;
     font-size: 15px;
     padding: 13px 30px;
-    border-radius: 100px;
+    border-radius: var(--vc-radius);
     text-decoration: none;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
-  .vc-doc .final-cta a.btn:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+  .vc-doc .final-cta a.btn:hover { transform: translateY(-1px); }
 </style>
 </head>
 <body>

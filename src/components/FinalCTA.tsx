@@ -25,13 +25,13 @@ export default function FinalCTA() {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
           <a
             href={bookDemoUrl(lang)}
-            className="w-full sm:w-auto inline-flex items-center justify-center bg-white text-teal-dark font-bold px-8 py-4 rounded-xl text-base hover:bg-teal-light transition-colors shadow-2xl shadow-black/20"
+            className="w-full sm:w-auto inline-flex items-center justify-center bg-white text-teal-dark font-bold px-8 py-4 rounded-lg text-base hover:bg-teal-light transition-colors"
           >
             {t(finalCta.ctaDemo)}
           </a>
           <a
             href={waUrl}
-            className="w-full sm:w-auto inline-flex items-center justify-center bg-transparent text-white font-semibold px-8 py-4 rounded-xl text-base border-2 border-white/60 hover:bg-white/10 transition-colors"
+            className="w-full sm:w-auto inline-flex items-center justify-center bg-transparent text-white font-semibold px-8 py-4 rounded-lg text-base border-2 border-white/60 hover:bg-white/10 transition-colors"
           >
             {t(finalCta.ctaWhatsapp)}
           </a>

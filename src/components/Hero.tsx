@@ -31,13 +31,13 @@ export default function Hero() {
             <div className="flex flex-col sm:flex-row items-center lg:items-start gap-3 mb-10">
               <a
                 href={bookDemoUrl(lang)}
-                className="w-full sm:w-auto inline-flex items-center justify-center whitespace-nowrap bg-teal text-white font-semibold px-7 py-4 rounded-xl text-base hover:bg-teal-dark transition-colors shadow-lg shadow-teal/20"
+                className="w-full sm:w-auto inline-flex items-center justify-center whitespace-nowrap bg-teal text-white font-semibold px-7 py-4 rounded-lg text-base hover:bg-teal-dark transition-colors"
               >
                 {t(hero.primaryCta)}
               </a>
               <a
                 href={demoUrl}
-                className="w-full sm:w-auto inline-flex items-center justify-center whitespace-nowrap text-charcoal font-semibold px-4 py-4 rounded-xl text-base hover:text-teal transition-colors"
+                className="w-full sm:w-auto inline-flex items-center justify-center whitespace-nowrap text-charcoal font-semibold px-4 py-4 rounded-lg text-base hover:text-teal transition-colors"
               >
                 {t(hero.secondaryCta)}
               </a>

@@ -37,7 +37,7 @@ export default function Pricing() {
 
         {/* Time-limited promotion */}
         {promoLive && (
-          <div className="max-w-3xl mx-auto -mt-6 mb-12 rounded-2xl border border-gold/40 bg-gold/10 px-6 py-5 text-left sm:text-center">
+          <div className="max-w-3xl mx-auto -mt-6 mb-12 rounded-lg border border-gold/40 bg-gold/10 px-6 py-5 text-left sm:text-center">
             <h3 className="font-bold text-charcoal">{t(pricing.promo.title)}</h3>
             <p className="text-sm text-charcoal/80 mt-1 leading-relaxed">{t(pricing.promo.body)}</p>
             <a href={bookDemoUrl(lang)} className="inline-block mt-2 text-sm font-semibold text-teal-dark hover:text-charcoal underline underline-offset-2">
@@ -52,17 +52,17 @@ export default function Pricing() {
             <div
               key={idx}
               className={`
-                relative flex flex-col rounded-2xl p-7 transition-all duration-300
+                relative flex flex-col rounded-lg p-7 transition-all duration-300
                 ${plan.highlight
-                  ? 'bg-teal text-white shadow-2xl shadow-teal/30 ring-2 ring-teal scale-[1.02]'
-                  : 'bg-offwhite border border-gray-100 hover:border-teal/30 hover:shadow-lg'
+                  ? 'bg-teal text-white ring-2 ring-teal scale-[1.02]'
+                  : 'bg-offwhite border border-gray-100 hover:border-teal/30'
                 }
               `}
             >
               {/* Recommended badge */}
               {plan.highlight && (
                 <div className="absolute -top-3.5 left-1/2 -translate-x-1/2">
-                  <span className="inline-block bg-gold text-charcoal text-xs font-bold px-3 py-1 rounded-full shadow whitespace-nowrap">
+                  <span className="inline-block bg-gold text-charcoal text-xs font-bold px-3 py-1 rounded-full whitespace-nowrap">
                     {t({ es: 'Más popular', en: 'Most popular' })}
                   </span>
                 </div>
@@ -98,7 +98,7 @@ export default function Pricing() {
               <a
                 href={bookDemoUrl(lang)}
                 className={`
-                  w-full text-center font-semibold text-sm px-4 py-3 rounded-xl transition-colors
+                  w-full text-center font-semibold text-sm px-4 py-3 rounded-lg transition-colors
                   ${plan.highlight
                     ? 'bg-white text-teal hover:bg-teal-light'
                     : 'bg-teal text-white hover:bg-teal-dark'

@@ -18,17 +18,17 @@ export default function FounderNote() {
               <div className="relative w-48 h-60 md:w-56 md:h-72 mx-auto md:mx-0">
                 {/* Teal border offset */}
                 <div
-                  className="absolute -inset-1.5 rounded-3xl border-2 border-teal/30"
+                  className="absolute -inset-1.5 rounded-lg border-2 border-teal/30"
                   aria-hidden="true"
                 />
                 <img
                   src="/lainie.png"
                   alt={founder.photoAlt}
-                  className="relative w-full h-full object-cover rounded-2xl"
+                  className="relative w-full h-full object-cover rounded-lg"
                   loading="eager"
                 />
                 {/* Overlay label */}
-                <div className="absolute bottom-0 left-0 right-0 rounded-b-2xl px-3 py-2 text-center bg-charcoal/75">
+                <div className="absolute bottom-0 left-0 right-0 rounded-b-lg px-3 py-2 text-center bg-charcoal/75">
                   <p className="text-white text-xs font-semibold">Lainie Mayfield</p>
                   <p className="text-white/70 text-[10px]">Tijuana, BC</p>
                 </div>
@@ -39,7 +39,7 @@ export default function FounderNote() {
                 href={waUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 bg-[#25D366] text-charcoal font-semibold text-sm px-5 py-3 rounded-xl hover:opacity-90 transition-opacity shadow-md shadow-green-500/20 mx-auto md:mx-0"
+                className="inline-flex items-center gap-2.5 bg-[#25D366] text-charcoal font-semibold text-sm px-5 py-3 rounded-lg hover:opacity-90 transition-opacity mx-auto md:mx-0"
               >
                 {/* WhatsApp icon */}
                 <svg viewBox="0 0 24 24" fill="currentColor" className="w-4.5 h-4.5 w-5 h-5" aria-hidden="true">

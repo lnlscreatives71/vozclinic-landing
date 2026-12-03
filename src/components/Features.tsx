@@ -50,11 +50,11 @@ export default function Features() {
             <div
               key={idx}
               className={`
-                group relative rounded-2xl p-7 border transition-all duration-300 hover:-translate-y-0.5
+                group relative rounded-lg p-7 border transition-all duration-300 hover:-translate-y-0.5
                 ${colSpans[idx]}
                 ${tealBg[idx]
-                  ? 'bg-teal/5 border-teal/20 hover:border-teal/40 hover:shadow-lg hover:shadow-teal/10'
-                  : 'bg-offwhite border-gray-100 hover:border-teal/30 hover:shadow-md'
+                  ? 'bg-teal/5 border-teal/20 hover:border-teal/40'
+                  : 'bg-offwhite border-gray-100 hover:border-teal/30'
                 }
               `}
             >
@@ -76,7 +76,7 @@ export default function Features() {
               {/* Decorative corner mark for wide tiles */}
               {tealBg[idx] && (
                 <div
-                  className="absolute top-0 right-0 w-20 h-20 opacity-10 rounded-2xl overflow-hidden pointer-events-none"
+                  className="absolute top-0 right-0 w-20 h-20 opacity-10 rounded-lg overflow-hidden pointer-events-none"
                   aria-hidden="true"
                 >
                   <div className="w-full h-full bg-teal rounded-bl-full" />

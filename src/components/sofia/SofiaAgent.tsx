@@ -132,7 +132,7 @@ function SofiaLive({ email, proof, onEnd }: { email: string; proof: string; onEn
         </p>
         <button
           onClick={onEnd}
-          className="inline-flex items-center justify-center bg-teal text-white font-semibold px-6 py-3 rounded-xl hover:bg-teal-dark transition-colors"
+          className="inline-flex items-center justify-center bg-teal text-white font-semibold px-6 py-3 rounded-lg hover:bg-teal-dark transition-colors"
         >
           {t({ es: 'Reintentar', en: 'Try again' })}
         </button>
@@ -146,7 +146,7 @@ function SofiaLive({ email, proof, onEnd }: { email: string; proof: string; onEn
         <LiveOrb onEnd={onEnd} />
         <button
           onClick={onEnd}
-          className="inline-flex items-center gap-2 bg-white/10 text-white font-semibold px-6 py-3 rounded-xl border border-white/20 hover:bg-white/15 transition-colors"
+          className="inline-flex items-center gap-2 bg-white/10 text-white font-semibold px-6 py-3 rounded-lg border border-white/20 hover:bg-white/15 transition-colors"
         >
           <span aria-hidden="true">✕</span>
           {t({ es: 'Terminar llamada', en: 'End call' })}
@@ -171,7 +171,7 @@ function SofiaIdle({ onStart }: { onStart: () => void }) {
       />
       <button
         onClick={onStart}
-        className="inline-flex items-center gap-3 bg-teal text-white font-semibold text-lg px-8 py-4 rounded-2xl shadow-lg shadow-teal/25 hover:bg-teal-dark transition-colors"
+        className="inline-flex items-center gap-3 bg-teal text-white font-semibold text-lg px-8 py-4 rounded-lg hover:bg-teal-dark transition-colors"
       >
         <Icon name="mic" className="w-6 h-6" />
         {t({ es: 'Hablar con Sofía', en: 'Talk to Sofía' })}
@@ -282,7 +282,7 @@ function SofiaEmailGate({
           setError(null);
         }}
         disabled={pending}
-        className="w-full rounded-xl bg-white text-charcoal px-4 py-3"
+        className="w-full rounded-lg bg-white text-charcoal px-4 py-3"
         placeholder={t({ es: 'tu@clinica.com', en: 'you@clinic.com' })}
       />
       {error ? <p className="text-sm text-red-300">{error}</p> : null}
@@ -296,7 +296,7 @@ function SofiaEmailGate({
         <button
           type="submit"
           disabled={pending}
-          className="inline-flex items-center gap-3 bg-teal text-white font-semibold px-8 py-3 rounded-2xl hover:bg-teal-dark transition-colors disabled:opacity-60"
+          className="inline-flex items-center gap-3 bg-teal text-white font-semibold px-8 py-3 rounded-lg hover:bg-teal-dark transition-colors disabled:opacity-60"
         >
           {pending
             ? t({ es: 'Revisando…', en: 'Checking…' })
@@ -305,7 +305,7 @@ function SofiaEmailGate({
         <button
           type="button"
           onClick={onCancel}
-          className="inline-flex items-center px-6 py-3 rounded-2xl border border-white/20 text-white hover:bg-white/10 transition-colors"
+          className="inline-flex items-center px-6 py-3 rounded-lg border border-white/20 text-white hover:bg-white/10 transition-colors"
         >
           {t({ es: 'Cancelar', en: 'Cancel' })}
         </button>
