@@ -57,7 +57,7 @@ Para la lista completa de tareas que el agente le quita a tu equipo, mira las [7
 
 ## Agenda una demo
 
-Agenda una llamada de 20 minutos y te enseñamos a Sofía contestando los casos reales de tu clínica, en español e inglés.
+Agenda una llamada de 25 minutos y te enseñamos a Sofía contestando los casos reales de tu clínica, en español e inglés.
 
 [Agenda una demo →](/agendar-demo/)
 

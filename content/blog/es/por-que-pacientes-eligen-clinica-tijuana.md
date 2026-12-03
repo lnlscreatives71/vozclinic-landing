@@ -52,7 +52,7 @@ Cada razón de esta lista se reduce a lo mismo: la clínica que responde rápido
 
 ## Agenda una demo
 
-Agenda una llamada de 20 minutos y te enseñamos a Sofía contestando los casos reales de tu clínica, en español e inglés.
+Agenda una llamada de 25 minutos y te enseñamos a Sofía contestando los casos reales de tu clínica, en español e inglés.
 
 [Agenda una demo →](/agendar-demo/)
 

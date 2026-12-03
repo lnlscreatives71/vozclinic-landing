@@ -53,7 +53,7 @@ Para la comparación más grande de formatos, lee [agente de voz con IA vs chatb
 
 ## Agenda una demo
 
-Agenda una llamada de 20 minutos y te enseñamos a Sofía contestando los casos reales de tu clínica, en español e inglés.
+Agenda una llamada de 25 minutos y te enseñamos a Sofía contestando los casos reales de tu clínica, en español e inglés.
 
 [Agenda una demo →](/agendar-demo/)
 

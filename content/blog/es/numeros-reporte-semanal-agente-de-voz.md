@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/blog/numeros-reporte-semanal-agente-de-voz/
 hreflang_alternate: https://www.vozclinic.com/en/blog/numbers-to-watch-weekly-voice-agent-report/
 title: "6 números que debes vigilar en el reporte semanal del agente de voz de tu clínica"
 meta_title: "6 números que vigilar en el reporte de tu agente de voz | VozClinic"
-description: "Cómo medir un agente de voz con IA para tu clínica: los 6 números del reporte semanal de WhatsApp que de verdad importan, qué te dice cada uno y qué hacer. Agenda una demo de 20 minutos."
+description: "Cómo medir un agente de voz con IA para tu clínica: los 6 números del reporte semanal de WhatsApp que de verdad importan, qué te dice cada uno y qué hacer. Agenda una demo de 25 minutos."
 primary_keyword: "cómo medir un agente de voz con IA para clínicas"
 author: Lainie Mayfield
 date: 2026-10-24
@@ -100,7 +100,7 @@ Sí. El agente corre campañas de recordatorio y reactivación hacia pacientes q
 
 ## VozClinic ya está disponible
 
-VozClinic ya está disponible. Agenda una demo de 20 minutos. Si contratas en diciembre, no pagas la implementación ($399 USD). Pide ver un reporte semanal de ejemplo para que sepas exactamente cuáles seis números vas a estar vigilando, en [www.vozclinic.com](https://www.vozclinic.com), o manda tus preguntas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic ya está disponible. Agenda una demo de 25 minutos. Si contratas en diciembre, no pagas la implementación ($399 USD). Pide ver un reporte semanal de ejemplo para que sepas exactamente cuáles seis números vas a estar vigilando, en [www.vozclinic.com](https://www.vozclinic.com), o manda tus preguntas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
 [Agenda una demo →](/agendar-demo/)
 

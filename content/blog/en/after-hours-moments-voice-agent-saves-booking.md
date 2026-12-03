@@ -1,7 +1,7 @@
 ---
 title: "8 After-Hours Moments Where a Voice Agent Saves a Booking"
 meta_title: "8 After-Hours Clinic Booking Moments a Voice Agent Saves | VozClinic"
-description: "The after-hours clinic booking you never see is the one that got away at 11pm. Here are 8 real after-hours moments where a bilingual AI voice agent turns a message into a confirmed appointment. Book a 20-minute demo."
+description: "The after-hours clinic booking you never see is the one that got away at 11pm. Here are 8 real after-hours moments where a bilingual AI voice agent turns a message into a confirmed appointment. Book a 25-minute demo."
 primary_keyword: "after-hours clinic booking"
 author: Lainie Mayfield
 date: 2026-09-05
@@ -91,7 +91,7 @@ Yes. It is bilingual by design, identifies the patient's language, and responds 
 
 ## VozClinic is available now
 
-VozClinic is live and open to clinics today. Book a 20-minute demo and watch Sofía handle your clinic's real after-hours cases in English and Spanish, and if it fits you can start onboarding the same week. Sign up in December and there's no setup fee ($399 USD).
+VozClinic is live and open to clinics today. Book a 25-minute demo and watch Sofía handle your clinic's real after-hours cases in English and Spanish, and if it fits you can start onboarding the same week. Sign up in December and there's no setup fee ($399 USD).
 
 [Book a demo →](/book-demo/)
 

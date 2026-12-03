@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/en/blog/ways-voice-agent-books-med-spa/
 hreflang_alternate: https://www.vozclinic.com/blog/formas-agente-voz-agenda-med-spa/
 title: "6 Med Spa Bookings a Bilingual Voice Agent Captures While You're With a Client"
 meta_title: "6 Med Spa Bookings a Voice Agent Captures While You're Busy | VozClinic"
-description: "Your providers can't answer the phone mid-treatment, so the bookings slip away. Here are 6 med spa bookings a bilingual AI voice agent captures while you're with a client, from consult requests to promo replies. Book a 20-minute demo."
+description: "Your providers can't answer the phone mid-treatment, so the bookings slip away. Here are 6 med spa bookings a bilingual AI voice agent captures while you're with a client, from consult requests to promo replies. Book a 25-minute demo."
 primary_keyword: "med spa booking automation"
 author: Lainie Mayfield
 date: 2026-09-26
@@ -83,7 +83,7 @@ Yes. When you run a WhatsApp campaign, the agent answers every reply in the clie
 
 ## VozClinic is available now
 
-VozClinic is live and open to med spas today. Book a 20-minute demo and watch Sofía handle your spa's real cases in English and Spanish, and if it fits you can start onboarding the same week, with most clinics answering live clients within about a week. Sign up in December and there's no setup fee ($399 USD).
+VozClinic is live and open to med spas today. Book a 25-minute demo and watch Sofía handle your spa's real cases in English and Spanish, and if it fits you can start onboarding the same week, with most clinics answering live clients within about a week. Sign up in December and there's no setup fee ($399 USD).
 
 [Book a demo →](/book-demo/)
 

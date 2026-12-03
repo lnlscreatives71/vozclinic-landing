@@ -50,7 +50,7 @@ The channel is the foundation, and the work sits on top of it. The same receptio
 
 ## Book a demo
 
-Book a 20-minute call and we'll show you Sofía handling your clinic's real cases, in Spanish and English.
+Book a 25-minute call and we'll show you Sofía handling your clinic's real cases, in Spanish and English.
 
 [Book a demo →](/book-demo/)
 

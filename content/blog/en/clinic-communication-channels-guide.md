@@ -1,7 +1,7 @@
 ---
 title: "Clinic Communication Channels: WhatsApp vs Voice vs SMS vs Telegram"
 meta_title: "Clinic Communication Channels: WhatsApp vs Voice vs SMS | VozClinic"
-description: "WhatsApp, voice calls, SMS, or Telegram? A plain guide to clinic communication channels for a bilingual, cross-border practice, and how one AI voice agent can cover all of them at once. Book a 20-minute demo."
+description: "WhatsApp, voice calls, SMS, or Telegram? A plain guide to clinic communication channels for a bilingual, cross-border practice, and how one AI voice agent can cover all of them at once. Book a 25-minute demo."
 primary_keyword: "clinic communication channels"
 author: Lainie Mayfield
 date: 2026-09-05
@@ -89,7 +89,7 @@ VozClinic starts at $299 USD per month for a single doctor and location, with hi
 
 ## VozClinic is available now
 
-VozClinic is live and open to clinics today. Book a 20-minute demo and watch Sofía handle your clinic's real cases in English and Spanish, and if it fits you can start onboarding the same week, with most clinics answering live patients within about a week. Sign up in December and there's no setup fee ($399 USD).
+VozClinic is live and open to clinics today. Book a 25-minute demo and watch Sofía handle your clinic's real cases in English and Spanish, and if it fits you can start onboarding the same week, with most clinics answering live patients within about a week. Sign up in December and there's no setup fee ($399 USD).
 
 [Book a demo →](/book-demo/)
 

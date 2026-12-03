@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/en/blog/questions-before-booking-cosmetic-s
 hreflang_alternate: https://www.vozclinic.com/blog/preguntas-antes-de-cirugia-plastica-tijuana/
 title: "7 Questions Cross-Border Patients Ask Before Booking Cosmetic Surgery in Tijuana"
 meta_title: "7 Questions Patients Ask Before Cosmetic Surgery in Tijuana | VozClinic"
-description: "Cross-border patients research hard before booking surgery, and the clinic that answers these 7 questions first usually wins the case. Here are the 7 questions patients ask before cosmetic surgery in Tijuana and how a bilingual voice agent handles each. Book a 20-minute demo."
+description: "Cross-border patients research hard before booking surgery, and the clinic that answers these 7 questions first usually wins the case. Here are the 7 questions patients ask before cosmetic surgery in Tijuana and how a bilingual voice agent handles each. Book a 25-minute demo."
 primary_keyword: "questions to ask before cosmetic surgery in Mexico"
 author: Lainie Mayfield
 date: 2026-10-03
@@ -72,7 +72,7 @@ Yes. The agent is natively bilingual and answers English-speaking patients in na
 
 ## VozClinic is available now
 
-VozClinic is available now, and your clinic can sign up today. Book a 20-minute demo. Sign up in December and there's no setup fee ($399 USD). See how a bilingual voice agent answers your cross-border surgical inquiries the moment they land at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic is available now, and your clinic can sign up today. Book a 25-minute demo. Sign up in December and there's no setup fee ($399 USD). See how a bilingual voice agent answers your cross-border surgical inquiries the moment they land at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
 <script type="application/ld+json">
 {

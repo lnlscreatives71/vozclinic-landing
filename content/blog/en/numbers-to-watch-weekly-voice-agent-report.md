@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/en/blog/numbers-to-watch-weekly-voice-agent
 hreflang_alternate: https://www.vozclinic.com/blog/numeros-reporte-semanal-agente-de-voz/
 title: "6 Numbers to Watch in Your Clinic's Weekly Voice Agent Report"
 meta_title: "6 Numbers to Watch in Your AI Voice Agent Report | VozClinic"
-description: "How to measure an AI voice agent for your clinic: the 6 numbers in your weekly WhatsApp report that actually matter, what each one tells you, and the action to take. Book a 20-minute demo."
+description: "How to measure an AI voice agent for your clinic: the 6 numbers in your weekly WhatsApp report that actually matter, what each one tells you, and the action to take. Book a 25-minute demo."
 primary_keyword: "how to measure an AI voice agent for clinics"
 author: Lainie Mayfield
 date: 2026-10-24
@@ -100,7 +100,7 @@ Yes. The agent runs recall and reactivation outreach to lapsed patients, and tha
 
 ## VozClinic is available now
 
-VozClinic is available now. Book a 20-minute demo. Sign up in December and there's no setup fee ($399 USD). Ask to see a sample weekly report so you know exactly which six numbers you will be watching, at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic is available now. Book a 25-minute demo. Sign up in December and there's no setup fee ($399 USD). Ask to see a sample weekly report so you know exactly which six numbers you will be watching, at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
 [Book a demo →](/book-demo/)
 

@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/blog/preguntas-antes-de-cirugia-plastica-ti
 hreflang_alternate: https://www.vozclinic.com/en/blog/questions-before-booking-cosmetic-surgery-tijuana/
 title: "7 preguntas que hacen los pacientes del otro lado antes de agendar una cirugía plástica en Tijuana"
 meta_title: "7 preguntas antes de una cirugía plástica en Tijuana | VozClinic"
-description: "Los pacientes del otro lado investigan mucho antes de agendar una cirugía, y la clínica que contesta estas 7 preguntas primero suele ganarse el caso. Aquí están las 7 preguntas que hacen antes de una cirugía plástica en Tijuana y cómo las maneja un agente de voz bilingüe. Agenda una demo de 20 minutos."
+description: "Los pacientes del otro lado investigan mucho antes de agendar una cirugía, y la clínica que contesta estas 7 preguntas primero suele ganarse el caso. Aquí están las 7 preguntas que hacen antes de una cirugía plástica en Tijuana y cómo las maneja un agente de voz bilingüe. Agenda una demo de 25 minutos."
 primary_keyword: "preguntas antes de una cirugía plástica en Tijuana"
 author: Lainie Mayfield
 date: 2026-10-03
@@ -72,7 +72,7 @@ Sí. El agente es bilingüe de forma nativa y contesta a los pacientes que habla
 
 ## VozClinic ya está disponible
 
-VozClinic ya está disponible y tu clínica puede contratar hoy. Agenda una demo de 20 minutos. Si contratas en diciembre, no pagas la implementación ($399 USD). Ve cómo un agente de voz bilingüe contesta tus consultas quirúrgicas del otro lado en el momento en que llegan en [www.vozclinic.com](https://www.vozclinic.com), o manda tus preguntas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic ya está disponible y tu clínica puede contratar hoy. Agenda una demo de 25 minutos. Si contratas en diciembre, no pagas la implementación ($399 USD). Ve cómo un agente de voz bilingüe contesta tus consultas quirúrgicas del otro lado en el momento en que llegan en [www.vozclinic.com](https://www.vozclinic.com), o manda tus preguntas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
 <script type="application/ld+json">
 {

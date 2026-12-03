@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/en/blog/clinic-weekly-whatsapp-report-expla
 hreflang_alternate: https://www.vozclinic.com/blog/reporte-semanal-whatsapp-clinica-explicado/
 title: "What Your Clinic's Weekly WhatsApp Report Actually Tells You (and How to Act on It)"
 meta_title: "What Your Clinic's Weekly AI Voice Agent Report Tells You | VozClinic"
-description: "Once your AI voice agent is running, the weekly WhatsApp report is how you know it is working. Here is what every line of your clinic's Monday report means, how to read it in two minutes, and the action each number should trigger. Book a 20-minute demo."
+description: "Once your AI voice agent is running, the weekly WhatsApp report is how you know it is working. Here is what every line of your clinic's Monday report means, how to read it in two minutes, and the action each number should trigger. Book a 25-minute demo."
 primary_keyword: "AI voice agent reporting for clinics"
 author: Lainie Mayfield
 date: 2026-10-24
@@ -103,7 +103,7 @@ A spike usually clusters around one new thing, a service you just started offeri
 
 ## VozClinic is available now
 
-VozClinic is available now. Book a 20-minute demo. Sign up in December and there's no setup fee ($399 USD). Ask to see a sample weekly report and the daily summary, so you know exactly what you will be reading every Monday, at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic is available now. Book a 25-minute demo. Sign up in December and there's no setup fee ($399 USD). Ask to see a sample weekly report and the daily summary, so you know exactly what you will be reading every Monday, at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
 [Book a demo →](/book-demo/)
 

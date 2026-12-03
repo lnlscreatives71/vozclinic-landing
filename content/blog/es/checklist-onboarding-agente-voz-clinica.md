@@ -1,7 +1,7 @@
 ---
 title: "9 cosas que debes tener listas antes de activar el agente de voz con IA de tu clínica"
 meta_title: "9 cosas listas antes de activar el agente de voz de tu clínica | VozClinic"
-description: "El onboarding de un agente de voz con IA es rápido cuando llegas preparado. Estas son las 9 cosas que debes tener listas antes de activar tu agente de voz bilingüe, para que la sesión de entrenamiento de 90 minutos rinda. Agenda una demo de 20 minutos."
+description: "El onboarding de un agente de voz con IA es rápido cuando llegas preparado. Estas son las 9 cosas que debes tener listas antes de activar tu agente de voz bilingüe, para que la sesión de entrenamiento de 90 minutos rinda. Agenda una demo de 25 minutos."
 primary_keyword: "onboarding agente de voz con IA para clínicas"
 author: Lainie Mayfield
 date: 2026-09-12
@@ -95,7 +95,7 @@ Sí. VozClinic opera bajo la LFPDPPP, la ley mexicana de protección de datos, c
 
 ## VozClinic ya está disponible
 
-VozClinic está en vivo y abierto a clínicas hoy. Agenda una demo de 20 minutos y mira a Sofía manejar los casos reales de tu clínica en español e inglés, y si te convence puedes empezar el onboarding esa misma semana, con la mayoría de las clínicas contestando a pacientes en vivo en aproximadamente una semana. Si contratas en diciembre, no pagas la implementación ($399 USD).
+VozClinic está en vivo y abierto a clínicas hoy. Agenda una demo de 25 minutos y mira a Sofía manejar los casos reales de tu clínica en español e inglés, y si te convence puedes empezar el onboarding esa misma semana, con la mayoría de las clínicas contestando a pacientes en vivo en aproximadamente una semana. Si contratas en diciembre, no pagas la implementación ($399 USD).
 
 [Agenda una demo →](/agendar-demo/)
 

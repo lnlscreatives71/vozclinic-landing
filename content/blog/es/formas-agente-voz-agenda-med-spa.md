@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/blog/formas-agente-voz-agenda-med-spa/
 hreflang_alternate: https://www.vozclinic.com/en/blog/ways-voice-agent-books-med-spa/
 title: "6 reservas de med spa que un agente de voz bilingüe captura mientras estás con una clienta"
 meta_title: "6 reservas de med spa que un agente de voz captura mientras estás ocupada | VozClinic"
-description: "Tus especialistas no pueden contestar el teléfono a media cita, y las reservas se escapan. Estas son 6 reservas de med spa que un agente de voz con IA bilingüe captura mientras estás con una clienta, de consultas a respuestas de promociones. Agenda una demo de 20 minutos."
+description: "Tus especialistas no pueden contestar el teléfono a media cita, y las reservas se escapan. Estas son 6 reservas de med spa que un agente de voz con IA bilingüe captura mientras estás con una clienta, de consultas a respuestas de promociones. Agenda una demo de 25 minutos."
 primary_keyword: "automatización de reservas para med spa"
 author: Lainie Mayfield
 date: 2026-09-26
@@ -83,7 +83,7 @@ Sí. Cuando corres una campaña por WhatsApp, el agente contesta cada respuesta 
 
 ## VozClinic ya está disponible
 
-VozClinic está en vivo y abierto para med spas hoy. Agenda una demo de 20 minutos y mira a Sofía atender los casos reales de tu spa en español e inglés, y si te acomoda puedes arrancar el onboarding esa misma semana, con la mayoría de las clínicas contestando clientes en vivo en aproximadamente una semana. Si contratas en diciembre, no pagas la implementación ($399 USD).
+VozClinic está en vivo y abierto para med spas hoy. Agenda una demo de 25 minutos y mira a Sofía atender los casos reales de tu spa en español e inglés, y si te acomoda puedes arrancar el onboarding esa misma semana, con la mayoría de las clínicas contestando clientes en vivo en aproximadamente una semana. Si contratas en diciembre, no pagas la implementación ($399 USD).
 
 [Agenda una demo →](/agendar-demo/)
 
