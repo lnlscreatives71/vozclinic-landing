@@ -48,7 +48,7 @@ A promotion only works when it reaches the right people at the right time, and b
 
 Notice what these seven messages have in common: they are the predictable ones. They repeat, they follow rules, and they happen whether or not anyone has time. That is exactly what should run on its own. Automating them does not replace your front desk, it frees your front desk, so the same team that was retyping directions all afternoon is now handling the conversations that genuinely need a human. One bilingual AI receptionist sends all seven, in English or Spanish, on your clinic's own WhatsApp number, and hands off the rest.
 
-For a deeper look at two of these, see how [clinic promotions run on autopilot](/en/blog/clinic-promotions-whatsapp-automation/) and how [patient reactivation and annual recall work end to end](/en/blog/patient-reactivation-recall-tijuana-clinic/). For the full picture, start with the [pillar overview of the bilingual voice agent for Tijuana medical tourism clinics](/en/blog/bilingual-voice-agent-tijuana-medical-tourism/).
+For a deeper look at two of these, see how [clinic promotions run on autopilot](/en/blog/clinic-promotions-whatsapp-automation/) and how [patient reactivation and annual recall work end to end](/en/blog/patient-reactivation-recall-tijuana-clinic/). For the full picture, start with the [pillar overview of the bilingual voice agent for Tijuana medical tourism clinics](/en/blog/ai-voice-agent-whatsapp-medical-tourism-tijuana/).
 
 ## Book a demo
 

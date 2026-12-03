@@ -70,7 +70,7 @@ And because these patients already know you, the conversation is short. They are
 
 Reactivation is the third thing Sofía does, not the first. She answers the messages and calls that come in, she covers the hours you are closed, and then she goes and finds the patients who stopped coming. It is the same agent, the same WhatsApp number, the same calendar.
 
-If you have not read them yet, the [pillar post](/en/blog/bilingual-voice-agent-tijuana-medical-tourism/) covers the whole system, and the piece on [missed and after-hours calls](/en/blog/missed-after-hours-calls-tijuana-medical-tourism/) covers the inbound side of the leak.
+If you have not read them yet, the [pillar post](/en/blog/ai-voice-agent-whatsapp-medical-tourism-tijuana/) covers the whole system, and the piece on [missed and after-hours calls](/en/blog/missed-after-hours-calls-tijuana-medical-tourism/) covers the inbound side of the leak.
 
 ## Book a demo
 

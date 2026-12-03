@@ -46,7 +46,7 @@ El punto honesto de apostarle a WhatsApp es que algunos pacientes todavía prefi
 
 ## Dónde encaja WhatsApp con todo lo demás que hace la recepcionista
 
-El canal es la base, y el trabajo se apoya encima. La misma recepcionista que hace que WhatsApp conteste al instante es la que atrapa tus [llamadas perdidas y fuera de horario](/blog/llamadas-perdidas-fuera-de-horario-turismo-medico-tijuana/) y hace la [verificación de seguros e ingreso antes de la cita](/funciones/seguros/), todo en el mismo hilo, sobre el mismo número. Para el panorama completo de cómo encaja todo, mira la [guía del agente de voz bilingüe para clínicas de turismo médico en Tijuana](/blog/agente-de-voz-bilingue-turismo-medico-tijuana/).
+El canal es la base, y el trabajo se apoya encima. La misma recepcionista que hace que WhatsApp conteste al instante es la que atrapa tus [llamadas perdidas y fuera de horario](/blog/llamadas-perdidas-fuera-de-horario-turismo-medico-tijuana/) y hace la [verificación de seguros e ingreso antes de la cita](/funciones/seguros/), todo en el mismo hilo, sobre el mismo número. Para el panorama completo de cómo encaja todo, mira la [guía del agente de voz bilingüe para clínicas de turismo médico en Tijuana](/blog/agente-de-voz-ia-whatsapp-turismo-medico-tijuana/).
 
 ## Agenda una demo
 

@@ -347,7 +347,7 @@ async function loadPosts(locale) {
     const ogImageAlt = data.og_image_alt || '';
     // The page <h1> comes from `title`; drop a leading "# H1" so it isn't doubled.
     const cleanBody = body.replace(/^\s*#\s+.+\r?\n+/, '');
-    posts.push({ slug, title, metaTitle, description, author, date, body: cleanBody, locale, pair, hero, heroAlt, ogImage, ogImageAlt });
+    posts.push({ slug, title, metaTitle, description, author, date, updated: data.updated || '', body: cleanBody, locale, pair, hero, heroAlt, ogImage, ogImageAlt });
   }
   // newest first; undated posts sink to the bottom
   posts.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
@@ -397,7 +397,7 @@ function articleJsonLd(post) {
     author: { '@type': 'Person', name: post.author },
     publisher: { '@type': 'Organization', name: 'VozClinic' },
   };
-  if (/^\d{4}-\d{2}-\d{2}/.test(post.date)) { obj.datePublished = post.date; obj.dateModified = post.date; }
+  if (/^\d{4}-\d{2}-\d{2}/.test(post.date)) { obj.datePublished = post.date; obj.dateModified = /^\d{4}-\d{2}-\d{2}/.test(post.updated || '') ? post.updated : post.date; }
   return JSON.stringify(obj, null, 2);
 }
 

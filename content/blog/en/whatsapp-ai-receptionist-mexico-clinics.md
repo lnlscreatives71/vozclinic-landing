@@ -46,7 +46,7 @@ The honest catch with betting on WhatsApp is that some patients still prefer to 
 
 ## Where WhatsApp fits with everything else the receptionist does
 
-The channel is the foundation, and the work sits on top of it. The same receptionist that makes WhatsApp answer instantly is the one that catches your [missed and after-hours calls](/en/blog/missed-after-hours-calls-tijuana-medical-tourism/) and runs [insurance verification and intake before the appointment](/en/features/insurance/), all in the same thread, on the same number. For the full picture of how it fits together, see the [pillar overview of the bilingual voice agent for Tijuana medical tourism clinics](/en/blog/bilingual-voice-agent-tijuana-medical-tourism/).
+The channel is the foundation, and the work sits on top of it. The same receptionist that makes WhatsApp answer instantly is the one that catches your [missed and after-hours calls](/en/blog/missed-after-hours-calls-tijuana-medical-tourism/) and runs [insurance verification and intake before the appointment](/en/features/insurance/), all in the same thread, on the same number. For the full picture of how it fits together, see the [pillar overview of the bilingual voice agent for Tijuana medical tourism clinics](/en/blog/ai-voice-agent-whatsapp-medical-tourism-tijuana/).
 
 ## Book a demo
 

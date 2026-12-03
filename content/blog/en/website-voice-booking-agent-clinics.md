@@ -50,7 +50,7 @@ That is what keeps the booking clean. The patient who starts a conversation on y
 
 ## Where website voice booking fits
 
-The website is one more door into the same front desk, and the point is that every door answers the same way. For the channel patients reach for most, see why [WhatsApp is the channel for Mexican and border clinics](/en/blog/whatsapp-ai-receptionist-mexico-clinics/), and for the day-to-day work this frees up, see the [front-desk tasks a bilingual receptionist takes off your staff's plate](/en/blog/ai-voice-agent-front-desk-tasks-clinic/). For the full picture of what the receptionist does across your clinic, start with the guide to [AI for medical clinics](/en/blog/bilingual-voice-agent-tijuana-medical-tourism/).
+The website is one more door into the same front desk, and the point is that every door answers the same way. For the channel patients reach for most, see why [WhatsApp is the channel for Mexican and border clinics](/en/blog/whatsapp-ai-receptionist-mexico-clinics/), and for the day-to-day work this frees up, see the [front-desk tasks a bilingual receptionist takes off your staff's plate](/en/blog/ai-voice-agent-front-desk-tasks-clinic/). For the full picture of what the receptionist does across your clinic, start with the guide to [AI for medical clinics](/en/blog/ai-voice-agent-whatsapp-medical-tourism-tijuana/).
 
 ## Book a demo
 

@@ -64,6 +64,26 @@
       "source": "/canales-y-complementos/",
       "destination": "/canales/",
       "permanent": true
+    },
+    {
+      "source": "/blog/agente-de-voz-bilingue-turismo-medico-tijuana",
+      "destination": "/blog/agente-de-voz-ia-whatsapp-turismo-medico-tijuana/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/agente-de-voz-bilingue-turismo-medico-tijuana/",
+      "destination": "/blog/agente-de-voz-ia-whatsapp-turismo-medico-tijuana/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/bilingual-voice-agent-tijuana-medical-tourism",
+      "destination": "/en/blog/ai-voice-agent-whatsapp-medical-tourism-tijuana/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/bilingual-voice-agent-tijuana-medical-tourism/",
+      "destination": "/en/blog/ai-voice-agent-whatsapp-medical-tourism-tijuana/",
+      "permanent": true
     }
   ],
   "rewrites": [

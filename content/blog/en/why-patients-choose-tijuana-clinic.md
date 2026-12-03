@@ -54,7 +54,7 @@ Plenty of patients go quiet, not because they lost interest but because the clin
 
 ![Icon row of the eight decision factors: fast, bilingual, after-hours, clear pricing, logistics, trust, coverage, and follow-up.](/blog-assets/vozclinic-why-patients-factors.webp)
 
-Every reason on this list comes down to the same thing: the clinic that responds fast, clearly, and bilingually, on the channel the patient already uses, is the one that gets chosen. That is exactly what a bilingual AI voice agent does, across WhatsApp, voice, SMS, and Telegram. It is the same agent that catches your [missed and after-hours calls](/en/blog/missed-after-hours-calls-tijuana-medical-tourism/) and [runs your promotions from message to booked appointment](/en/blog/clinic-promotions-whatsapp-automation/). For the full picture, see the [pillar overview of the bilingual voice agent for Tijuana medical tourism clinics](/en/blog/bilingual-voice-agent-tijuana-medical-tourism/).
+Every reason on this list comes down to the same thing: the clinic that responds fast, clearly, and bilingually, on the channel the patient already uses, is the one that gets chosen. That is exactly what a bilingual AI voice agent does, across WhatsApp, voice, SMS, and Telegram. It is the same agent that catches your [missed and after-hours calls](/en/blog/missed-after-hours-calls-tijuana-medical-tourism/) and [runs your promotions from message to booked appointment](/en/blog/clinic-promotions-whatsapp-automation/). For the full picture, see the [pillar overview of the bilingual voice agent for Tijuana medical tourism clinics](/en/blog/ai-voice-agent-whatsapp-medical-tourism-tijuana/).
 
 ## Book a demo
 
