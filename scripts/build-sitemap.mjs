@@ -59,8 +59,9 @@ async function main() {
     const html = await fs.readFile(file, 'utf-8');
     const head = html.split(/<\/head>/i)[0];
 
-    const robots = (head.match(/<meta\b[^>]*name\s*=\s*["']robots["'][^>]*>/i) || [''])[0];
-    if (/noindex/i.test(attr(robots, 'content') || '')) { skipped.push(`${url} (noindex)`); continue; }
+    // A page can carry more than one robots tag; like Google, the strictest wins.
+    const robots = head.match(/<meta\b[^>]*name\s*=\s*["']robots["'][^>]*>/gi) || [];
+    if (robots.some(t => /noindex/i.test(attr(t, 'content') || ''))) { skipped.push(`${url} (noindex)`); continue; }
 
     const links = linkTags(head);
     const canonicalTag = links.find(t => /rel\s*=\s*["']canonical["']/i.test(t));
