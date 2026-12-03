@@ -102,7 +102,9 @@ export const testimonial = {
       en: 'From his public Google review.',
     } as Bilingual,
   },
-  reviewUrl: 'https://maps.google.com/?q=VozClinic+Tijuana',
+  // VozClinic Google Business Profile: Google's own share link (resolves to the
+  // profile panel by its knowledge-graph id, so it survives URL format changes).
+  reviewUrl: 'https://share.google/MZtRJJS0VhgrKpd4I',
   fullReview: {
     summary: {
       es: 'Leer la reseña completa (en inglés)',
