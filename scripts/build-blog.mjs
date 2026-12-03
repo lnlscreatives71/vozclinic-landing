@@ -6,7 +6,7 @@
 //   content/blog/en/<slug>.md  ->  dist/en/blog/<slug>/index.html     (/en/blog/<slug>/)
 // Plus a listing page per locale (/blog/, /en/blog/) when that locale has posts.
 //
-// Pages reuse the shared /css/style.css so they match the privacy/terms pages.
+// Pages share the site header, footer and CSS bundle (see renderChrome below).
 // Each post carries Article/BlogPosting JSON-LD, a self-referencing canonical,
 // and hreflang alternates (when the same slug exists in the other locale).
 // scripts/build-sitemap.mjs runs after this step and lists the pages.
@@ -14,7 +14,7 @@
 import fs from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { marked } from 'marked';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -52,32 +52,7 @@ const UI = {
     blogSubhead: 'Ideas para clínicas que quieren dejar de perder pacientes.',
     back: '← Volver al blog',
     by: 'Por',
-    toggleLabel: 'EN',
-    toggleAria: 'Switch to English',
-    otherLangName: 'English',
-    nav: {
-      features: 'Funciones',
-      featureLinks: [
-        ['Recepcionista 24/7', '/funciones/recepcionista/'],
-        ['Agenda y recordatorios', '/funciones/agenda/'],
-        ['Comunicación y reactivación', '/funciones/comunicacion/'],
-        ['Seguros e intake', '/funciones/seguros/'],
-      ],
-      links: [
-        ['Soluciones', '/soluciones/'],
-        ['Calculadora', '/calculadora/'],
-        ['Blog', '/blog/'],
-        ['Contacto', '/#contacto'],
-      ],
-      cta: ['Agenda una demo', '/agendar-demo/'],
-      menu: 'Menú',
-      menuLabel: 'Menú principal',
-    },
     metaListDesc: 'Artículos de VozClinic para clínicas dentales y médicas en Baja California.',
-    footerText: '¿Preguntas? Escríbeme a',
-    footerOr: 'o por',
-    footerSig: 'Lainie Mayfield, fundadora de VozClinic',
-    footerLegal: 'LNL AI Agency · Hecho en Tijuana, B.C. · Cumple LFPDPPP.',
     monthsShort: ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'],
   },
   en: {
@@ -86,43 +61,22 @@ const UI = {
     blogSubhead: 'Ideas for clinics that want to stop losing patients.',
     back: '← Back to the blog',
     by: 'By',
-    toggleLabel: 'ES',
-    toggleAria: 'Cambiar a español',
-    otherLangName: 'Español',
-    nav: {
-      features: 'Features',
-      featureLinks: [
-        ['24/7 receptionist', '/en/features/receptionist/'],
-        ['Scheduling & reminders', '/en/features/scheduling/'],
-        ['Communication & reactivation', '/en/features/communication/'],
-        ['Insurance & intake', '/en/features/insurance/'],
-      ],
-      links: [
-        ['Solutions', '/en/solutions/'],
-        ['Calculator', '/en/calculadora/'],
-        ['Blog', '/en/blog/'],
-        ['Contact', '/en/#contacto'],
-      ],
-      cta: ['Book a demo', '/book-demo/'],
-      menu: 'Menu',
-      menuLabel: 'Main menu',
-    },
     metaListDesc: 'VozClinic articles for dental and medical clinics in Baja California.',
-    footerText: 'Questions? Email me at',
-    footerOr: 'or via',
-    footerSig: 'Lainie Mayfield, Founder of VozClinic',
-    footerLegal: 'LNL AI Agency · Made in Tijuana, B.C. · LFPDPPP-compliant.',
     monthsShort: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
   },
 };
 
-const FAVICON = "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23008080%22/><path d=%22M25,25 L45,75 Q50,85 55,75 L75,25 L60,25 L50,55 L40,25 Z%22 fill=%22%23FFFFFF%22/></svg>";
-const WA = 'https://wa.me/526633154686';
-// Floating launcher goes to Sofía's WhatsApp; WA (Lainie) stays in the footer.
-const SOFIA_WA = {
-  es: `https://wa.me/16193799701?text=${encodeURIComponent('Hola Sofía, quiero conocer VozClinic.')}`,
-  en: `https://wa.me/16193799701?text=${encodeURIComponent("Hi Sofía, I'd like to learn about VozClinic.")}`,
-};
+// Site chrome: the header, footer and WhatsApp launcher come from the React
+// components (src/components/TopBar.tsx, Footer.tsx, FloatingWhatsApp.tsx),
+// rendered to static HTML by the SSR bundle, so the blog can't drift from the
+// rest of the site. They are styled by the main CSS bundle, which this step
+// finds in the built dist/index.html. Both exist because `npm run build` runs
+// build:server and prerender before build:blog.
+const { renderChrome } = await import(pathToFileURL(path.join(root, 'dist-server', 'entry-server.js')).href);
+const MAIN_CSS = /<link rel="stylesheet"[^>]*href="(\/assets\/[^"]+\.css)"/.exec(
+  await fs.readFile(path.join(dist, 'index.html'), 'utf-8'),
+)?.[1];
+if (!MAIN_CSS) throw new Error('build-blog: no main CSS bundle link found in dist/index.html');
 
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -156,120 +110,61 @@ function fmtDate(iso, lang) {
   return lang === 'es' ? `${Number(d)} ${month} ${y}` : `${month} ${Number(d)}, ${y}`;
 }
 
-function chrome(lang, toggleHref) {
-  const u = UI[lang];
-  const n = u.nav;
-  const link = ([label, href]) => `<a href="${href}">${esc(label)}</a>`;
-  // Same links as the React top bar (src/components/TopBar.tsx). Full nav from
-  // 1024px; below that a native <details> menu, which needs no JS.
-  const header = `  <header class="blog-header">
-    <div class="nav-container">
-      <a href="${lang === 'en' ? '/en/' : '/'}" class="logo-link" aria-label="VozClinic Home">
-        <img src="/brand/vozclinic-logo-color.svg" alt="VozClinic" width="660" height="170" style="height:32px;width:auto;display:block">
-      </a>
-      <nav class="site-nav" aria-label="${esc(n.menuLabel)}">
-        <div class="nav-drop">
-          <a href="${n.featureLinks[0][1]}" aria-haspopup="true">${esc(n.features)} <span aria-hidden="true">▾</span></a>
-          <div class="nav-drop-panel">${n.featureLinks.map(link).join('')}</div>
-        </div>
-        ${n.links.map(link).join('\n        ')}
-      </nav>
-      <div class="nav-right">
-        <a href="${toggleHref}" class="lang-toggle" aria-label="${u.toggleAria}">${u.toggleLabel}</a>
-        <a href="${n.cta[1]}" class="nav-cta">${esc(n.cta[0])}</a>
-        <details class="nav-menu">
-          <summary aria-label="${esc(n.menu)}">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-              <path class="i-open" d="M4 7h16M4 12h16M4 17h16"/><path class="i-close" d="M6 6l12 12M18 6L6 18"/>
-            </svg>
-          </summary>
-          <nav class="nav-menu-panel" aria-label="${esc(n.menuLabel)}">
-            <p class="nav-menu-kicker">${esc(n.features)}</p>
-            ${n.featureLinks.map(link).join('\n            ')}
-            <hr>
-            ${n.links.map(link).join('\n            ')}
-            <hr>
-            <a href="${n.cta[1]}" class="nav-menu-cta">${esc(n.cta[0])}</a>
-            <a href="${toggleHref}" class="nav-menu-lang">${esc(u.otherLangName)}</a>
-          </nav>
-        </details>
-      </div>
-    </div>
-  </header>`;
-  const footer = `  <footer>
-    <div class="footer-content">
-      <p class="footer-text">${u.footerText} <a href="mailto:hola@vozclinic.com">hola@vozclinic.com</a> ${u.footerOr} <a href="${WA}" target="_blank" rel="noopener">WhatsApp</a>.</p>
-      <div class="footer-signature">${u.footerSig}</div>
-      <p class="footer-legal">${u.footerLegal}</p>
-    </div>
-  </footer>
-  <!-- WhatsApp launcher: Sofía (one launcher site-wide) -->
-  <style>.vc-wa{position:fixed;right:20px;bottom:20px;z-index:9999;display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;box-shadow:0 4px 12px rgba(0,0,0,.2);text-decoration:none}.vc-wa:hover{background:#1ebe57}.vc-wa:focus-visible{outline:3px solid #fff;outline-offset:0;box-shadow:0 0 0 6px #1F2937}@media (max-width:640px){body{padding-bottom:88px}}</style>
-  <a class="vc-wa" href="${SOFIA_WA[lang]}" target="_blank" rel="noopener noreferrer" aria-label="${lang === 'es' ? 'Escribir a Sofía por WhatsApp' : 'Message Sofía on WhatsApp'}"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true" width="28" height="28"><path d="M16.004 3C9.376 3 4 8.376 4 15c0 2.36.69 4.56 1.88 6.42L4 29l7.78-1.84A11.93 11.93 0 0 0 16.004 27C22.633 27 28 21.624 28 15S22.633 3 16.004 3zm0 21.6c-1.86 0-3.6-.55-5.05-1.5l-.36-.23-4.62 1.1 1.13-4.51-.24-.37A9.5 9.5 0 0 1 6.4 15c0-5.3 4.3-9.6 9.6-9.6s9.6 4.3 9.6 9.6-4.3 9.6-9.6 9.6zm5.27-7.18c-.29-.14-1.7-.84-1.96-.94-.26-.1-.45-.14-.64.14-.19.29-.74.94-.9 1.13-.17.19-.33.21-.62.07-.29-.14-1.22-.45-2.33-1.44-.86-.77-1.44-1.72-1.6-2-.17-.29-.02-.45.13-.59.13-.13.29-.34.43-.5.14-.17.19-.29.29-.48.1-.19.05-.36-.02-.5-.07-.14-.64-1.55-.88-2.12-.23-.55-.47-.48-.64-.49-.16-.01-.36-.01-.55-.01-.19 0-.5.07-.76.36-.26.29-1 .98-1 2.38 0 1.4 1.02 2.76 1.17 2.95.14.19 2.01 3.07 4.87 4.3.68.29 1.21.47 1.63.6.68.22 1.31.19 1.8.12.55-.08 1.7-.69 1.94-1.36.24-.67.24-1.24.17-1.36-.07-.12-.26-.19-.55-.34z"/></svg></a>`;
-  return { header, footer };
+// selfPath is this page's own URL path; toggleHref is its translation (or the
+// other blog index), so the ES/EN toggle lands on the same article.
+function chrome(lang, selfPath, toggleHref) {
+  const langHrefs = lang === 'es' ? { es: selfPath, en: toggleHref } : { es: toggleHref, en: selfPath };
+  const c = renderChrome(lang, langHrefs);
+  // The top bar is absolutely positioned (it overlays the React hero); this
+  // wrapper reserves its height so the blog content starts below it.
+  return {
+    header: `  <div class="relative h-20 sm:h-32">${c.header}</div>`,
+    footer: `  ${c.footer}\n  ${c.whatsapp}`,
+  };
 }
 
-const POST_STYLES = `    /* Blog header: scrolls away with the page (the shared style.css makes it
-       sticky for the legal pages), full nav from 1024px, <details> menu below. */
-    header.blog-header { position: relative; }
-    .blog-header .nav-container { gap: 1rem; }
-    .blog-header .site-nav { display: none; align-items: center; gap: 1.5rem; font: 600 0.9rem 'Inter', sans-serif; }
-    .blog-header .site-nav a { color: #1F2937; text-decoration: none; }
-    .blog-header .site-nav a:hover { color: #008080; }
-    .blog-header .nav-drop { position: relative; }
-    .blog-header .nav-drop-panel { display: none; position: absolute; left: 0; top: 100%; padding-top: 0.5rem; z-index: 10; }
-    .blog-header .nav-drop:hover .nav-drop-panel, .blog-header .nav-drop:focus-within .nav-drop-panel { display: block; }
-    .blog-header .nav-drop-panel a { display: block; white-space: nowrap; background: #fff; padding: 0.6rem 1rem; border-left: 1px solid #E5E7EB; border-right: 1px solid #E5E7EB; }
-    .blog-header .nav-drop-panel a:first-child { border-top: 1px solid #E5E7EB; border-radius: 0.75rem 0.75rem 0 0; }
-    .blog-header .nav-drop-panel a:last-child { border-bottom: 1px solid #E5E7EB; border-radius: 0 0 0.75rem 0.75rem; box-shadow: 0 8px 20px rgba(0,0,0,0.06); }
-    .blog-header .nav-right { display: flex; align-items: center; gap: 0.75rem; }
-    .blog-header .nav-cta { display: none; background: #008080; color: #fff; font: 600 0.875rem 'Inter', sans-serif; padding: 0.55rem 1rem; border-radius: 0.75rem; text-decoration: none; white-space: nowrap; }
-    .blog-header .nav-cta:hover { background: #006666; }
-    .blog-header .nav-menu summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 0.75rem; color: #1F2937; }
-    .blog-header .nav-menu summary::-webkit-details-marker { display: none; }
-    .blog-header .nav-menu summary:hover { background: #F3F4F6; }
-    .blog-header .nav-menu .i-close, .blog-header .nav-menu[open] .i-open { display: none; }
-    .blog-header .nav-menu[open] .i-close { display: inline; }
-    .blog-header .nav-menu-panel { position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-top: 1px solid #E5E7EB; box-shadow: 0 12px 24px rgba(0,0,0,0.08); padding: 0.75rem 1.5rem 1rem; max-height: calc(100vh - 80px); overflow-y: auto; z-index: 20; font: 600 0.95rem 'Inter', sans-serif; }
-    .blog-header .nav-menu-panel a { display: block; color: #1F2937; text-decoration: none; padding: 0.65rem 0.25rem; }
-    .blog-header .nav-menu-panel a:hover { color: #008080; }
-    .blog-header .nav-menu-panel hr { border: 0; border-top: 1px solid #F3F4F6; margin: 0.5rem 0; }
-    .blog-header .nav-menu-kicker { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: #9CA3AF; padding: 0.5rem 0.25rem 0.25rem; }
-    .blog-header .nav-menu-panel .nav-menu-cta { color: #008080; }
-    .blog-header .nav-menu-panel .nav-menu-lang { color: #6B7280; }
-    @media (min-width: 640px) { .blog-header .nav-cta { display: inline-block; } }
-    @media (min-width: 1024px) {
-      .blog-header .site-nav { display: flex; }
-      .blog-header .nav-menu { display: none; }
-    }
-    .post { padding-bottom: 2rem; }
-    .post .post-meta { color: #6B7280; font-size: 0.9rem; margin-bottom: 2rem; }
-    .post h2 { color: #006666; font-size: 1.4rem; margin: 2.25rem 0 0.75rem; }
-    .post h3 { color: #1F2937; font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
-    .post p, .post li { color: #374151; line-height: 1.7; font-size: 1.05rem; }
-    .post ul, .post ol { margin: 0.5rem 0 1.25rem 1.25rem; }
-    .post li { margin-bottom: 0.4rem; }
-    .post a { color: #008080; }
-    .post strong { color: #1F2937; }
-    .post blockquote { border-left: 3px solid #008080; margin: 1.25rem 0; padding: 0.25rem 0 0.25rem 1rem; color: #4B5563; }
-    .post img { max-width: 100%; height: auto; border-radius: 10px; margin: 1.25rem 0; }
-    .post .back-link { display: inline-block; margin-top: 2.5rem; color: #008080; font-weight: 600; }
-    .blog-list { list-style: none; margin: 0; padding: 0; }
-    .blog-list li { border-top: 1px solid #E5E7EB; padding: 1.5rem 0; display: flex; gap: 1.25rem; align-items: flex-start; }
-    .blog-list .post-thumb { flex: 0 0 auto; display: block; line-height: 0; }
-    .blog-list .post-thumb img { width: 140px; height: 140px; object-fit: cover; border-radius: 12px; display: block; }
-    .blog-list .post-card-body { flex: 1 1 auto; min-width: 0; }
-    .blog-list h2 { font-size: 1.25rem; margin: 0 0 0.35rem; }
-    .blog-list h2 a { color: #1F2937; text-decoration: none; }
-    .blog-list h2 a:hover { color: #008080; }
-    .blog-list .post-meta { color: #6B7280; font-size: 0.85rem; margin: 0 0 0.5rem; }
-    .blog-list p { color: #374151; margin: 0; line-height: 1.6; }
+// Blog body styles, on the brand tokens (brand/tokens.css, loaded through the
+// main CSS bundle). Scoped to main.vc-blog so they never touch the shared
+// header and footer. The bundle's Tailwind reset zeroes margins and list
+// markers, so everything the articles need is set here.
+const BLOG_STYLES = `    main.vc-blog { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem 4rem; color: var(--vc-light-fg); font-family: var(--vc-font-body); }
+    .vc-blog .hero-grid { padding-top: 2.5rem; padding-bottom: 1.5rem; }
+    .vc-blog .eyebrow { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--vc-accent-hover); background: var(--vc-accent-tint); padding: 0.3rem 0.75rem; border-radius: 999px; margin-bottom: 1rem; }
+    .vc-blog h1 { font-family: var(--vc-font-display); font-weight: 700; font-size: clamp(1.9rem, 5vw, 2.75rem); line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 0.75rem; }
+    .vc-blog .hero-subhead { font-size: 1.1rem; line-height: 1.55; color: var(--vc-light-muted); }
+    .vc-blog .post-meta { color: var(--vc-light-muted); font-size: 0.85rem; margin: 0 0 1.75rem; }
+    .vc-blog .post h2 { color: var(--vc-accent-hover); font-size: 1.35rem; font-weight: 700; line-height: 1.25; margin: 2.25rem 0 0.75rem; }
+    .vc-blog .post h3 { font-size: 1.1rem; font-weight: 700; line-height: 1.3; margin: 1.5rem 0 0.5rem; }
+    .vc-blog .post p, .vc-blog .post li { line-height: 1.7; }
+    .vc-blog .post p { margin: 0 0 1.1rem; }
+    .vc-blog .post ul { list-style: disc; padding-left: 1.4rem; margin: 0.5rem 0 1.25rem; }
+    .vc-blog .post ol { list-style: decimal; padding-left: 1.4rem; margin: 0.5rem 0 1.25rem; }
+    .vc-blog .post li { margin-bottom: 0.4rem; }
+    .vc-blog .post a { color: var(--vc-accent-hover); text-decoration: underline; text-underline-offset: 2px; }
+    .vc-blog .post strong { font-weight: 700; }
+    .vc-blog .post blockquote { border-left: 3px solid var(--vc-accent); margin: 1.25rem 0; padding: 0.25rem 0 0.25rem 1rem; color: var(--vc-light-muted); }
+    .vc-blog .post img { max-width: 100%; height: auto; border-radius: var(--vc-radius); margin: 1.25rem 0; }
+    .vc-blog .post hr { border: 0; border-top: 1px solid var(--vc-light-border); margin: 2rem 0; }
+    .vc-blog .post table { width: 100%; border-collapse: collapse; margin: 1.25rem 0; font-size: 0.9rem; }
+    .vc-blog .post th, .vc-blog .post td { border: 1px solid var(--vc-light-border); padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; }
+    .vc-blog .post th { background: var(--vc-light-surface); font-weight: 700; }
+    .vc-blog .post code { font-size: 0.9em; background: var(--vc-accent-tint); padding: 0.1em 0.35em; border-radius: 4px; }
+    .vc-blog .post .back-link { display: inline-block; margin-top: 2.5rem; font-weight: 700; text-decoration: none; }
+    .vc-blog .blog-list li { border-top: 1px solid var(--vc-light-border); padding: 1.5rem 0; display: flex; gap: 1.25rem; align-items: flex-start; }
+    .vc-blog .blog-list .post-thumb { flex: 0 0 auto; display: block; line-height: 0; }
+    .vc-blog .blog-list .post-thumb img { width: 140px; height: 140px; object-fit: cover; border-radius: var(--vc-radius); display: block; }
+    .vc-blog .blog-list .post-card-body { flex: 1 1 auto; min-width: 0; }
+    .vc-blog .blog-list h2 { font-size: 1.2rem; font-weight: 700; line-height: 1.3; margin: 0 0 0.35rem; }
+    .vc-blog .blog-list h2 a { color: var(--vc-light-fg); text-decoration: none; }
+    .vc-blog .blog-list h2 a:hover { color: var(--vc-accent-hover); }
+    .vc-blog .blog-list .post-meta { margin: 0 0 0.5rem; }
+    .vc-blog .blog-list p { line-height: 1.6; }
     @media (max-width: 480px) {
-      .blog-list .post-thumb img { width: 96px; height: 96px; }
+      .vc-blog .blog-list .post-thumb img { width: 96px; height: 96px; }
     }`;
 
 function pageShell({ lang, title, metaTitle, description, canonical, alternates, jsonLd, hero, main, toggleHref, ogImage, ogImageAlt }) {
-  const { header, footer } = chrome(lang, toggleHref);
+  const { header, footer } = chrome(lang, canonical.replace(SITE, ''), toggleHref);
   const headTitle = metaTitle || `${title} · VozClinic`;
   const hreflang = alternates.map(a => `  <link rel="alternate" hreflang="${a.lang}" href="${a.href}" />`).join('\n');
   const social = ogImage || OG_IMAGE;
@@ -299,15 +194,19 @@ function pageShell({ lang, title, metaTitle, description, canonical, alternates,
   <link rel="canonical" href="${canonical}">
 ${hreflang}
 ${og}
-  <link rel="icon" type="image/svg+xml" href="${FAVICON}">
-  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="${MAIN_CSS}">
   <style>
-${POST_STYLES}
+${BLOG_STYLES}
   </style>
 ${jsonLd ? `  <script type="application/ld+json">\n${jsonLd}\n  </script>\n` : ''}</head>
 <body>
 ${header}
-  <main>
+  <main class="vc-blog">
 ${hero}
 ${main}
   </main>

@@ -1,6 +1,10 @@
-import { StrictMode } from 'react';
-import { renderToString } from 'react-dom/server';
+import { StrictMode, type ReactNode } from 'react';
+import { renderToString, renderToStaticMarkup } from 'react-dom/server';
 import App from './App';
+import TopBar from './components/TopBar';
+import Footer from './components/Footer';
+import FloatingWhatsApp from './components/FloatingWhatsApp';
+import { LangProvider } from './context/LangContext';
 import { faq } from './data/content';
 import type { Lang } from './types/lang';
 import { renderRoute, type RouteId } from './routes';
@@ -39,4 +43,21 @@ export function faqJsonLd(lang: Lang = 'es'): string {
   // Escape `<` so an answer can never break out of the <script> element.
   const json = JSON.stringify(data, null, 2).replaceAll('<', '\\u003c');
   return `<script type="application/ld+json">\n${json}\n    </script>`;
+}
+
+// The site header, footer and WhatsApp launcher as static HTML, so pages built
+// outside React (the blog, via scripts/build-blog.mjs) share the exact same
+// chrome. Pages that use it must load the main CSS bundle. No hydration: the
+// mobile menu is a native <details> and the dropdown is CSS-only.
+export function renderChrome(
+  lang: Lang,
+  langHrefs?: { es: string; en: string },
+): { header: string; footer: string; whatsapp: string } {
+  const wrap = (node: ReactNode) =>
+    renderToStaticMarkup(<LangProvider initialLang={lang}>{node}</LangProvider>);
+  return {
+    header: wrap(<TopBar langHrefs={langHrefs} />),
+    footer: wrap(<Footer />),
+    whatsapp: wrap(<FloatingWhatsApp />),
+  };
 }
