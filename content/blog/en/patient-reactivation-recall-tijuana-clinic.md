@@ -3,6 +3,7 @@ title: "The Patients You Already Won: Reactivation and Annual Recall on Autopilo
 meta_title: "Patient Reactivation for Clinics: Annual Recall on Autopilot with a Bilingual AI Agent | VozClinic"
 description: "Your inactive patient list is the cheapest revenue in your clinic and nobody has time to work it. How a bilingual AI voice agent runs annual recall and reactivation on WhatsApp, books the appointment, and never forgets."
 date: 2026-07-14
+updated: 2026-12-02
 author: VozClinic
 slug: patient-reactivation-recall-tijuana-clinic
 pair: patient-reactivation-recall
@@ -55,6 +56,20 @@ Sofía works the list for you, on WhatsApp, in Spanish or English depending on t
 **She escalates.** A patient replies with a complaint, a clinical question, or a complicated case, and it goes straight to a human. She never invents prices, diagnoses, or promises.
 
 **She works while you sleep.** The reply that comes in at 10:47 PM gets answered at 10:47 PM, which for a cross-border list is most of your replies.
+
+## Five more lists worth working
+
+Routine recall is the floor. The same agent can work five other lists most clinics never get to.
+
+**Treatment plans that stalled.** The crown that got approved and never scheduled, the second implant on the plan, the phase-two work. Those are half-finished decisions, not cold leads, and a short follow-up often finishes them.
+
+**Patients who quietly drifted.** Filter for anyone you have not seen in eighteen months and you will find hundreds of names who did not leave angry, they just drifted. The agent sends each a short, human message and books whoever answers.
+
+**Post-op and maintenance intervals.** The post-op check that got skipped, the maintenance window on a med spa treatment, the touch-up a cosmetic patient has been thinking about for a year. Each depends on one patient's own timeline, which the agent tracks so nobody has to remember it.
+
+**A reason to come back.** A new service, a returning-patient check, the start of a season when people plan care around a trip. The agent reaches the right segment with the right nudge, in English or Spanish.
+
+**Near-bookings that went silent.** Patients who asked about a procedure, got most of the way to booking, then went quiet. They did not choose another clinic; life interrupted. The agent picks the conversation up where it stopped and answers the last open question.
 
 ## What this looks like on your calendar
 

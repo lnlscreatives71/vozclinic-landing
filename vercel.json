@@ -124,6 +124,26 @@
       "source": "/en/blog/missed-after-hours-calls-tijuana-medical-tourism/",
       "destination": "/en/blog/hidden-costs-missed-patient-call-clinic/",
       "permanent": true
+    },
+    {
+      "source": "/blog/formas-reactivar-pacientes-pasados-clinica",
+      "destination": "/blog/reactivacion-pacientes-recordatorio-anual-clinica-tijuana/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/formas-reactivar-pacientes-pasados-clinica/",
+      "destination": "/blog/reactivacion-pacientes-recordatorio-anual-clinica-tijuana/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/reactivate-past-patients-clinic-ways",
+      "destination": "/en/blog/patient-reactivation-recall-tijuana-clinic/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/reactivate-past-patients-clinic-ways/",
+      "destination": "/en/blog/patient-reactivation-recall-tijuana-clinic/",
+      "permanent": true
     }
   ],
   "rewrites": [
