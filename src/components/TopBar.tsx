@@ -4,7 +4,13 @@ import { nav } from '../data/content';
 import { bookDemoUrl, calculatorUrl } from '../utils/links';
 import { featureNavPages, solutionsPage } from '../pages/manifest';
 
-export default function TopBar() {
+// Language-toggle targets. The React pages use the two home pages; the blog
+// (scripts/build-blog.mjs renders this bar to static HTML) passes the post's
+// own translation so the toggle lands on the same article.
+type LangHrefs = { es: string; en: string };
+const HOME_HREFS: LangHrefs = { es: '/', en: '/en/' };
+
+export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHrefs }) {
   const { lang, t } = useLang();
   const menuRef = useRef<HTMLDetailsElement>(null);
 
@@ -31,8 +37,8 @@ export default function TopBar() {
   const contactHref = lang === 'en' ? '/en/#contacto' : '/#contacto';
 
   const otherLang = lang === 'es'
-    ? { href: '/en/', hrefLang: 'en', label: 'English' }
-    : { href: '/', hrefLang: 'es', label: 'Español' };
+    ? { href: langHrefs.en, hrefLang: 'en', label: 'English' }
+    : { href: langHrefs.es, hrefLang: 'es', label: 'Español' };
 
   // Sits at the top of the page and scrolls away with the content. It used to
   // be position:fixed and slide in and out with the scroll direction, which
@@ -108,7 +114,7 @@ export default function TopBar() {
             aria-label="Language selection"
           >
             <a
-              href="/"
+              href={langHrefs.es}
               hrefLang="es"
               className={`px-1.5 sm:px-2 py-1 rounded transition-colors ${
                 lang === 'es'
@@ -121,7 +127,7 @@ export default function TopBar() {
             </a>
             <span className="hidden sm:inline text-gray-300 select-none" aria-hidden="true">|</span>
             <a
-              href="/en/"
+              href={langHrefs.en}
               hrefLang="en"
               className={`px-1.5 sm:px-2 py-1 rounded transition-colors ${
                 lang === 'en'
