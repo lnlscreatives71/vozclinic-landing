@@ -64,7 +64,7 @@ Every answer above lands the same way whether the patient reaches you on WhatsAp
 
 ## Book a demo
 
-Book a 20-minute call and we'll show you Sofía handling your clinic's real cases, in Spanish and English.
+Book a 25-minute call and we'll show you Sofía handling your clinic's real cases, in Spanish and English.
 
 [Book a demo →](/book-demo/)
 

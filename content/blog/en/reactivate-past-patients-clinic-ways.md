@@ -53,7 +53,7 @@ For the deeper story on how recall runs end to end, see [reactivation and annual
 
 ## Book a demo
 
-Book a 20-minute call and we'll show you Sofía handling your clinic's real cases, in Spanish and English.
+Book a 25-minute call and we'll show you Sofía handling your clinic's real cases, in Spanish and English.
 
 [Book a demo →](/book-demo/)
 

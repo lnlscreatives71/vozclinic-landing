@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/blog/formas-agente-voz-llena-silla-dental/
 hreflang_alternate: https://www.vozclinic.com/en/blog/ways-voice-agent-fills-dental-chair/
 title: "7 formas en que un agente de voz bilingüe llena una silla dental que se habría quedado vacía"
 meta_title: "7 formas en que un agente de voz llena sillas dentales vacías | VozClinic"
-description: "Cada silla dental vacía es ingreso perdido. Estas son 7 formas en que un agente de voz con IA bilingüe llena los huecos, del rescate de no-shows a pacientes nuevos fuera de horario. Agenda una demo con Mateo y tu primer mes es gratis."
+description: "Cada silla dental vacía es ingreso perdido. Estas son 7 formas en que un agente de voz con IA bilingüe llena los huecos, del rescate de no-shows a pacientes nuevos fuera de horario. Agenda una demo de 25 minutos."
 primary_keyword: "reducir sillas vacías clínica dental"
 author: Lainie Mayfield
 date: 2026-09-19
@@ -87,13 +87,13 @@ Cotiza los precios reales que tu clínica fijó, en el momento en que un pacient
 
 ## VozClinic ya está disponible
 
-VozClinic está en vivo y abierto para clínicas dentales hoy. Agenda una demo de 20 minutos con Mateo y mira a Sofía atender los casos reales de tu clínica en español e inglés, y si te acomoda puedes arrancar el onboarding esa misma semana, con la mayoría de las clínicas contestando pacientes en vivo en aproximadamente una semana. Agenda tu demo con Mateo y tu primer mes es gratis.
+VozClinic está en vivo y abierto para clínicas dentales hoy. Agenda una demo de 25 minutos y mira a Sofía atender los casos reales de tu clínica en español e inglés, y si te acomoda puedes arrancar el onboarding esa misma semana, con la mayoría de las clínicas contestando pacientes en vivo en aproximadamente una semana. Si contratas en diciembre, no pagas la implementación ($399 USD).
 
 [Agenda una demo →](/agendar-demo/)
 
 ¿Preguntas? Escríbenos a [hola@vozclinic.com](mailto:hola@vozclinic.com) y te enseñamos por cuáles de estos huecos tu clínica está perdiendo sillas ahora mismo.
 
-Deja de perder sillas. [Agenda una demo con Mateo →](/agendar-demo/)
+Deja de perder sillas. [Agenda una demo →](/agendar-demo/)
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

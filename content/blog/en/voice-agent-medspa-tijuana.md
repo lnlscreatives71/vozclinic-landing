@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/en/blog/voice-agent-medspa-tijuana/
 hreflang_alternate: https://www.vozclinic.com/blog/agente-de-voz-medspa-tijuana/
 title: "A Bilingual AI Voice Agent for a Tijuana Med Spa: What It Actually Does"
 meta_title: "AI Voice Agent for Med Spas in Tijuana | VozClinic"
-description: "An AI voice agent for med spas answers every call and WhatsApp message in English and Spanish while your injectors are in the treatment room, books consults, and quotes your packages. Here is what one does for a Tijuana med spa. Book a demo with Mateo and get your first month free."
+description: "An AI voice agent for med spas answers every call and WhatsApp message in English and Spanish while your injectors are in the treatment room, books consults, and quotes your packages. Here is what one does for a Tijuana med spa. Book a 25-minute demo."
 primary_keyword: "AI voice agent for med spas"
 author: Lainie Mayfield
 date: 2026-09-26
@@ -91,13 +91,13 @@ Yes, because it stays inside a strict boundary. Sofía answers stable, factual q
 
 ## VozClinic is available now
 
-VozClinic is live and open to med spas today. Book a 20-minute demo with Mateo and watch Sofía handle your spa's real cases in English and Spanish, and if it fits you can start onboarding the same week, with most clinics answering live clients within about a week. Book your demo with Mateo and your first month is free.
+VozClinic is live and open to med spas today. Book a 25-minute demo and watch Sofía handle your spa's real cases in English and Spanish, and if it fits you can start onboarding the same week, with most clinics answering live clients within about a week. Sign up in December and there's no setup fee ($399 USD).
 
 [Book a demo →](/book-demo/)
 
 Questions? Email us at [hola@vozclinic.com](mailto:hola@vozclinic.com) and we will show you exactly how Sofía would answer your med spa's most common calls.
 
-Keep the calendar full. [Book a demo with Mateo →](/book-demo/)
+Keep the calendar full. [Book a demo →](/book-demo/)
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

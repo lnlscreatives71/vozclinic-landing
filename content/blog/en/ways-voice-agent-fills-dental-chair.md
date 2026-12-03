@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/en/blog/ways-voice-agent-fills-dental-chair
 hreflang_alternate: https://www.vozclinic.com/blog/formas-agente-voz-llena-silla-dental/
 title: "7 Ways a Bilingual Voice Agent Fills a Dental Chair That Would Have Sat Empty"
 meta_title: "7 Ways a Voice Agent Fills Empty Dental Chairs | VozClinic"
-description: "Every empty dental chair is lost revenue. Here are 7 ways a bilingual AI voice agent fills the gaps, from no-show recovery to after-hours new patients, so your schedule stays full. Book a demo with Mateo and get your first month free."
+description: "Every empty dental chair is lost revenue. Here are 7 ways a bilingual AI voice agent fills the gaps, from no-show recovery to after-hours new patients, so your schedule stays full. Book a 25-minute demo."
 primary_keyword: "reduce empty chairs dental clinic"
 author: Lainie Mayfield
 date: 2026-09-19
@@ -87,13 +87,13 @@ It quotes the real prices your clinic set, the moment a patient asks, at any hou
 
 ## VozClinic is available now
 
-VozClinic is live and open to dental clinics today. Book a 20-minute demo with Mateo and watch Sofía handle your clinic's real cases in English and Spanish, and if it fits you can start onboarding the same week, with most clinics answering live patients within about a week. Book your demo with Mateo and your first month is free.
+VozClinic is live and open to dental clinics today. Book a 25-minute demo and watch Sofía handle your clinic's real cases in English and Spanish, and if it fits you can start onboarding the same week, with most clinics answering live patients within about a week. Sign up in December and there's no setup fee ($399 USD).
 
 [Book a demo →](/book-demo/)
 
 Questions? Email us at [hola@vozclinic.com](mailto:hola@vozclinic.com) and we will show you which of these gaps your clinic is losing chairs to right now.
 
-Stop losing chairs. [Book a demo with Mateo →](/book-demo/)
+Stop losing chairs. [Book a demo →](/book-demo/)
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

@@ -1,7 +1,7 @@
 ---
 title: "Canales de comunicación para tu clínica: WhatsApp vs voz vs SMS vs Telegram"
 meta_title: "Canales de comunicación para clínicas: WhatsApp vs voz vs SMS | VozClinic"
-description: "¿WhatsApp, llamadas de voz, SMS o Telegram? Una guía clara de los canales de comunicación para una clínica bilingüe y transfronteriza, y cómo un solo agente de voz con IA puede cubrirlos todos a la vez. Agenda una demo con Mateo y tu primer mes es gratis."
+description: "¿WhatsApp, llamadas de voz, SMS o Telegram? Una guía clara de los canales de comunicación para una clínica bilingüe y transfronteriza, y cómo un solo agente de voz con IA puede cubrirlos todos a la vez. Agenda una demo de 25 minutos."
 primary_keyword: "canales de comunicación para clínicas"
 author: Lainie Mayfield
 date: 2026-09-05
@@ -89,13 +89,13 @@ VozClinic arranca en $299 USD al mes para un doctor y una ubicación, con planes
 
 ## VozClinic ya está disponible
 
-VozClinic está en vivo y abierto para las clínicas hoy. Agenda una demo de 20 minutos con Mateo y observa a Sofía atender los casos reales de tu clínica en español e inglés, y si te queda puedes arrancar el onboarding esa misma semana, con la mayoría de las clínicas contestando pacientes en vivo en cerca de una semana. Agenda tu demo con Mateo y tu primer mes es gratis.
+VozClinic está en vivo y abierto para las clínicas hoy. Agenda una demo de 25 minutos y observa a Sofía atender los casos reales de tu clínica en español e inglés, y si te queda puedes arrancar el onboarding esa misma semana, con la mayoría de las clínicas contestando pacientes en vivo en cerca de una semana. Si contratas en diciembre, no pagas la implementación ($399 USD).
 
 [Agenda una demo →](/agendar-demo/)
 
 ¿Preguntas? Escríbenos a [hola@vozclinic.com](mailto:hola@vozclinic.com) y cuéntanos qué canales usan más tus pacientes. Te mostramos cómo un solo agente los cubriría.
 
-Deja de elegir un canal. Cubre a tus pacientes. [Agenda una demo con Mateo →](/agendar-demo/)
+Deja de elegir un canal. Cubre a tus pacientes. [Agenda una demo →](/agendar-demo/)
 
 <script type="application/ld+json">
 {

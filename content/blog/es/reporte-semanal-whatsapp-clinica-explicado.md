@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/blog/reporte-semanal-whatsapp-clinica-expli
 hreflang_alternate: https://www.vozclinic.com/en/blog/clinic-weekly-whatsapp-report-explained/
 title: "Qué te dice en realidad el reporte semanal de WhatsApp de tu clínica (y cómo actuar con él)"
 meta_title: "Qué te dice el reporte semanal de tu agente de voz con IA | VozClinic"
-description: "Una vez que tu agente de voz con IA está trabajando, el reporte semanal de WhatsApp es cómo sabes que funciona. Esto significa cada línea del reporte del lunes, cómo leerlo en dos minutos y qué hacer con cada número. Agenda una demo con Mateo y llévate tu primer mes gratis."
+description: "Una vez que tu agente de voz con IA está trabajando, el reporte semanal de WhatsApp es cómo sabes que funciona. Esto significa cada línea del reporte del lunes, cómo leerlo en dos minutos y qué hacer con cada número. Agenda una demo de 25 minutos."
 primary_keyword: "reporte de agente de voz con IA para clínicas"
 author: Lainie Mayfield
 date: 2026-10-24
@@ -103,9 +103,9 @@ Un salto casi siempre se agrupa alrededor de una cosa nueva, un servicio que aca
 
 ## VozClinic ya está disponible
 
-VozClinic ya está disponible. Agenda una demo de 20 minutos con Mateo y tu clínica se lleva su primer mes gratis. Pide ver un reporte semanal de ejemplo y el resumen diario, para que sepas exactamente qué vas a estar leyendo cada lunes, en [www.vozclinic.com](https://www.vozclinic.com), o manda tus preguntas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic ya está disponible. Agenda una demo de 25 minutos. Si contratas en diciembre, no pagas la implementación ($399 USD). Pide ver un reporte semanal de ejemplo y el resumen diario, para que sepas exactamente qué vas a estar leyendo cada lunes, en [www.vozclinic.com](https://www.vozclinic.com), o manda tus preguntas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
-[Agenda una demo con Mateo →](/agendar-demo/)
+[Agenda una demo →](/agendar-demo/)
 
 <script type="application/ld+json">
 {

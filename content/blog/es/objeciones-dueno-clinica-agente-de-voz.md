@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/blog/objeciones-dueno-clinica-agente-de-voz
 hreflang_alternate: https://www.vozclinic.com/en/blog/clinic-owner-objections-ai-voice-agent/
 title: "7 objeciones que tienen los dueños de clínica sobre un agente de voz con IA (y la respuesta honesta)"
 meta_title: "7 objeciones a un agente de voz con IA para clínicas, respondidas | VozClinic"
-description: "¿Vale la pena un agente de voz con IA para una clínica? Aquí están las 7 objeciones reales que ponen los dueños, desde 'va a sonar robótico' hasta 'va a reemplazar a mi personal', cada una con la respuesta honesta. Agenda una demo con Mateo y tu primer mes es gratis."
+description: "¿Vale la pena un agente de voz con IA para una clínica? Aquí están las 7 objeciones reales que ponen los dueños, desde 'va a sonar robótico' hasta 'va a reemplazar a mi personal', cada una con la respuesta honesta. Agenda una demo de 25 minutos."
 primary_keyword: "vale la pena un agente de voz con IA para clínicas"
 author: Lainie Mayfield
 date: 2026-10-17
@@ -77,9 +77,9 @@ VozClinic está hecho para cumplir la LFPDPPP: captura el consentimiento del pac
 
 ## VozClinic ya está disponible
 
-VozClinic ya está disponible. Agenda una demo de 20 minutos con Mateo y tu clínica obtiene su primer mes gratis. Trae tu objeción más dura y escucha la respuesta honesta, y al agente mismo, en [www.vozclinic.com](https://www.vozclinic.com), o manda tus dudas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic ya está disponible. Agenda una demo de 25 minutos. Si contratas en diciembre, no pagas la implementación ($399 USD). Trae tu objeción más dura y escucha la respuesta honesta, y al agente mismo, en [www.vozclinic.com](https://www.vozclinic.com), o manda tus dudas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
-[Agenda una demo con Mateo →](/agendar-demo/)
+[Agenda una demo →](/agendar-demo/)
 
 <script type="application/ld+json">
 {

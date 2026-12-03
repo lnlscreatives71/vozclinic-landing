@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/en/blog/lfpdppp-compliant-voice-agent-clini
 hreflang_alternate: https://www.vozclinic.com/blog/agente-de-voz-cumple-lfpdppp-clinicas/
 title: "Is an AI Voice Agent LFPDPPP-Compliant? Patient Data, Consent, and Logs Explained"
 meta_title: "Is an AI Voice Agent LFPDPPP-Compliant? | VozClinic"
-description: "Before a Mexican clinic lets an AI voice agent answer patients, the real question is compliance. Here is how a bilingual AI receptionist handles patient data, consent, and auditable logs under Mexico's LFPDPPP. Book a demo with Mateo and get your first month free."
+description: "Before a Mexican clinic lets an AI voice agent answer patients, the real question is compliance. Here is how a bilingual AI receptionist handles patient data, consent, and auditable logs under Mexico's LFPDPPP. Book a 25-minute demo."
 primary_keyword: "LFPDPPP compliant AI receptionist"
 author: Lainie Mayfield
 date: 2026-10-10
@@ -93,9 +93,9 @@ HIPAA is a US law, and VozClinic is built for clinics operating in Mexico under 
 
 ## VozClinic is available now
 
-VozClinic is available now. Book a 20-minute demo with Mateo and your clinic gets its first month free. See exactly how the agent captures consent, works under your privacy notice, and logs every conversation at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic is available now. Book a 25-minute demo. Sign up in December and there's no setup fee ($399 USD). See exactly how the agent captures consent, works under your privacy notice, and logs every conversation at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
-[Book a demo with Mateo →](/book-demo/)
+[Book a demo →](/book-demo/)
 
 <script type="application/ld+json">
 {
