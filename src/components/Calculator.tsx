@@ -12,7 +12,7 @@ export default function Calculator() {
       <div className="section-container">
         <div className="relative max-w-3xl mx-auto text-center rounded-lg bg-teal px-8 py-14 overflow-hidden">
           <div className="relative z-10">
-            <span className="text-white/70 text-xs font-bold tracking-widest uppercase">
+            <span className="text-white text-xs font-bold tracking-widest uppercase">
               {t({ es: 'Calculadora de ROI', en: 'ROI Calculator' })}
             </span>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-white mt-3 mb-4 leading-tight">
@@ -21,7 +21,7 @@ export default function Calculator() {
                 en: 'How much does your clinic recover with Sofía?',
               })}
             </h2>
-            <p className="text-white/80 text-base sm:text-lg max-w-xl mx-auto mb-8 leading-relaxed">
+            <p className="text-white text-base sm:text-lg max-w-xl mx-auto mb-8 leading-relaxed">
               {t({
                 es: 'Ajusta los números de tu clínica y mira, en menos de dos minutos, cuántos ingresos recuperas y cuántas horas ahorras.',
                 en: "Plug in your clinic's numbers and see, in under two minutes, how much revenue you recover and how many hours you save.",

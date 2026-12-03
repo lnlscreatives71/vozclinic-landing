@@ -55,7 +55,7 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
           <img
             src="/brand/vozclinic-logo-color.svg"
             alt="VozClinic"
-            className="h-8 sm:h-12 w-auto"
+            className="h-7 sm:h-12 w-auto"
             width="660"
             height="170"
           />

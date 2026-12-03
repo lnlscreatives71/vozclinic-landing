@@ -408,7 +408,7 @@ export function FeatureCTA({ title, sub }: { title: B; sub?: B }) {
         <h2 className="font-display text-3xl sm:text-4xl font-bold text-white leading-tight mb-4">
           {t(title)}
         </h2>
-        <p className="text-white/75 text-lg max-w-xl mx-auto mb-8">
+        <p className="text-white text-lg max-w-xl mx-auto mb-8">
           {t(
             sub ?? {
               es: 'Una llamada de 25 minutos. Te enseñamos a Sofía trabajando con los casos de tu clínica.',

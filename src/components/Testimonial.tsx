@@ -15,14 +15,14 @@ export default function Testimonial() {
             <div className="relative z-10">
               {/* Kicker & Rating Header */}
               <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
-                <span className="text-white/80 text-xs sm:text-sm font-bold tracking-widest uppercase">
+                <span className="text-white text-xs sm:text-sm font-bold tracking-widest uppercase">
                   {t(testimonial.kicker)}
                 </span>
                 <a
                   href={testimonial.reviewUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2 bg-white/15 hover:bg-white/25 transition-all backdrop-blur-sm px-3.5 py-1.5 rounded-full border border-white/20 group"
+                  className="flex items-center gap-2 bg-teal-dark hover:bg-charcoal transition-colors px-3.5 py-1.5 rounded-full border border-white/20 group"
                   title={t({ es: 'Ver reseña en Google Business Profile', en: 'View review on Google Business Profile' })}
                 >
                   {/* 5 Stars */}
@@ -33,9 +33,9 @@ export default function Testimonial() {
                       </svg>
                     ))}
                   </div>
-                  <span className="text-xs font-semibold text-white/90 group-hover:text-white flex items-center gap-1">
+                  <span className="text-xs font-semibold text-white flex items-center gap-1">
                     Google Review
-                    <svg className="w-3 h-3 text-white/70 group-hover:text-white group-hover:translate-x-0.5 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                    <svg className="w-3 h-3 text-white group-hover:translate-x-0.5 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
                       <polyline points="15 3 21 3 21 9"></polyline>
                       <line x1="10" y1="14" x2="21" y2="3"></line>
@@ -55,15 +55,15 @@ export default function Testimonial() {
                   <h3 className="font-display font-bold text-lg sm:text-xl text-white">
                     {testimonial.author.name}
                   </h3>
-                  <p className="text-sm sm:text-base text-white/85 mt-0.5">
+                  <p className="text-sm sm:text-base text-white mt-0.5">
                     {t(testimonial.author.role)}
                   </p>
-                  <p className="text-xs text-white/70 italic mt-1.5 flex items-center gap-1.5">
+                  <p className="text-xs text-white italic mt-1.5 flex items-center gap-1.5">
                     <a
                       href={testimonial.reviewUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="underline decoration-white/30 hover:decoration-white hover:text-white transition-colors inline-flex items-center gap-1"
+                      className="underline decoration-white/60 hover:decoration-white transition-colors inline-flex items-center gap-1"
                     >
                       {t(testimonial.author.source)}
                       <svg className="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
@@ -76,7 +76,7 @@ export default function Testimonial() {
                 </div>
 
                 <div className="self-start sm:self-auto shrink-0">
-                  <span className="inline-flex items-center gap-1.5 bg-white/15 backdrop-blur-sm border border-white/25 text-white text-xs font-medium px-3.5 py-1.5 rounded-full">
+                  <span className="inline-flex items-center gap-1.5 bg-teal-dark border border-white/25 text-white text-xs font-medium px-3.5 py-1.5 rounded-full">
                     <svg className="w-3.5 h-3.5 text-teal-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
                       <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                     </svg>

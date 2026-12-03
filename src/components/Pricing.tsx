@@ -28,7 +28,7 @@ export default function Pricing() {
         {/* Partner discount note */}
         <div className="flex justify-center mb-12">
           <div className="inline-flex items-center gap-2 bg-gold/10 border border-gold/30 rounded-full px-4 py-2">
-            <span className="text-gold text-sm">★</span>
+            <span className="text-gold text-sm" aria-hidden="true">★</span>
             <p className="text-sm text-charcoal">
               {t(pricing.subtitle)}
             </p>
@@ -78,19 +78,19 @@ export default function Pricing() {
                 <span className={`text-4xl font-extrabold ${plan.highlight ? 'text-white' : 'text-charcoal'}`}>
                   {plan.usd}
                 </span>
-                <span className={`text-sm ml-1 ${plan.highlight ? 'text-white/70' : 'text-gray-600'}`}>
+                <span className={`text-sm ml-1 ${plan.highlight ? 'text-white' : 'text-gray-600'}`}>
                   {t({ es: 'USD/mes', en: 'USD/mo' })}
                 </span>
               </div>
-              <p className={`text-xs mb-1 ${plan.highlight ? 'text-white/70' : 'text-gray-600'}`}>
+              <p className={`text-xs mb-1 ${plan.highlight ? 'text-white' : 'text-gray-600'}`}>
                 {t({ es: 'Impuestos no incluidos', en: 'Taxes not included' })}
               </p>
-              <p className={`text-sm mb-5 ${plan.highlight ? 'text-white/70' : 'text-gray-600'}`}>
+              <p className={`text-sm mb-5 ${plan.highlight ? 'text-white' : 'text-gray-600'}`}>
                 {t({ es: `aprox. ${plan.mxn} / mes`, en: `approx. ${plan.mxn} / mo` })}
               </p>
 
               {/* Description */}
-              <p className={`text-sm leading-relaxed flex-1 mb-7 ${plan.highlight ? 'text-white/85' : 'text-gray-500'}`}>
+              <p className={`text-sm leading-relaxed flex-1 mb-7 ${plan.highlight ? 'text-white' : 'text-gray-500'}`}>
                 {t(plan.desc)}
               </p>
 

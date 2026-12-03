@@ -19,7 +19,7 @@
   --border-input: #D1D5DB;
   
   /* Accent & Semantic Colors */
-  --color-success: #16A34A;    /* Semantic Green for YES fit */
+  --color-success: #15803D;    /* Semantic Green for YES fit */
   --color-error: #DC2626;      /* Semantic Red for errors */
   --accent-gold: var(--vc-accent-2);      /* Gold reserved for premium moments */
   
@@ -102,7 +102,7 @@ main.vc-page {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--primary-teal);
+  color: var(--vc-accent-hover);
   margin-bottom: 1rem;
   background-color: rgba(0, 128, 128, 0.06);
   padding: 0.375rem 0.875rem;
@@ -459,6 +459,15 @@ main.vc-page {
   justify-content: space-between;
 }
 
+/* Four buttons in a row don't fit a 360px phone ("4+ Clínicas"), so they
+   go two by two there. */
+@media (max-width: 480px) {
+  .calc-btn-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
 .calc-btn {
   flex: 1;
   background-color: #FFFFFF;
@@ -522,8 +531,8 @@ main.vc-page {
   font-family: var(--vc-font-body);
   font-size: 0.8125rem;
   font-weight: 600;
-  color: var(--accent-gold);
-  background-color: rgba(212, 175, 55, 0.08);
+  color: var(--vc-light-fg);
+  background-color: var(--accent-gold);
   padding: 0.25rem 0.75rem;
   border-radius: 9999px;
   text-transform: uppercase;

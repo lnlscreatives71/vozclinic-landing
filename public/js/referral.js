@@ -320,7 +320,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (length > limit) {
         counter.style.color = 'var(--color-error)';
       } else {
-        counter.style.color = '#9CA3AF';
+        counter.style.color = '';
       }
     }
   }

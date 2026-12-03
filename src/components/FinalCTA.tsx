@@ -17,7 +17,7 @@ export default function FinalCTA() {
         </h2>
 
         {/* Sub */}
-        <p className="text-white/75 text-lg sm:text-xl max-w-xl mx-auto mb-10 leading-relaxed">
+        <p className="text-white text-lg sm:text-xl max-w-xl mx-auto mb-10 leading-relaxed">
           {t(finalCta.sub)}
         </p>
 
@@ -38,7 +38,7 @@ export default function FinalCTA() {
         </div>
 
         {/* Trust micro-copy */}
-        <p className="text-white/50 text-sm mt-6">
+        <p className="text-white text-sm mt-6">
           {t({ es: 'Sin tarjeta. Sin compromiso. Cancela cuando quieras.', en: 'No card. No commitment. Cancel anytime.' })}
         </p>
       </div>
