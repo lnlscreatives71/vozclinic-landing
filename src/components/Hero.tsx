@@ -8,15 +8,9 @@ export default function Hero() {
 
   return (
     <section
-      className="relative min-h-screen flex items-center bg-offwhite dot-grid overflow-hidden pt-32 sm:pt-36"
+      className="relative min-h-screen flex items-center bg-offwhite overflow-hidden pt-32 sm:pt-36"
       aria-label="Hero"
     >
-      {/* Subtle teal glow top-left */}
-      <div
-        className="absolute -top-40 -left-40 w-[600px] h-[600px] rounded-full opacity-10 pointer-events-none"
-        style={{ background: 'radial-gradient(circle, #008080 0%, transparent 60%)' }}
-        aria-hidden="true"
-      />
 
       <div className="section-container w-full py-16 lg:py-24">
         <div className="flex flex-col lg:flex-row items-center justify-center gap-10 lg:gap-10 max-w-6xl mx-auto">
@@ -61,13 +55,6 @@ export default function Hero() {
           </div>
         </div>
       </div>
-
-      {/* Bottom fade */}
-      <div
-        className="absolute bottom-0 left-0 right-0 h-24 pointer-events-none"
-        style={{ background: 'linear-gradient(to bottom, transparent, #FAFAF7)' }}
-        aria-hidden="true"
-      />
     </section>
   );
 }

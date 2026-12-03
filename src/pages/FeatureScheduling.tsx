@@ -47,7 +47,7 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
         title={{ es: 'Tu agenda, administrada de punta a punta', en: 'Your calendar, managed end to end' }}
         items={[
           {
-            icon: '📅',
+            icon: 'calendar-days',
             t: { es: 'Agenda directo en tu calendario', en: 'Books straight into your calendar' },
             d: {
               es: 'Revisa disponibilidad real y confirma la cita en el momento, sin idas y vueltas.',
@@ -55,7 +55,7 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
             },
           },
           {
-            icon: '🧭',
+            icon: 'compass',
             t: { es: 'Califica antes de agendar', en: 'Qualifies before booking' },
             d: {
               es: 'Pregunta lo esencial: tratamiento, urgencia e idioma, antes de apartar el espacio.',
@@ -63,7 +63,7 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
             },
           },
           {
-            icon: '🔔',
+            icon: 'bell-ring',
             t: { es: 'Recordatorios con respuesta', en: 'Reminders patients can answer' },
             d: {
               es: 'No es un mensaje de una sola vía: el paciente confirma, mueve su cita o pregunta ahí mismo.',
@@ -71,7 +71,7 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
             },
           },
           {
-            icon: '🗓️',
+            icon: 'calendar-clock',
             t: { es: 'Reagenda y cancelaciones', en: 'Reschedules & cancellations' },
             d: {
               es: 'Mueve citas, confirma cambios y avisa a tu equipo sin que nadie levante el teléfono.',
@@ -79,7 +79,7 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
             },
           },
           {
-            icon: '🕳️',
+            icon: 'calendar-plus',
             t: { es: 'Llena los huecos', en: 'Fills the gaps' },
             d: {
               es: 'Cuando alguien cancela, Sofía ofrece el espacio a quien está esperando una cita.',
@@ -87,7 +87,7 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
             },
           },
           {
-            icon: '💬',
+            icon: 'message-circle',
             t: { es: 'Confirmaciones el mismo día', en: 'Same-day confirmations' },
             d: {
               es: 'Un toque final antes de la cita para que tu agenda del día sea la agenda real.',

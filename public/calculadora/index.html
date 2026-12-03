@@ -61,7 +61,7 @@
 
   .vc-doc .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px}
   .vc-doc .card h2{font-family:var(--vc-font-display);font-weight:600;font-size:21px;color:var(--navy);display:flex;align-items:center;gap:10px;margin-bottom:6px}
-  .vc-doc .card h2 .ic{width:30px;height:30px;display:grid;place-items:center;background:rgba(0,128,128,.1);border-radius:9px;font-size:16px}
+  .vc-doc .card h2 .ic{width:30px;height:30px;display:grid;place-items:center;background:rgba(0,128,128,.1);border-radius:9px;color:var(--teal)}
 
   /* Plan selector */
   .vc-doc .planrow{margin:18px 0 6px}
@@ -86,9 +86,9 @@
   .vc-doc .ends{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:7px}
 
   /* Results */
-  .vc-doc .roihead{background:linear-gradient(135deg,var(--teal),var(--teal-dark));color:#fff;border:none}
+  .vc-doc .roihead{background: var(--teal);color:#fff;border:none}
   .vc-doc .roihead h2{color:#fff}
-  .vc-doc .roihead h2 .ic{background:rgba(255,255,255,.18)}
+  .vc-doc .roihead h2 .ic{background:rgba(255,255,255,.18);color:#fff}
   .vc-doc .roi-big{font-family:var(--vc-font-display);font-weight:700;font-size:54px;line-height:1;margin:14px 0 4px}
   .vc-doc .roi-cap{opacity:.85;font-size:14px;font-weight:600}
 
@@ -134,7 +134,7 @@
   <div class="grid">
     <!-- INPUTS -->
     <div class="card">
-      <h2><span class="ic" aria-hidden="true">🏥</span><span data-i="inputsTitle">Datos de tu clínica</span></h2>
+      <h2><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 7v4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M14 9h-4"/><path d="M18 11h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2"/><path d="M18 21V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16"/></svg></span><span data-i="inputsTitle">Datos de tu clínica</span></h2>
 
       <div class="planrow">
         <span class="lbl" data-i="planLabel">Plan de VozClinic</span>
@@ -193,14 +193,14 @@
     <!-- RESULTS -->
     <div class="stack">
       <div class="card roihead">
-        <h2><span class="ic" aria-hidden="true">📈</span><span data-i="roiTitle">ROI anual</span></h2>
+        <h2><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></svg></span><span data-i="roiTitle">ROI anual</span></h2>
         <div class="roi-big" id="roi">…</div>
         <div class="roi-cap" data-i="roiCap">Retorno calculado sobre ingreso, no utilidad</div>
         <div class="roi-be" id="be"></div>
       </div>
 
       <div class="card">
-        <h2><span class="ic" aria-hidden="true">💵</span><span data-i="revTitle">Ingresos recuperados</span></h2>
+        <h2><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg></span><span data-i="revTitle">Ingresos recuperados</span></h2>
         <div style="margin-top:10px">
           <div class="line"><span class="k" data-i="fn0">Llamadas y mensajes totales</span><span class="v navy" id="fnTotal"></span></div>
           <div class="line"><span class="k" data-i="fn1">Contestadas al mes</span><span class="v navy" id="fnAns"></span></div>
@@ -216,7 +216,7 @@
       </div>
 
       <div class="card">
-        <h2><span class="ic" aria-hidden="true">⏱️</span><span data-i="staffTitle">Ahorro en personal</span></h2>
+        <h2><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg></span><span data-i="staffTitle">Ahorro en personal</span></h2>
         <div style="margin-top:10px">
           <div class="line"><span class="k" data-i="st0a">Tiempo de personal en recordatorios</span><span class="v navy" id="stRem"></span></div>
           <div class="line"><span class="k" data-i="st0b">Tiempo en otras tareas</span><span class="v navy" id="stOther"></span></div>

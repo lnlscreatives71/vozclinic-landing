@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
+import Icon from '../Icon';
 import { Room, TokenSource } from 'livekit-client';
 import { useSession, useAgent } from '@livekit/components-react';
 import { AgentSessionProvider } from '@/components/agents-ui/agent-session-provider';
@@ -37,7 +38,7 @@ function LiveOrb({ onEnd }: { onEnd: () => void }) {
     <AgentAudioVisualizerAura
       size="xl"
       color={AURA_COLOR}
-      colorShift={0.3}
+      colorShift={0}
       state={state}
       themeMode="light"
       className={AURA_CLASS}
@@ -163,7 +164,7 @@ function SofiaIdle({ onStart }: { onStart: () => void }) {
       <AgentAudioVisualizerAura
         size="xl"
         color={AURA_COLOR}
-        colorShift={0.3}
+        colorShift={0}
         state="listening"
         themeMode="light"
         className={AURA_CLASS}
@@ -172,7 +173,7 @@ function SofiaIdle({ onStart }: { onStart: () => void }) {
         onClick={onStart}
         className="inline-flex items-center gap-3 bg-teal text-white font-semibold text-lg px-8 py-4 rounded-2xl shadow-lg shadow-teal/25 hover:bg-teal-dark transition-colors"
       >
-        <span aria-hidden="true">🎙️</span>
+        <Icon name="mic" className="w-6 h-6" />
         {t({ es: 'Hablar con Sofía', en: 'Talk to Sofía' })}
       </button>
     </div>
@@ -325,7 +326,6 @@ export default function SofiaAgent() {
       aria-labelledby="sofia-title"
       className="relative bg-charcoal text-white pt-32 sm:pt-40 pb-20 sm:pb-28 overflow-hidden"
     >
-      <div className="dot-grid absolute inset-0 opacity-[0.06]" aria-hidden="true" />
       <div className="section-container relative">
         <div className="max-w-2xl mx-auto text-center mb-10 sm:mb-12">
           <span className="inline-flex items-center gap-2 bg-teal/20 text-teal-light text-sm font-bold px-4 py-1.5 rounded-full mb-6 border border-teal/40 tracking-wide uppercase">

@@ -10,17 +10,7 @@ export default function Calculator() {
   return (
     <section className="bg-offwhite py-16" id="roi" aria-label="ROI calculator">
       <div className="section-container">
-        <div className="relative max-w-3xl mx-auto text-center rounded-3xl bg-gradient-to-br from-teal to-teal-dark px-8 py-14 shadow-2xl shadow-teal/20 overflow-hidden">
-          {/* Subtle dot pattern, matching FinalCTA's treatment */}
-          <div
-            className="absolute inset-0 opacity-10 pointer-events-none"
-            style={{
-              backgroundImage: 'radial-gradient(circle, #ffffff 1px, transparent 1px)',
-              backgroundSize: '28px 28px',
-            }}
-            aria-hidden="true"
-          />
-
+        <div className="relative max-w-3xl mx-auto text-center rounded-3xl bg-teal px-8 py-14 shadow-2xl shadow-teal/20 overflow-hidden">
           <div className="relative z-10">
             <span className="text-white/70 text-xs font-bold tracking-widest uppercase">
               {t({ es: 'Calculadora de ROI', en: 'ROI Calculator' })}

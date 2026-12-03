@@ -55,7 +55,7 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
         }}
         items={[
           {
-            icon: '🛡️',
+            icon: 'shield-check',
             t: { es: 'Recopila los datos del seguro', en: 'Collects insurance details' },
             d: {
               es: 'Aseguradora, número de póliza y titular, capturados en la misma conversación.',
@@ -63,7 +63,7 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
             },
           },
           {
-            icon: '❓',
+            icon: 'circle-question-mark',
             t: { es: 'Resuelve dudas de cobertura', en: 'Clears coverage questions' },
             d: {
               es: 'Explica qué acepta tu clínica y qué necesita confirmar tu equipo antes de la cita.',
@@ -71,7 +71,7 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
             },
           },
           {
-            icon: '📋',
+            icon: 'clipboard-list',
             t: { es: 'Completa el intake', en: 'Completes intake' },
             d: {
               es: 'Historial, alergias, medicamentos y motivo de consulta, antes de la visita.',
@@ -79,7 +79,7 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
             },
           },
           {
-            icon: '🇺🇸',
+            icon: 'plane',
             t: { es: 'Pacientes de Estados Unidos', en: 'Patients from the United States' },
             d: {
               es: 'Responde en inglés sobre precios, cobertura de seguros dentales y logística transfronteriza.',
@@ -87,7 +87,7 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
             },
           },
           {
-            icon: '🚨',
+            icon: 'siren',
             t: { es: 'Escala lo complejo', en: 'Escalates the complex' },
             d: {
               es: 'Los casos fuera de guion pasan a tu equipo con todo el contexto de la conversación.',
@@ -95,7 +95,7 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
             },
           },
           {
-            icon: '📞',
+            icon: 'phone',
             t: { es: 'Verifica con la aseguradora y sigue reclamaciones', en: 'Verifies with the insurer and tracks claims' },
             d: {
               es: 'Complemento de Seguros y reclamaciones: Sofía llama a la aseguradora para confirmar beneficios, vigencia y autorización previa, y da seguimiento al estatus de tus reclamaciones. $149 USD/mes + $2 por revisión.',

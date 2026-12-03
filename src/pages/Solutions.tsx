@@ -1,4 +1,5 @@
 import { useLang } from '../context/LangContext';
+import Icon, { type IconName } from '../components/Icon';
 import type { Lang } from '../types/lang';
 import {
   FeaturePageShell,
@@ -14,7 +15,7 @@ import {
 type B = { es: string; en: string };
 
 interface Practice {
-  icon: string;
+  icon: IconName;
   name: B;
   pain: B;
   points: B[];
@@ -23,7 +24,7 @@ interface Practice {
 
 const practices: Practice[] = [
   {
-    icon: '🦷',
+    icon: 'smile',
     name: { es: 'Clínicas dentales', en: 'Dental clinics' },
     pain: {
       es: 'Limpiezas vencidas que nadie persigue, huecos por cancelación y pacientes de San Diego preguntando precios en inglés a las 10 pm.',
@@ -42,7 +43,7 @@ const practices: Practice[] = [
     },
   },
   {
-    icon: '✨',
+    icon: 'sparkles',
     name: { es: 'Medspas', en: 'Med spas' },
     pain: {
       es: 'Tratamientos que viven de la recompra: si nadie da seguimiento al retoque, la paciente se enfría y la promoción del mes se queda sin leer.',
@@ -57,7 +58,7 @@ const practices: Practice[] = [
     ],
   },
   {
-    icon: '🩺',
+    icon: 'stethoscope',
     name: { es: 'Cirugía cosmética', en: 'Cosmetic surgery' },
     pain: {
       es: 'Leads de Estados Unidos que preguntan por procedimientos, presupuesto y preparación, y esperan respuesta inmediata en inglés antes de decidir entre tres clínicas.',
@@ -89,8 +90,8 @@ function PracticeBlocks() {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           {practices.map((p, i) => (
             <div key={i} className="bg-white border border-gray-100 rounded-2xl p-7 flex flex-col">
-              <div className="w-12 h-12 grid place-items-center rounded-xl bg-teal/10 text-2xl mb-4" aria-hidden="true">
-                {p.icon}
+              <div className="w-12 h-12 grid place-items-center rounded-xl bg-teal/10 text-teal mb-4">
+                <Icon name={p.icon} className="w-7 h-7" />
               </div>
               <h3 className="font-display text-xl font-bold text-charcoal">{t(p.name)}</h3>
               <p className="text-gray-500 text-sm leading-relaxed mt-2 mb-5">{t(p.pain)}</p>

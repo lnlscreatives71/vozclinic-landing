@@ -50,7 +50,7 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
         }}
         items={[
           {
-            icon: '🔁',
+            icon: 'repeat',
             t: { es: 'Reactivación de listas', en: 'List reactivation' },
             d: {
               es: 'Contacta a pacientes que no regresan y los vuelve a agendar, uno por uno.',
@@ -58,7 +58,7 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
             },
           },
           {
-            icon: '🔔',
+            icon: 'bell-ring',
             t: { es: 'Recall de pacientes', en: 'Patient recall' },
             d: {
               es: 'Avisa a quien ya toca limpieza, retoque o revisión anual, y le propone fecha.',
@@ -66,7 +66,7 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
             },
           },
           {
-            icon: '💬',
+            icon: 'message-circle',
             t: { es: 'Seguimientos post-cita', en: 'Post-visit follow-ups' },
             d: {
               es: 'Da seguimiento después del tratamiento y detecta a quien necesita atención.',
@@ -74,7 +74,7 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
             },
           },
           {
-            icon: '🎁',
+            icon: 'gift',
             t: { es: 'Promociones y campañas', en: 'Promotions & campaigns' },
             d: {
               es: 'Lanza una oferta, responde las dudas y agenda a quien dice que sí.',
@@ -82,7 +82,7 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
             },
           },
           {
-            icon: '🌐',
+            icon: 'globe',
             t: { es: 'Bilingüe de verdad', en: 'Genuinely bilingual' },
             d: {
               es: 'Detecta el idioma del paciente y cambia a media conversación si hace falta.',
@@ -90,7 +90,7 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
             },
           },
           {
-            icon: '📈',
+            icon: 'trending-up',
             t: { es: 'Reporte semanal por WhatsApp', en: 'Weekly WhatsApp report' },
             d: {
               es: 'Cada semana te llega lo importante: quién respondió, quién agendó y quién pide a un humano.',

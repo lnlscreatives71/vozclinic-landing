@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import Icon, { type IconName } from '../components/Icon';
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 import { LangProvider, useLang } from '../context/LangContext';
@@ -115,7 +116,7 @@ export function FeatureHero({
 }
 
 export interface CapabilityItem {
-  icon: string;
+  icon: IconName;
   t: B;
   d: B;
 }
@@ -150,8 +151,8 @@ export function CapabilitiesSection({
               key={i}
               className="bg-white border border-gray-100 rounded-2xl p-6 hover:border-teal/30 hover:shadow-lg transition-all"
             >
-              <div className="w-11 h-11 grid place-items-center rounded-xl bg-teal/10 text-xl mb-4" aria-hidden="true">
-                {it.icon}
+              <div className="w-11 h-11 grid place-items-center rounded-xl bg-teal/10 text-teal mb-4">
+                <Icon name={it.icon} />
               </div>
               <h3 className="font-semibold text-charcoal mb-1.5">{t(it.t)}</h3>
               <p className="text-gray-500 text-sm leading-relaxed">{t(it.d)}</p>
