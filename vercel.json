@@ -144,6 +144,46 @@
       "source": "/en/blog/reactivate-past-patients-clinic-ways/",
       "destination": "/en/blog/patient-reactivation-recall-tijuana-clinic/",
       "permanent": true
+    },
+    {
+      "source": "/blog/ai-voice-agent-vs-chatbot-clinics",
+      "destination": "/en/blog/ai-voice-agent-vs-chatbot-clinics/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ai-voice-agent-vs-chatbot-clinics/",
+      "destination": "/en/blog/ai-voice-agent-vs-chatbot-clinics/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/patient-reactivation-recall-tijuana-clinic",
+      "destination": "/en/blog/patient-reactivation-recall-tijuana-clinic/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/patient-reactivation-recall-tijuana-clinic/",
+      "destination": "/en/blog/patient-reactivation-recall-tijuana-clinic/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/missed-after-hours-calls-tijuana-medical-tourism",
+      "destination": "/en/blog/hidden-costs-missed-patient-call-clinic/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/missed-after-hours-calls-tijuana-medical-tourism/",
+      "destination": "/en/blog/hidden-costs-missed-patient-call-clinic/",
+      "permanent": true
+    },
+    {
+      "source": "/es/blog/clinic-communication-channels-guide",
+      "destination": "/en/blog/clinic-communication-channels-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/es/blog/clinic-communication-channels-guide/",
+      "destination": "/en/blog/clinic-communication-channels-guide/",
+      "permanent": true
     }
   ],
   "rewrites": [
