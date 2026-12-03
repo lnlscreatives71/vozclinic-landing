@@ -396,7 +396,7 @@ export const founder = {
     es: 'Si decides trabajar conmigo, te dedico el tiempo que sea necesario para que esto funcione para tu clínica.',
     en: "If you decide to work with me, I'll spend whatever time it takes to make this work for your clinic.",
   } as Bilingual,
-  signature: '— Lainie Mayfield, fundadora / founder',
+  signature: 'Lainie Mayfield, fundadora / founder',
   cta: { es: 'Escríbeme a WhatsApp →', en: 'Message me on WhatsApp →' } as Bilingual,
   photoAlt: 'Lainie Mayfield, fundadora de VozClinic',
 };
