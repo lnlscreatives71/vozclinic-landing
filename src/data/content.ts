@@ -13,7 +13,7 @@ export const nav = {
 export const hero = {
   h1: {
     es: 'El cuidado comienza cuando alguien responde.',
-    en: 'Care begins when someone answers.',
+    en: 'Care begins with someone answering.',
   } as Bilingual,
   sub: {
     es: 'La primera experiencia de un paciente con tu clínica no sucede en la sala de espera. Sucede cuando llama o escribe por WhatsApp. Sofía, tu recepcionista virtual con IA, responde en español e inglés, agenda la cita y reactiva a tus pacientes, incluso fuera del horario de atención.',
