@@ -1,16 +1,17 @@
 import { useLang } from '../context/LangContext';
 
-const PHONE = '526633154686';
+// Sofía's WhatsApp: the one floating launcher site-wide. Lainie's number stays in the footer.
+const PHONE = '16193799701';
 
 const PREFILL = {
-  es: 'Hola Lainie, vi VozClinic y tengo una pregunta.',
-  en: 'Hi Lainie, I saw VozClinic and have a question.',
+  es: 'Hola Sofía, quiero conocer VozClinic.',
+  en: "Hi Sofía, I'd like to learn about VozClinic.",
 };
 
 export default function FloatingWhatsApp() {
   const { lang, t } = useLang();
   const href = `https://wa.me/${PHONE}?text=${encodeURIComponent(PREFILL[lang])}`;
-  const label = t({ es: 'Chatear por WhatsApp', en: 'Chat on WhatsApp' });
+  const label = t({ es: 'Escribir a Sofía por WhatsApp', en: 'Message Sofía on WhatsApp' });
 
   return (
     <a
@@ -18,7 +19,7 @@ export default function FloatingWhatsApp() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label={label}
-      className="fixed bottom-5 right-5 z-50 inline-flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] text-white shadow-lg shadow-black/20 hover:bg-[#1ebe57] transition-colors"
+      className="fixed bottom-5 right-5 z-50 inline-flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] text-white shadow-lg shadow-black/20 hover:bg-[#1ebe57] transition-colors focus-visible:outline-3 focus-visible:outline-white focus-visible:shadow-[0_0_0_6px_#1F2937]"
     >
       <svg
         viewBox="0 0 32 32"
