@@ -5,11 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && npm run build:client && npm run build:server && npm run prerender && npm run build:blog",
+    "build": "tsc -b && npm run build:client && npm run build:server && npm run prerender && npm run build:blog && npm run build:sitemap",
     "build:client": "vite build",
     "build:server": "vite build --ssr src/entry-server.tsx --outDir dist-server",
     "prerender": "node scripts/prerender.mjs",
     "build:blog": "node scripts/build-blog.mjs",
+    "build:sitemap": "node scripts/build-sitemap.mjs",
     "lint": "eslint .",
     "test": "node --experimental-strip-types --import ./tests/resolve-ts.mjs --test tests/*.test.ts",
     "preview": "vite preview"
