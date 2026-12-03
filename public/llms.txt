@@ -81,8 +81,8 @@ All plans are month-to-month with no long-term contracts. Setup takes approximat
 
 - [Website (Spanish)](https://www.vozclinic.com/)
 - [Website (English)](https://www.vozclinic.com/en/)
-- [Book a 20-Minute Demo (Spanish)](https://www.vozclinic.com/agendar-demo/)
-- [Book a 20-Minute Demo (English)](https://www.vozclinic.com/book-demo/)
+- [Book a 25-Minute Demo (Spanish)](https://www.vozclinic.com/agendar-demo/)
+- [Book a 25-Minute Demo (English)](https://www.vozclinic.com/book-demo/)
 - [Channels and Add-ons (Spanish)](https://www.vozclinic.com/canales/)
 - [Channels and Add-ons (English)](https://www.vozclinic.com/channels/)
 - [ROI Calculator](https://www.vozclinic.com/calculadora/)

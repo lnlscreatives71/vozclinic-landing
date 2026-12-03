@@ -370,8 +370,8 @@ export const faq = {
     {
       q: { es: '¿Cómo empiezo?', en: 'How do I get started?' } as Bilingual,
       a: {
-        es: 'Agenda una demo de 20 minutos. Te enseño a Sofía trabajando con los casos reales de tu clínica, revisamos qué plan te queda y, si te convence, arrancamos el onboarding esa misma semana.',
-        en: "Book a 20-minute demo. I'll show you Sofía working through your clinic's real cases, we'll figure out which plan fits, and if it convinces you we start onboarding that same week.",
+        es: 'Agenda una demo de 25 minutos. Te enseño a Sofía trabajando con los casos reales de tu clínica, revisamos qué plan te queda y, si te convence, arrancamos el onboarding esa misma semana.',
+        en: "Book a 25-minute demo. I'll show you Sofía working through your clinic's real cases, we'll figure out which plan fits, and if it convinces you we start onboarding that same week.",
       } as Bilingual,
     },
   ],
@@ -407,8 +407,8 @@ export const founder = {
 export const finalCta = {
   title: { es: 'Cada paciente merece una respuesta.', en: 'Every patient deserves an answer.' } as Bilingual,
   sub: {
-    es: 'Agenda una llamada de 20 minutos. Te enseño a Sofía contestando los casos reales de tu clínica, en español e inglés, y decides desde ahí.',
-    en: "Book a 20-minute call. I'll show you Sofía handling your clinic's real cases, in Spanish and English, and you decide from there.",
+    es: 'Agenda una llamada de 25 minutos. Te enseño a Sofía contestando los casos reales de tu clínica, en español e inglés, y decides desde ahí.',
+    en: "Book a 25-minute call. I'll show you Sofía handling your clinic's real cases, in Spanish and English, and you decide from there.",
   } as Bilingual,
   ctaDemo: { es: 'Agenda una llamada de demo', en: 'Book a demo call' } as Bilingual,
   ctaWhatsapp: { es: 'Escríbeme por WhatsApp', en: 'Message me on WhatsApp' } as Bilingual,

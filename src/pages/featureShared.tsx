@@ -410,8 +410,8 @@ export function FeatureCTA({ title, sub }: { title: B; sub?: B }) {
         <p className="text-white/75 text-lg max-w-xl mx-auto mb-8">
           {t(
             sub ?? {
-              es: 'Una llamada de 20 minutos. Te enseñamos a Sofía trabajando con los casos de tu clínica.',
-              en: 'A 20-minute call. We show you Sofía working through your clinic\'s own cases.',
+              es: 'Una llamada de 25 minutos. Te enseñamos a Sofía trabajando con los casos de tu clínica.',
+              en: 'A 25-minute call. We show you Sofía working through your clinic\'s own cases.',
             },
           )}
         </p>
