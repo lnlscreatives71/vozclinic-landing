@@ -3,6 +3,7 @@ title: "Agente de voz con IA para clínicas de turismo médico en Tijuana: cómo
 meta_title: "Agente de voz con IA bilingüe en WhatsApp para clínicas de Tijuana | VozClinic"
 description: "Llamadas perdidas, mensajes a las 11pm, seguros, no-shows. Así un agente de voz con IA bilingüe en WhatsApp contesta en segundos, agenda citas y reactiva pacientes en clínicas de turismo médico en Tijuana. Agenda una demo."
 date: 2026-07-11
+updated: 2026-12-02
 author: Lainie Mayfield
 slug: agente-de-voz-ia-whatsapp-turismo-medico-tijuana
 pair: whatsapp-medical-tourism-tijuana
@@ -102,6 +103,14 @@ Dos cosas se comen a tu recepción viva:
 - **Escalamiento a un humano** cuando importa: emergencias, quejas, cualquier cosa fuera del libreto.
 - **Reporte semanal por WhatsApp**: citas agendadas, mensajes gestionados, ingresos en juego.
 - **Hecho en Tijuana**, cumple con la LFPDPPP, con logs auditables.
+
+---
+
+## Hecho en Tijuana, listo en 48 horas
+
+VozClinic se construyó en Tijuana, por alguien que vio a una dentista local perder citas cada semana por mensajes de las 9 PM sin contestar. Por eso los detalles le quedan a una clínica de Baja California: inglés natural probado con pacientes reales de San Diego, Los Ángeles y Phoenix, indicaciones automáticas para cruzar la frontera y manejo de datos que cumple con la LFPDPPP.
+
+Arrancar es rápido. VozClinic conecta tu WhatsApp en unas 48 horas, con tu número actual. Aprende tu clínica en una sola sesión de 90 minutos que cubre tus precios, servicios, doctores, horarios y preguntas frecuentes. A partir de ahí trabaja las 24 horas y escala a tu equipo solo cuando importa.
 
 ---
 

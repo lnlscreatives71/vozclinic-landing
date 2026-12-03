@@ -50,7 +50,7 @@ Eso es lo que mantiene la reserva limpia. El paciente que empieza una conversaci
 
 ## Dónde encaja la reserva por voz en el sitio
 
-El sitio web es una puerta más hacia la misma recepción, y el punto es que cada puerta conteste igual. Para el canal que los pacientes buscan más, mira por qué [WhatsApp es el canal para las clínicas de México y la frontera](/blog/recepcionista-ia-whatsapp-clinicas-mexico/), y para el trabajo diario que esto libera, mira las [tareas de recepción que una recepcionista bilingüe le quita a tu equipo](/blog/tareas-recepcion-agente-voz-ia-clinica/). Para el panorama completo de lo que hace la recepcionista en toda tu clínica, empieza con la guía de [IA para clínicas médicas](/blog/agente-de-voz-bilingue-turismo-medico-tijuana/).
+El sitio web es una puerta más hacia la misma recepción, y el punto es que cada puerta conteste igual. Para el canal que los pacientes buscan más, mira por qué [WhatsApp es el canal para las clínicas de México y la frontera](/blog/recepcionista-ia-whatsapp-clinicas-mexico/), y para el trabajo diario que esto libera, mira las [tareas de recepción que una recepcionista bilingüe le quita a tu equipo](/blog/tareas-recepcion-agente-voz-ia-clinica/). Para el panorama completo de lo que hace la recepcionista en toda tu clínica, empieza con la guía de [IA para clínicas médicas](/blog/agente-de-voz-ia-whatsapp-turismo-medico-tijuana/).
 
 ## Agenda una demo
 

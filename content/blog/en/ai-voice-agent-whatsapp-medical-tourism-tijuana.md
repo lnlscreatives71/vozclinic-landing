@@ -3,6 +3,7 @@ title: "AI Voice Agent for Tijuana Medical Tourism Clinics: How a Bilingual What
 meta_title: "Bilingual AI Voice Agent on WhatsApp for Tijuana Medical Tourism Clinics | VozClinic"
 description: "Missed calls, after-hours WhatsApp, insurance questions, no-shows. See how a bilingual AI voice agent on WhatsApp answers in seconds, books appointments and reactivates patients for Tijuana medical tourism clinics. Book a demo."
 date: 2026-07-11
+updated: 2026-12-02
 author: Lainie Mayfield
 slug: ai-voice-agent-whatsapp-medical-tourism-tijuana
 pair: whatsapp-medical-tourism-tijuana
@@ -102,6 +103,14 @@ Two things eat your front desk alive:
 - **Escalation to a human** the moment it matters: emergencies, complaints, anything off-script.
 - **A weekly WhatsApp report**: appointments booked, messages handled, revenue in play.
 - **Built in Tijuana**, LFPDPPP-compliant, with auditable logs.
+
+---
+
+## Built in Tijuana, live in 48 hours
+
+VozClinic was built in Tijuana, by someone who watched a local dentist lose appointments every week to unanswered 9 PM messages. That's why the details fit a Baja California clinic: natural English tested with real patients from San Diego, Los Angeles and Phoenix, automatic border-crossing instructions, and data handling that complies with the LFPDPPP.
+
+Getting started is short. VozClinic connects to your WhatsApp in about 48 hours, on your existing number. It learns your clinic in one 90-minute session covering your prices, services, doctors, hours and FAQs. From then on it works around the clock and escalates to your team only when it matters.
 
 ---
 

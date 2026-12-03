@@ -50,7 +50,7 @@ Piloto automático no significa volar a ciegas. VozClinic te manda un reporte se
 
 ## Dónde encajan las promociones con el resto del agente
 
-Las promociones son una pieza de un patrón más grande: el mismo agente de VozClinic que corre tus campañas también atrapa tus [llamadas perdidas y fuera de horario](/blog/llamadas-perdidas-fuera-de-horario-turismo-medico-tijuana/) y [reactiva a tus pacientes para su recordatorio anual](/blog/reactivacion-pacientes-recordatorio-anual-clinica-tijuana/). La reactivación vuelve a llenar tu agenda con pacientes que ya ganaste, las promociones traen pacientes nuevos y dormidos alrededor de una oferta específica, y ambas corren sobre el mismo agente bilingüe en WhatsApp, voz, SMS o Telegram. Para el panorama completo, mira la [guía del agente de voz bilingüe para clínicas de turismo médico en Tijuana](/blog/agente-de-voz-bilingue-turismo-medico-tijuana/).
+Las promociones son una pieza de un patrón más grande: el mismo agente de VozClinic que corre tus campañas también atrapa tus [llamadas perdidas y fuera de horario](/blog/llamadas-perdidas-fuera-de-horario-turismo-medico-tijuana/) y [reactiva a tus pacientes para su recordatorio anual](/blog/reactivacion-pacientes-recordatorio-anual-clinica-tijuana/). La reactivación vuelve a llenar tu agenda con pacientes que ya ganaste, las promociones traen pacientes nuevos y dormidos alrededor de una oferta específica, y ambas corren sobre el mismo agente bilingüe en WhatsApp, voz, SMS o Telegram. Para el panorama completo, mira la [guía del agente de voz bilingüe para clínicas de turismo médico en Tijuana](/blog/agente-de-voz-ia-whatsapp-turismo-medico-tijuana/).
 
 ## Agenda una demo
 

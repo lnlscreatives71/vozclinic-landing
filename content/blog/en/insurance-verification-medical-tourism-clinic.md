@@ -53,7 +53,7 @@ First-line verification is exactly that: the first line. VozClinic collects and 
 
 ## Where intake fits with the rest of the agent
 
-Verification and intake are the quiet groundwork under everything else the agent does. The same VozClinic agent that catches your [missed and after-hours calls](/en/blog/missed-after-hours-calls-tijuana-medical-tourism/) also makes sure the patients it books arrive ready, which is one of the reasons [patients choose one clinic over another](/en/blog/why-patients-choose-tijuana-clinic/): coverage questions get answered before the visit instead of becoming a reason to hesitate. It is the same agent, the same WhatsApp number, working across WhatsApp, voice, SMS, and Telegram. For the full picture, see the [pillar overview of the bilingual voice agent for Tijuana medical tourism clinics](/en/blog/bilingual-voice-agent-tijuana-medical-tourism/).
+Verification and intake are the quiet groundwork under everything else the agent does. The same VozClinic agent that catches your [missed and after-hours calls](/en/blog/missed-after-hours-calls-tijuana-medical-tourism/) also makes sure the patients it books arrive ready, which is one of the reasons [patients choose one clinic over another](/en/blog/why-patients-choose-tijuana-clinic/): coverage questions get answered before the visit instead of becoming a reason to hesitate. It is the same agent, the same WhatsApp number, working across WhatsApp, voice, SMS, and Telegram. For the full picture, see the [pillar overview of the bilingual voice agent for Tijuana medical tourism clinics](/en/blog/ai-voice-agent-whatsapp-medical-tourism-tijuana/).
 
 ## Book a demo
 

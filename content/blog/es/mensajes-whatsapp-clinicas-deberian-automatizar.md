@@ -48,7 +48,7 @@ Una promoción solo funciona cuando llega a la gente correcta en el momento corr
 
 Fíjate en lo que tienen en común estos siete mensajes: son los predecibles. Se repiten, siguen reglas, y suceden haya o no haya tiempo. Eso es justo lo que debería correr solo. Automatizarlos no reemplaza a tu recepción, la libera, para que el mismo equipo que estaba reescribiendo indicaciones toda la tarde ahora esté atendiendo las conversaciones que de verdad necesitan a un humano. Una sola recepcionista con IA bilingüe envía los siete, en español o inglés, sobre el número de WhatsApp de tu propia clínica, y entrega el resto.
 
-Para ver de cerca dos de estos, mira cómo [las promociones de la clínica corren en automático](/blog/promociones-clinica-whatsapp-automatizadas/) y cómo [la reactivación de pacientes y el recordatorio anual funcionan de principio a fin](/blog/reactivacion-pacientes-recordatorio-anual-clinica-tijuana/). Para el panorama completo, empieza con la [guía del agente de voz bilingüe para clínicas de turismo médico en Tijuana](/blog/agente-de-voz-bilingue-turismo-medico-tijuana/).
+Para ver de cerca dos de estos, mira cómo [las promociones de la clínica corren en automático](/blog/promociones-clinica-whatsapp-automatizadas/) y cómo [la reactivación de pacientes y el recordatorio anual funcionan de principio a fin](/blog/reactivacion-pacientes-recordatorio-anual-clinica-tijuana/). Para el panorama completo, empieza con la [guía del agente de voz bilingüe para clínicas de turismo médico en Tijuana](/blog/agente-de-voz-ia-whatsapp-turismo-medico-tijuana/).
 
 ## Agenda una demo
 

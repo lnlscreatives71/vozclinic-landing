@@ -70,7 +70,7 @@ Y como estos pacientes ya te conocen, la conversación es corta. No están compa
 
 La reactivación es lo tercero que hace Sofía, no lo primero. Primero contesta los mensajes y las llamadas que entran, luego cubre las horas en que estás cerrada, y después va a buscar a los pacientes que dejaron de venir. Es el mismo agente, el mismo número de WhatsApp, el mismo calendario.
 
-Si no los has leído, el [post pilar](/blog/agente-de-voz-bilingue-turismo-medico-tijuana/) cubre el sistema completo, y el de [llamadas perdidas y fuera de horario](/blog/llamadas-perdidas-fuera-de-horario-turismo-medico-tijuana/) cubre el lado entrante de la fuga.
+Si no los has leído, el [post pilar](/blog/agente-de-voz-ia-whatsapp-turismo-medico-tijuana/) cubre el sistema completo, y el de [llamadas perdidas y fuera de horario](/blog/llamadas-perdidas-fuera-de-horario-turismo-medico-tijuana/) cubre el lado entrante de la fuga.
 
 ## Agenda una demo
 
