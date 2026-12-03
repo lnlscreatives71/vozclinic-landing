@@ -49,7 +49,6 @@
     color: var(--charcoal);
     letter-spacing: -0.02em;
   }
-  .brand-logo span { color: var(--teal); }
 
   .lang-toggle { display: flex; gap: 6px; }
   .lang-toggle button {
@@ -117,7 +116,7 @@
 <body>
 
 <header class="top-nav">
-  <a href="/" class="brand-logo">Voz<span>Clinic</span></a>
+  <a href="/" class="brand-logo" aria-label="VozClinic"><img src="/brand/vozclinic-logo-color.svg" alt="VozClinic" width="660" height="170" style="height:32px;width:auto;display:block"></a>
   <div class="lang-toggle">
     <button id="btn-es" onclick="setLang('es')">ES</button>
     <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
