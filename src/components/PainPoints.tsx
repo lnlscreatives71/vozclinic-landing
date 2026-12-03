@@ -22,7 +22,7 @@ export default function PainPoints() {
           {pain.cards.map((card, idx) => (
             <div
               key={idx}
-              className="group relative bg-charcoal-light rounded-2xl p-7 border border-white/5 hover:border-teal/40 transition-all duration-300 hover:-translate-y-1"
+              className="group relative bg-charcoal-light rounded-lg p-7 border border-white/5 hover:border-teal/40 transition-all duration-300 hover:-translate-y-1"
             >
               {/* Teal left border accent */}
               <div

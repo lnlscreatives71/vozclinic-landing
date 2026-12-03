@@ -40,7 +40,7 @@ export default function ChannelsAndAddons() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
             {/* WhatsApp Card */}
-            <div className="bg-white rounded-2xl p-7 shadow-sm border-t-4 border-teal flex flex-col justify-between">
+            <div className="bg-white rounded-lg p-7 border border-t-4 border-t-teal flex flex-col justify-between">
               <div>
                 <span className="text-teal text-xs font-bold uppercase tracking-wider block mb-2">
                   {t({ es: 'Incluido', en: 'Included' })}
@@ -61,7 +61,7 @@ export default function ChannelsAndAddons() {
             </div>
 
             {/* Phone calls Card */}
-            <div className="bg-white rounded-2xl p-7 shadow-sm border-t-4 border-teal flex flex-col justify-between">
+            <div className="bg-white rounded-lg p-7 border border-t-4 border-t-teal flex flex-col justify-between">
               <div>
                 <span className="text-teal text-xs font-bold uppercase tracking-wider block mb-2">
                   {t({ es: 'Incluido', en: 'Included' })}
@@ -80,7 +80,7 @@ export default function ChannelsAndAddons() {
           </div>
 
           {/* Included points */}
-          <div className="bg-white rounded-2xl p-6 sm:p-7 border border-gray-100 shadow-sm">
+          <div className="bg-white rounded-lg p-6 sm:p-7 border border-gray-100">
             <p className="text-sm font-semibold text-charcoal mb-4">
               {t({ es: 'Además, todos los planes incluyen:', en: 'Every plan also includes:' })}
             </p>
@@ -161,7 +161,7 @@ export default function ChannelsAndAddons() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {/* Widget */}
-            <div className="bg-white rounded-2xl p-6 shadow-sm border-t-4 border-gold flex flex-col justify-between">
+            <div className="bg-white rounded-lg p-6 border border-t-4 border-t-gold flex flex-col justify-between">
               <div>
                 <span className="text-teal-dark text-xs font-bold uppercase tracking-wider block mb-2">
                   {t({ es: 'Complemento', en: 'Add-on' })}
@@ -179,7 +179,7 @@ export default function ChannelsAndAddons() {
             </div>
 
             {/* Slack & Telegram */}
-            <div className="bg-white rounded-2xl p-6 shadow-sm border-t-4 border-gold flex flex-col justify-between">
+            <div className="bg-white rounded-lg p-6 border border-t-4 border-t-gold flex flex-col justify-between">
               <div>
                 <span className="text-teal-dark text-xs font-bold uppercase tracking-wider block mb-2">
                   {t({ es: 'Complemento', en: 'Add-on' })}
@@ -197,7 +197,7 @@ export default function ChannelsAndAddons() {
             </div>
 
             {/* SMS */}
-            <div className="bg-white rounded-2xl p-6 shadow-sm border-t-4 border-gold flex flex-col justify-between">
+            <div className="bg-white rounded-lg p-6 border border-t-4 border-t-gold flex flex-col justify-between">
               <div>
                 <span className="text-teal-dark text-xs font-bold uppercase tracking-wider block mb-2">
                   {t({ es: 'Complemento', en: 'Add-on' })}
@@ -215,7 +215,7 @@ export default function ChannelsAndAddons() {
             </div>
 
             {/* WhatsApp Promotions */}
-            <div className="bg-white rounded-2xl p-6 shadow-sm border-t-4 border-gold flex flex-col justify-between">
+            <div className="bg-white rounded-lg p-6 border border-t-4 border-t-gold flex flex-col justify-between">
               <div>
                 <span className="text-teal-dark text-xs font-bold uppercase tracking-wider block mb-2">
                   {t({ es: 'Complemento', en: 'Add-on' })}

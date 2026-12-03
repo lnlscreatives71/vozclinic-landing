@@ -10,7 +10,7 @@ export default function Calculator() {
   return (
     <section className="bg-offwhite py-16" id="roi" aria-label="ROI calculator">
       <div className="section-container">
-        <div className="relative max-w-3xl mx-auto text-center rounded-3xl bg-teal px-8 py-14 shadow-2xl shadow-teal/20 overflow-hidden">
+        <div className="relative max-w-3xl mx-auto text-center rounded-lg bg-teal px-8 py-14 overflow-hidden">
           <div className="relative z-10">
             <span className="text-white/70 text-xs font-bold tracking-widest uppercase">
               {t({ es: 'Calculadora de ROI', en: 'ROI Calculator' })}
@@ -29,7 +29,7 @@ export default function Calculator() {
             </p>
             <a
               href={calculatorUrl(lang)}
-              className="inline-flex items-center gap-2 bg-white hover:bg-teal-light text-teal-dark font-bold text-base px-8 py-4 rounded-xl transition-colors"
+              className="inline-flex items-center gap-2 bg-white hover:bg-teal-light text-teal-dark font-bold text-base px-8 py-4 rounded-lg transition-colors"
             >
               {t({ es: 'Abrir la calculadora →', en: 'Open the calculator →' })}
             </a>

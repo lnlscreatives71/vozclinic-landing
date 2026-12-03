@@ -11,7 +11,7 @@ export default function Testimonial() {
       <div className="section-container">
         <div className="max-w-4xl mx-auto">
           {/* Main Testimonial Card */}
-          <div className="relative rounded-3xl bg-teal text-offwhite p-8 sm:p-12 lg:p-14 shadow-2xl shadow-teal/20 overflow-hidden">
+          <div className="relative rounded-lg bg-teal text-offwhite p-8 sm:p-12 lg:p-14 overflow-hidden">
             <div className="relative z-10">
               {/* Kicker & Rating Header */}
               <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
@@ -88,7 +88,7 @@ export default function Testimonial() {
           </div>
 
           {/* Collapsible Full Review */}
-          <div className="mt-5 bg-[#FAFAF7] border border-gray-200 rounded-2xl overflow-hidden transition-all shadow-sm">
+          <div className="mt-5 bg-[#FAFAF7] border border-gray-200 rounded-lg overflow-hidden transition-all">
             <button
               type="button"
               onClick={() => setIsOpen(!isOpen)}

@@ -89,8 +89,8 @@ function PracticeBlocks() {
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           {practices.map((p, i) => (
-            <div key={i} className="bg-white border border-gray-100 rounded-2xl p-7 flex flex-col">
-              <div className="w-12 h-12 grid place-items-center rounded-xl bg-teal/10 text-teal mb-4">
+            <div key={i} className="bg-white border border-gray-100 rounded-lg p-7 flex flex-col">
+              <div className="w-12 h-12 grid place-items-center rounded-lg bg-teal/10 text-teal mb-4">
                 <Icon name={p.icon} className="w-7 h-7" />
               </div>
               <h3 className="font-display text-xl font-bold text-charcoal">{t(p.name)}</h3>

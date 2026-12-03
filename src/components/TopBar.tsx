@@ -44,7 +44,7 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
   // be position:fixed and slide in and out with the scroll direction, which
   // read as the menu following you down the page.
   return (
-    <header className="absolute top-0 left-0 right-0 z-40 bg-white/95 shadow-sm">
+    <header className="absolute top-0 left-0 right-0 z-40 bg-white/95 border-b">
       <div className="section-container px-4 sm:px-6 flex items-center justify-between h-20 sm:h-32 gap-3 sm:gap-4">
         {/* Logo */}
         <a
@@ -74,12 +74,12 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
               <span aria-hidden="true" className="text-[10px] translate-y-px">▾</span>
             </a>
             <div className="absolute left-0 top-full pt-2 hidden group-hover:block group-focus-within:block">
-              <div className="bg-white border border-gray-100 rounded-2xl shadow-lg p-2 w-64">
+              <div className="bg-white border border-gray-100 rounded-lg shadow-float p-2 w-64">
                 {featureNavPages.map((p) => (
                   <a
                     key={p.id}
                     href={p.path[lang]}
-                    className="block rounded-xl px-3.5 py-2.5 hover:bg-teal/5 transition-colors"
+                    className="block rounded-lg px-3.5 py-2.5 hover:bg-teal/5 transition-colors"
                   >
                     <span className="block text-charcoal">{p.label[lang]}</span>
                     <span className="block text-gray-600 text-xs font-normal mt-0.5">
@@ -116,7 +116,7 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
             <a
               href={langHrefs.es}
               hrefLang="es"
-              className={`inline-flex items-center justify-center min-h-[44px] min-w-[44px] px-1.5 sm:px-2 rounded transition-colors ${
+              className={`inline-flex items-center justify-center min-h-[44px] min-w-[44px] px-1.5 sm:px-2 rounded-lg transition-colors ${
                 lang === 'es'
                   ? 'hidden sm:inline-flex text-teal-dark bg-teal/10'
                   : 'text-gray-600 hover:text-charcoal'
@@ -129,7 +129,7 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
             <a
               href={langHrefs.en}
               hrefLang="en"
-              className={`inline-flex items-center justify-center min-h-[44px] min-w-[44px] px-1.5 sm:px-2 rounded transition-colors ${
+              className={`inline-flex items-center justify-center min-h-[44px] min-w-[44px] px-1.5 sm:px-2 rounded-lg transition-colors ${
                 lang === 'en'
                   ? 'hidden sm:inline-flex text-teal-dark bg-teal/10'
                   : 'text-gray-600 hover:text-charcoal'
@@ -143,7 +143,7 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
           {/* CTA */}
           <a
             href={bookDemoUrl(lang)}
-            className="inline-flex items-center min-h-[44px] whitespace-nowrap bg-teal text-white text-xs sm:text-sm font-semibold px-2.5 py-2 sm:px-4 rounded-xl hover:bg-teal-dark transition-colors"
+            className="inline-flex items-center min-h-[44px] whitespace-nowrap bg-teal text-white text-xs sm:text-sm font-semibold px-2.5 py-2 sm:px-4 rounded-lg hover:bg-teal-dark transition-colors"
           >
             {/* The arrow is dropped on phones so the bar fits a 320px screen. */}
             {t(nav.cta).replace(/\s*→$/, '')}
@@ -153,7 +153,7 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
           {/* Mobile / tablet menu: the full nav only fits from 1280px (xl). */}
           <details ref={menuRef} className="group/menu xl:hidden">
             <summary
-              className="list-none [&::-webkit-details-marker]:hidden cursor-pointer flex items-center justify-center w-[44px] h-[44px] -mr-1.5 rounded-xl text-charcoal hover:bg-gray-100 transition-colors"
+              className="list-none [&::-webkit-details-marker]:hidden cursor-pointer flex items-center justify-center w-[44px] h-[44px] -mr-1.5 rounded-lg text-charcoal hover:bg-gray-100 transition-colors"
               aria-label={t({ es: 'Menú', en: 'Menu' })}
             >
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
@@ -162,7 +162,7 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
               </svg>
             </summary>
             <nav
-              className="absolute left-0 right-0 top-full bg-white border-t border-gray-100 shadow-lg max-h-[calc(100vh-5rem)] overflow-y-auto"
+              className="absolute left-0 right-0 top-full bg-white border-t border-gray-100 shadow-float max-h-[calc(100vh-5rem)] overflow-y-auto"
               aria-label={t({ es: 'Menú principal', en: 'Main menu' })}
             >
               <div className="section-container px-4 sm:px-6 py-3 text-sm font-semibold text-charcoal">
@@ -173,29 +173,29 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
                   <a
                     key={p.id}
                     href={p.path[lang]}
-                    className="block rounded-xl px-3 py-2.5 hover:bg-teal/5 transition-colors"
+                    className="block rounded-lg px-3 py-2.5 hover:bg-teal/5 transition-colors"
                   >
                     {p.label[lang]}
                   </a>
                 ))}
                 <div className="my-2 border-t border-gray-100" />
-                <a href={solutionsPage.path[lang]} className="block rounded-xl px-3 py-2.5 hover:bg-teal/5 transition-colors">
+                <a href={solutionsPage.path[lang]} className="block rounded-lg px-3 py-2.5 hover:bg-teal/5 transition-colors">
                   {t({ es: 'Soluciones', en: 'Solutions' })}
                 </a>
-                <a href={calculatorUrl(lang)} className="block rounded-xl px-3 py-2.5 hover:bg-teal/5 transition-colors">
+                <a href={calculatorUrl(lang)} className="block rounded-lg px-3 py-2.5 hover:bg-teal/5 transition-colors">
                   {t({ es: 'Calculadora', en: 'Calculator' })}
                 </a>
-                <a href={lang === 'en' ? '/en/blog/' : '/blog/'} className="block rounded-xl px-3 py-2.5 hover:bg-teal/5 transition-colors">
+                <a href={lang === 'en' ? '/en/blog/' : '/blog/'} className="block rounded-lg px-3 py-2.5 hover:bg-teal/5 transition-colors">
                   Blog
                 </a>
-                <a href={contactHref} className="block rounded-xl px-3 py-2.5 hover:bg-teal/5 transition-colors">
+                <a href={contactHref} className="block rounded-lg px-3 py-2.5 hover:bg-teal/5 transition-colors">
                   {t({ es: 'Contacto', en: 'Contact' })}
                 </a>
                 <div className="my-2 border-t border-gray-100" />
                 <a
                   href={otherLang.href}
                   hrefLang={otherLang.hrefLang}
-                  className="block rounded-xl px-3 py-2.5 text-gray-500 hover:bg-teal/5 transition-colors"
+                  className="block rounded-lg px-3 py-2.5 text-gray-500 hover:bg-teal/5 transition-colors"
                 >
                   {otherLang.label}
                 </a>

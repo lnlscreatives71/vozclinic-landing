@@ -34,5 +34,8 @@
 
   /* Shape and spacing */
   --vc-radius: 8px;
+  /* The one shadow: only for things that float over the page (WhatsApp
+     button, header dropdown, mobile menu). Cards and buttons use a 1px border. */
+  --vc-shadow-float: 0 8px 24px rgba(31, 41, 55, 0.08);
   --vc-space: 8px;               /* baseline grid unit */
 }

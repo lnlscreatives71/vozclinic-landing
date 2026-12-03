@@ -40,7 +40,7 @@ export default function HowItWorks() {
                   <Icon name={stepIcons[idx]} className="w-7 h-7" />
                 </div>
                 {/* Step number badge */}
-                <span className="absolute -top-1 -right-1 w-6 h-6 rounded-full bg-teal text-white text-xs font-bold flex items-center justify-center shadow">
+                <span className="absolute -top-1 -right-1 w-6 h-6 rounded-full bg-teal text-white text-xs font-bold flex items-center justify-center">
                   {step.num}
                 </span>
               </div>

@@ -89,13 +89,13 @@ export function FeatureHero({
           <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
             <a
               href={bookDemoUrl(lang)}
-              className="inline-flex items-center bg-teal text-white font-semibold px-6 py-3.5 rounded-xl hover:bg-teal-dark transition-colors"
+              className="inline-flex items-center bg-teal text-white font-semibold px-6 py-3.5 rounded-lg hover:bg-teal-dark transition-colors"
             >
               {t({ es: 'Agenda una demo →', en: 'Book a demo →' })}
             </a>
             <a
               href={calculatorUrl(lang)}
-              className="inline-flex items-center border border-gray-300 text-charcoal font-semibold px-6 py-3.5 rounded-xl hover:bg-charcoal/5 transition-colors"
+              className="inline-flex items-center border border-gray-300 text-charcoal font-semibold px-6 py-3.5 rounded-lg hover:bg-charcoal/5 transition-colors"
             >
               {t({ es: 'Calcula tu ROI', en: 'Calculate your ROI' })}
             </a>
@@ -149,9 +149,9 @@ export function CapabilitiesSection({
           {items.map((it, i) => (
             <div
               key={i}
-              className="bg-white border border-gray-100 rounded-2xl p-6 hover:border-teal/30 hover:shadow-lg transition-all"
+              className="bg-white border border-gray-100 rounded-lg p-6 hover:border-teal/30 transition-all"
             >
-              <div className="w-11 h-11 grid place-items-center rounded-xl bg-teal/10 text-teal mb-4">
+              <div className="w-11 h-11 grid place-items-center rounded-lg bg-teal/10 text-teal mb-4">
                 <Icon name={it.icon} />
               </div>
               <h3 className="font-semibold text-charcoal mb-1.5">{t(it.t)}</h3>
@@ -195,7 +195,7 @@ export function StepsSection({
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 max-w-4xl mx-auto">
           {steps.map((s, i) => (
-            <div key={i} className="bg-offwhite border border-gray-100 rounded-2xl p-6">
+            <div key={i} className="bg-offwhite border border-gray-100 rounded-lg p-6">
               <div className="font-display text-teal text-3xl font-bold mb-3" aria-hidden="true">
                 {i + 1}
               </div>
@@ -242,7 +242,7 @@ export function CompareSection({
           {sub && <p className="text-gray-500 mt-4">{t(sub)}</p>}
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto">
-          <div className="bg-offwhite border border-gray-100 rounded-2xl p-7">
+          <div className="bg-offwhite border border-gray-100 rounded-lg p-7">
             <h3 className="font-display text-xl font-bold text-gray-500 mb-4">{t(left.title)}</h3>
             <ul className="space-y-3">
               {left.points.map((p, i) => (
@@ -253,7 +253,7 @@ export function CompareSection({
               ))}
             </ul>
           </div>
-          <div className="bg-teal/5 border border-teal/30 rounded-2xl p-7">
+          <div className="bg-teal/5 border border-teal/30 rounded-lg p-7">
             <h3 className="font-display text-xl font-bold text-charcoal mb-4">{t(right.title)}</h3>
             <ul className="space-y-3">
               {right.points.map((p, i) => (
@@ -305,7 +305,7 @@ export function FaqSection({
           </h2>
           <div className="space-y-3">
             {items.map((it, i) => (
-              <details key={i} className="group bg-white border border-gray-100 rounded-2xl p-5 open:border-teal/30">
+              <details key={i} className="group bg-white border border-gray-100 rounded-lg p-5 open:border-teal/30">
                 <summary className="cursor-pointer list-none flex items-start justify-between gap-4 font-semibold text-charcoal">
                   <span>{t(it.q)}</span>
                   <span className="text-teal text-xl leading-none shrink-0 transition-transform group-open:rotate-45" aria-hidden="true">
@@ -385,7 +385,7 @@ export function MoreFeatures({ currentId }: { currentId: string }) {
             <a
               key={p.id}
               href={p.path[lang]}
-              className="bg-white border border-gray-100 rounded-2xl p-5 hover:border-teal/30 hover:shadow-lg transition-all"
+              className="bg-white border border-gray-100 rounded-lg p-5 hover:border-teal/30 transition-all"
             >
               <div className="font-semibold text-charcoal">{p.label[lang]}</div>
               <p className="text-gray-500 text-sm leading-relaxed mt-1">{p.blurb[lang]}</p>
@@ -418,7 +418,7 @@ export function FeatureCTA({ title, sub }: { title: B; sub?: B }) {
         </p>
         <a
           href={bookDemoUrl(lang)}
-          className="inline-flex items-center bg-white text-teal font-bold px-8 py-4 rounded-xl hover:bg-white/90 transition-colors"
+          className="inline-flex items-center bg-white text-teal font-bold px-8 py-4 rounded-lg hover:bg-white/90 transition-colors"
         >
           {t({ es: 'Agenda una demo →', en: 'Book a demo →' })}
         </a>
