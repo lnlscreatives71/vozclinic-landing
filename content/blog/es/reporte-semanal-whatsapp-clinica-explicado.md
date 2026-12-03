@@ -7,6 +7,7 @@ description: "Una vez que tu agente de voz con IA está trabajando, el reporte s
 primary_keyword: "reporte de agente de voz con IA para clínicas"
 author: Lainie Mayfield
 date: 2026-10-24
+updated: 2026-12-02
 slug: reporte-semanal-whatsapp-clinica-explicado
 pair: clinic-weekly-whatsapp-report-explained
 image: vozclinic-weekly-whatsapp-report-hero-ES.webp
@@ -71,6 +72,12 @@ Las capturas fuera de horario son la prueba de la fuga con la que vivías. Esta 
 
 Las escalaciones son el tipo de señal opuesta, y igual de valiosa. Una escalación es el agente decidiendo correctamente que una conversación necesita a una persona y pasándosela a tu personal. Una tasa de escalación modesta y estable es sana: significa que el agente conoce sus límites. Un salto es información. Si las escalaciones brincan, lee algunas, porque casi siempre se agrupan alrededor de una cosa nueva, un servicio que empezaste a ofrecer, una pregunta que nunca le enseñaste al agente, una situación que de verdad necesita a una persona. O le enseñas al agente la respuesta y las escalaciones bajan, o confirmas que esas conversaciones siempre deberían llegar a un humano. Los dos resultados mejoran tu configuración, por eso la línea de escalaciones es la que, sin hacer ruido, mejora al agente con el tiempo.
 
+## ¿Qué me dicen la velocidad de respuesta y las reactivaciones?
+
+Hay dos líneas más que vale la pena revisar. La primera es qué tan rápido respondió el agente. En la reservación transfronteriza la clínica que responde primero casi siempre se queda con el paciente, y el agente contesta en el momento en que entra un mensaje o una llamada, de día o de noche, en lugar de cuando tu recepción tenga un minuto libre. Trata esa respuesta inmediata como la base que estás pagando, y nota si algo alguna vez la frena, como una avalancha de escalaciones que jala conversaciones hacia tu personal.
+
+La segunda son las reactivaciones de pacientes anteriores, el número que la mayoría de las clínicas nunca llevaba porque nadie tenía tiempo de perseguir a mano a los pacientes inactivos. Te dice si estás recuperando pacientes que ya te ganaste, lo que casi siempre es más barato que conseguir nuevos. Si está bajo, por lo general al agente todavía no lo han apuntado a tu lista de pacientes inactivos, o las reglas de recordatorio necesitan ajuste; los dos son arreglos rápidos. Si está sano, vigílalo mes con mes, porque un goteo constante de pacientes que regresan se acumula en silencio a lo largo de un año.
+
 ## Dónde sigue estando tu criterio
 
 El reporte te entrega los hechos; las decisiones siguen siendo tuyas. El agente te va a decir que las citas bajaron, pero tú decides si eso es un tema de precio, una temporada baja o un hueco de servicio. Te va a decir que las escalaciones brincaron, pero tú decides qué enseñarle y qué dejar en manos de una persona. Va a estimar ingresos potenciales, pero tú decides cuánto valen de verdad contra tu propia agenda. Nada de eso es una debilidad de la herramienta. Es la división correcta del trabajo: el agente cuenta y saca a la luz, tú interpretas y actúas. Una herramienta que dijera tomar esas decisiones por ti se estaría pasando de la raya, y harías bien en no confiar en ella.
@@ -79,7 +86,7 @@ Las clínicas que le sacan más al agente son las que dedican diez minutos al re
 
 ## Dónde seguir leyendo
 
-Empieza por el hub, [IA para clínicas médicas: qué hace en realidad un agente de voz bilingüe](https://www.vozclinic.com/blog/ia-para-clinicas-medicas/), para el panorama completo de lo que maneja el agente. Luego lee el listado complementario, [6 números que debes vigilar en el reporte semanal del agente de voz de tu clínica](https://www.vozclinic.com/blog/numeros-reporte-semanal-agente-de-voz/), para una versión de referencia rápida de las métricas de arriba, y [9 cosas que debes tener listas antes de que el agente de voz de tu clínica entre en operación](https://www.vozclinic.com/blog/checklist-onboarding-agente-voz-clinica/) para configurar al agente de modo que sus reportes sean precisos desde la primera semana.
+Empieza por el hub, [IA para clínicas médicas: qué hace en realidad un agente de voz bilingüe](https://www.vozclinic.com/blog/ia-para-clinicas-medicas/), para el panorama completo de lo que maneja el agente. Luego lee [9 cosas que debes tener listas antes de que el agente de voz de tu clínica entre en operación](https://www.vozclinic.com/blog/checklist-onboarding-agente-voz-clinica/) para configurar al agente de modo que sus reportes sean precisos desde la primera semana.
 
 ## Preguntas frecuentes
 

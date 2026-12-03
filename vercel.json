@@ -84,6 +84,26 @@
       "source": "/en/blog/bilingual-voice-agent-tijuana-medical-tourism/",
       "destination": "/en/blog/ai-voice-agent-whatsapp-medical-tourism-tijuana/",
       "permanent": true
+    },
+    {
+      "source": "/blog/numeros-reporte-semanal-agente-de-voz",
+      "destination": "/blog/reporte-semanal-whatsapp-clinica-explicado/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/numeros-reporte-semanal-agente-de-voz/",
+      "destination": "/blog/reporte-semanal-whatsapp-clinica-explicado/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/numbers-to-watch-weekly-voice-agent-report",
+      "destination": "/en/blog/clinic-weekly-whatsapp-report-explained/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/numbers-to-watch-weekly-voice-agent-report/",
+      "destination": "/en/blog/clinic-weekly-whatsapp-report-explained/",
+      "permanent": true
     }
   ],
   "rewrites": [
