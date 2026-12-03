@@ -17,7 +17,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-charcoal text-gray-400 py-16" role="contentinfo">
+    <footer className="bg-charcoal text-gray-400 pt-16 pb-28 sm:pb-16" role="contentinfo">
       <div className="section-container">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
           {/* Brand column */}
@@ -32,8 +32,8 @@ export default function Footer() {
               <a href="mailto:hola@vozclinic.com" className="block hover:text-white transition-colors">
                 hola@vozclinic.com
               </a>
-              <a href="tel:+526633154686" className="block hover:text-white transition-colors">
-                +52 663 315 4686
+              <a href="https://wa.me/526633154686" target="_blank" rel="noopener noreferrer" className="block hover:text-white transition-colors">
+                WhatsApp +52 663 315 4686
               </a>
             </div>
             <div className="mt-4 space-y-1 text-sm">
