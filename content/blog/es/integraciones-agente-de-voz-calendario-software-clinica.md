@@ -71,7 +71,7 @@ Un agente integrado no significa una compra en la que te desentiendes, y no debe
 
 ## Qué leer después
 
-Empieza por el hub, [IA para clínicas médicas: qué hace de verdad un agente de voz bilingüe](https://www.vozclinic.com/blog/ia-para-clinicas-medicas), para el panorama completo de lo que maneja el agente. Luego lee [IA de voz para clínicas, explicada](https://www.vozclinic.com/blog/ia-de-voz-para-clinicas-explicada/) para ver cómo funciona el agente por dentro, y [9 cosas que debes tener listas antes de que el agente de voz de tu clínica entre en operación](https://www.vozclinic.com/blog/checklist-onboarding-agente-voz-clinica/) para el checklist de instalación que hace fluida la integración.
+Empieza por el hub, [IA para clínicas médicas: qué hace de verdad un agente de voz bilingüe](https://www.vozclinic.com/blog/ia-para-clinicas-medicas/), para el panorama completo de lo que maneja el agente. Luego lee [IA de voz para clínicas, explicada](https://www.vozclinic.com/blog/ia-de-voz-para-clinicas-explicada/) para ver cómo funciona el agente por dentro, y [9 cosas que debes tener listas antes de que el agente de voz de tu clínica entre en operación](https://www.vozclinic.com/blog/checklist-onboarding-agente-voz-clinica/) para el checklist de instalación que hace fluida la integración.
 
 ## Preguntas frecuentes
 

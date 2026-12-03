@@ -59,7 +59,7 @@ Súmalo. Los mensajes fuera de horario que antes se perdían ahora se contestan 
 
 ## Qué leer a continuación
 
-Para el desglose silla por silla de cómo un agente de voz mantiene tu agenda llena, lee [7 formas en que un agente de voz bilingüe llena una silla dental que se habría quedado vacía](https://www.vozclinic.com/blog/formas-agente-voz-llena-silla-dental/), y para la explicación en palabras sencillas de cómo funciona la parte de voz por dentro, ve [Voice AI para clínicas, explicado](https://www.vozclinic.com/blog/ia-de-voz-para-clinicas-explicada/). Para el panorama completo de todo lo que un agente bilingüe maneja en una clínica, empieza con la guía de [IA para clínicas médicas](https://www.vozclinic.com/blog/ia-para-clinicas-medicas).
+Para el desglose silla por silla de cómo un agente de voz mantiene tu agenda llena, lee [7 formas en que un agente de voz bilingüe llena una silla dental que se habría quedado vacía](https://www.vozclinic.com/blog/formas-agente-voz-llena-silla-dental/), y para la explicación en palabras sencillas de cómo funciona la parte de voz por dentro, ve [Voice AI para clínicas, explicado](https://www.vozclinic.com/blog/ia-de-voz-para-clinicas-explicada/). Para el panorama completo de todo lo que un agente bilingüe maneja en una clínica, empieza con la guía de [IA para clínicas médicas](https://www.vozclinic.com/blog/ia-para-clinicas-medicas/).
 
 ## Preguntas frecuentes
 

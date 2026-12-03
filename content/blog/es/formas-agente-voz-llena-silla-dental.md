@@ -61,7 +61,7 @@ Más del 70% de los pacientes de turismo médico en México vienen de Estados Un
 
 Fíjate en lo que tienen en común: ninguna es glamorosa, todas son ese tipo de seguimiento que en silencio decide si una agenda está llena, y cada una es trabajo que tu recepción haría si tuviera el tiempo y nunca lo tiene. Ese es el caso de un agente de voz en una práctica dental. No se trata de reemplazar a tu equipo, se trata de hacer el trabajo persistente y a toda hora de llenar, para que las sillas que tu equipo ya se ganó no se queden vacías. Y cada lunes recibes un reporte por WhatsApp que muestra qué se agendó y el ingreso detrás, para que puedas ver las sillas que llenó.
 
-Para la explicación completa de lo que hace un agente de voz dental día a día, lee [un agente de voz con IA bilingüe para una clínica dental en Tijuana](https://www.vozclinic.com/blog/agente-de-voz-dental-tijuana/), y para el panorama completo en una clínica, ve la guía de [IA para clínicas médicas](https://www.vozclinic.com/blog/ia-para-clinicas-medicas).
+Para la explicación completa de lo que hace un agente de voz dental día a día, lee [un agente de voz con IA bilingüe para una clínica dental en Tijuana](https://www.vozclinic.com/blog/agente-de-voz-dental-tijuana/), y para el panorama completo en una clínica, ve la guía de [IA para clínicas médicas](https://www.vozclinic.com/blog/ia-para-clinicas-medicas/).
 
 ## Preguntas frecuentes
 

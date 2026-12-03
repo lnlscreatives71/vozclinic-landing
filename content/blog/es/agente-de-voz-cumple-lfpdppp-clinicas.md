@@ -69,7 +69,7 @@ Una herramienta que cumple la ley no saca a la clínica del cuadro, y no deberí
 
 ## Qué leer después
 
-Empieza por el hub, [IA para clínicas médicas: qué hace de verdad un agente de voz bilingüe](https://www.vozclinic.com/blog/ia-para-clinicas-medicas), para el panorama completo de lo que maneja el agente. Luego lee [7 preguntas que hacerle a cualquier proveedor de agente de voz con IA antes de firmar](https://www.vozclinic.com/blog/preguntas-para-elegir-agente-de-voz/), donde el cumplimiento es uno de los criterios de evaluación, y [por qué WhatsApp es el canal para las clínicas de México y la frontera](https://www.vozclinic.com/blog/recepcionista-ia-whatsapp-clinicas-mexico/), que cubre la API oficial de WhatsApp Business sobre la que corre el agente.
+Empieza por el hub, [IA para clínicas médicas: qué hace de verdad un agente de voz bilingüe](https://www.vozclinic.com/blog/ia-para-clinicas-medicas/), para el panorama completo de lo que maneja el agente. Luego lee [7 preguntas que hacerle a cualquier proveedor de agente de voz con IA antes de firmar](https://www.vozclinic.com/blog/preguntas-para-elegir-agente-de-voz/), donde el cumplimiento es uno de los criterios de evaluación, y [por qué WhatsApp es el canal para las clínicas de México y la frontera](https://www.vozclinic.com/blog/recepcionista-ia-whatsapp-clinicas-mexico/), que cubre la API oficial de WhatsApp Business sobre la que corre el agente.
 
 ## Preguntas frecuentes
 

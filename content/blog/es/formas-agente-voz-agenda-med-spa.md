@@ -57,7 +57,7 @@ El ingreso de un med spa vive de las visitas repetidas, el relleno que se está 
 
 Fíjate en lo que comparten: cada una llega cuando tu equipo está en su peor momento para contestar, y cada una es una reserva que ya te ganaste y que perderías solo por no tener un par de manos libres. Ese es el caso de un agente de voz en un med spa. No se trata de reemplazar a tus especialistas, se trata de asegurar que estar llena hoy no te cueste en silencio las reservas de la próxima semana. Y cada lunes recibes un reporte por WhatsApp que muestra qué se agendó y el ingreso detrás, para que veas las citas que un día ocupado se habría tragado.
 
-Para el panorama completo de lo que hace un agente de voz de med spa día a día, lee [un agente de voz con IA bilingüe para un med spa en Tijuana](https://www.vozclinic.com/blog/agente-de-voz-medspa-tijuana/), y para la vista completa en una clínica, ve la guía de [IA para clínicas médicas](https://www.vozclinic.com/blog/ia-para-clinicas-medicas).
+Para el panorama completo de lo que hace un agente de voz de med spa día a día, lee [un agente de voz con IA bilingüe para un med spa en Tijuana](https://www.vozclinic.com/blog/agente-de-voz-medspa-tijuana/), y para la vista completa en una clínica, ve la guía de [IA para clínicas médicas](https://www.vozclinic.com/blog/ia-para-clinicas-medicas/).
 
 ## Preguntas frecuentes
 

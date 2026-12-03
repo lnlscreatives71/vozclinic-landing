@@ -55,7 +55,7 @@ With a voice agent, she opens WhatsApp, which she already has, and simply asks. 
 
 If your patients are local, single-language, and content to type during business hours, a good chatbot may be enough, and there is no shame in starting there. But if you serve cross-border patients, run in two languages, and lose the most bookings after hours and on the phone, a bilingual AI voice agent is not a fancier chatbot, it is a different and better fit for the job you actually have. The honest summary: chatbots win on cheap-and-simple text tasks, voice agents win on how real clinic patients actually reach out, and for a bilingual Tijuana clinic the bilingual foundation is what tips it.
 
-For the plain-language walk-through of how the voice side works, read [voice AI for clinics, explained](/en/blog/voice-ai-for-clinics-explained/), and for the specific things the two-language handling unlocks, see [6 things a bilingual agent does that a translated chatbot cannot](/en/blog/bilingual-agent-vs-translated-chatbot/). For the full picture of everything the agent handles, start with the guide to [AI for medical clinics](/blog/ai-for-medical-clinics).
+For the plain-language walk-through of how the voice side works, read [voice AI for clinics, explained](/en/blog/voice-ai-for-clinics-explained/), and for the specific things the two-language handling unlocks, see [6 things a bilingual agent does that a translated chatbot cannot](/en/blog/bilingual-agent-vs-translated-chatbot/). For the full picture of everything the agent handles, start with the guide to [AI for medical clinics](/en/blog/ai-for-medical-clinics/).
 
 ## Book a demo
 

@@ -23,13 +23,13 @@ En resumen, un agente de voz con IA bilingüe atiende la primera línea de la co
 
 La mayoría de la "IA" que ha visto una clínica es un chatbot de sitio web que responde preguntas escritas con respuestas enlatadas. Un agente de voz es una herramienta distinta. Sostiene una conversación real, hablada o por mensaje, entiende lo que el paciente quiere decir en lugar de emparejar palabras clave, y de verdad puede completar la tarea, agendar la cita, no solo señalar un formulario de contacto.
 
-Para una clínica, la diferencia es la conversión. Un chatbot desvía una pregunta. Un agente de voz convierte una consulta en una cita confirmada. Desglosamos la comparación completa en [agente de voz con IA vs chatbot para clínicas](/es/blog/ai-voice-agent-vs-chatbot-clinics).
+Para una clínica, la diferencia es la conversión. Un chatbot desvía una pregunta. Un agente de voz convierte una consulta en una cita confirmada. Desglosamos la comparación completa en [agente de voz con IA vs chatbot para clínicas](/blog/agente-de-voz-vs-chatbot-clinicas/).
 
 ## Contesta cada llamada y mensaje, de día o de noche
 
 La mayor fuga en casi todas las clínicas es el contacto sin responder. Las llamadas entran mientras el personal está con pacientes, y los pacientes investigan de noche y en fin de semana, cuando la recepción está cerrada. Cada contacto perdido o fuera de horario es muchas veces un paciente listo para agendar que se va con la siguiente clínica.
 
-Un agente de voz contesta en su propio número dedicado y funciona 24/7, así nada cae al buzón y ninguna consulta espera hasta la mañana. Las cuentas de lo que eso recupera están en [la fuga de ingresos transfronteriza](/es/blog/llamadas-perdidas-fuera-de-horario-turismo-medico-tijuana).
+Un agente de voz contesta en su propio número dedicado y funciona 24/7, así nada cae al buzón y ninguna consulta espera hasta la mañana. Las cuentas de lo que eso recupera están en [la fuga de ingresos transfronteriza](/blog/llamadas-perdidas-fuera-de-horario-turismo-medico-tijuana/).
 
 ## Agenda la cita mientras el paciente está interesado
 
@@ -37,15 +37,15 @@ El interés se enfría rápido. Un paciente que tiene que esperar un callback pa
 
 ## Verifica seguros y maneja el intake antes de la visita
 
-Las preguntas de cobertura y pago consumen tiempo de recepción y generan fricción, sobre todo para pacientes transfronterizos que no saben qué aplica. Un agente de voz hace la verificación de seguros de primera línea, reúne los datos de intake que tu equipo necesita y responde las preguntas comunes de cobertura, para que el personal llegue a la cita ya preparado en lugar de empezar de cero. Más en [verificación de seguros para clínicas](/es/blog/insurance-verification-medical-tourism-clinic).
+Las preguntas de cobertura y pago consumen tiempo de recepción y generan fricción, sobre todo para pacientes transfronterizos que no saben qué aplica. Un agente de voz hace la verificación de seguros de primera línea, reúne los datos de intake que tu equipo necesita y responde las preguntas comunes de cobertura, para que el personal llegue a la cita ya preparado en lugar de empezar de cero. Más en [verificación de seguros para clínicas](/blog/verificacion-seguros-turismo-medico-clinica/).
 
 ## Responde las mismas preguntas que tu equipo repite todo el día
 
-Rangos de precio, horarios, estacionamiento, qué llevar, tiempo de recuperación, si hablan inglés. Tu equipo responde el mismo puñado de preguntas constantemente, y cada una es tiempo que le quita al paciente que tiene enfrente. El agente responde estas al instante y de forma consistente, en cualquiera de los dos idiomas, en el canal que el paciente usó. Ve [automatización de preguntas frecuentes en recepción](/es/blog/front-desk-faq-automation-clinic).
+Rangos de precio, horarios, estacionamiento, qué llevar, tiempo de recuperación, si hablan inglés. Tu equipo responde el mismo puñado de preguntas constantemente, y cada una es tiempo que le quita al paciente que tiene enfrente. El agente responde estas al instante y de forma consistente, en cualquiera de los dos idiomas, en el canal que el paciente usó. Ve [automatización de preguntas frecuentes en recepción](/blog/automatizacion-preguntas-frecuentes-clinica/).
 
 ## Da seguimiento y reactiva pacientes por su cuenta
 
-La mayoría de las clínicas tienen una lista de pacientes anteriores que nunca regresaron y nunca recibieron un seguimiento. Un agente de voz hace llamadas y envía mensajes salientes para dar seguimiento a prospectos interesados y reactivar pacientes que deben volver, para que los prospectos tibios no se enfríen y los pacientes dormidos reagenden sin que nadie del personal tenga que perseguirlos. Más en [reactivación y recall de pacientes](/es/blog/patient-reactivation-recall-tijuana-clinic).
+La mayoría de las clínicas tienen una lista de pacientes anteriores que nunca regresaron y nunca recibieron un seguimiento. Un agente de voz hace llamadas y envía mensajes salientes para dar seguimiento a prospectos interesados y reactivar pacientes que deben volver, para que los prospectos tibios no se enfríen y los pacientes dormidos reagenden sin que nadie del personal tenga que perseguirlos. Más en [reactivación y recall de pacientes](/blog/reactivacion-pacientes-recordatorio-anual-clinica-tijuana/).
 
 ## Corre tus promociones de principio a fin
 
@@ -53,7 +53,7 @@ Una campaña solo funciona si los pacientes se enteran y pueden agendar al momen
 
 ## Funciona en los canales que tus pacientes de verdad usan
 
-En México y en la frontera eso significa WhatsApp por encima de todo, pero también cubre llamadas de voz en un número dedicado, SMS, Telegram y un widget de voz integrado en tu sitio web para que los visitantes agenden hablando. Un solo agente se mantiene consistente en todos. Ve la [guía de canales](/es/blog/clinic-communication-channels-guide).
+En México y en la frontera eso significa WhatsApp por encima de todo, pero también cubre llamadas de voz en un número dedicado, SMS, Telegram y un widget de voz integrado en tu sitio web para que los visitantes agenden hablando. Un solo agente se mantiene consistente en todos. Ve la [guía de canales](/blog/canales-comunicacion-clinica-guia/).
 
 ## Ser bilingüe es la parte que la IA genérica hace mal
 
