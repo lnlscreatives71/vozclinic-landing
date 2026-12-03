@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/blog/integraciones-agente-de-voz-calendario
 hreflang_alternate: https://www.vozclinic.com/en/blog/voice-agent-integrations-calendar-pms-clinics/
 title: "¿Un agente de voz con IA funciona con mi calendario y el software de mi clínica? Integraciones explicadas"
 meta_title: "¿El agente de voz con IA se integra con el software de mi clínica? | VozClinic"
-description: "Antes de que una clínica compre un agente de voz con IA, la pregunta real es si funciona con el calendario y el software que ya usa. Así se conecta un agente de voz bilingüe con Google Calendar, Outlook y Open Dental, y agenda las citas directo. Agenda una demo con Mateo y tu primer mes es gratis."
+description: "Antes de que una clínica compre un agente de voz con IA, la pregunta real es si funciona con el calendario y el software que ya usa. Así se conecta un agente de voz bilingüe con Google Calendar, Outlook y Open Dental, y agenda las citas directo. Agenda una demo de 20 minutos."
 primary_keyword: "integración de agente de voz con IA con el calendario de la clínica"
 author: Lainie Mayfield
 date: 2026-10-17
@@ -95,9 +95,9 @@ Unas 48 horas en dejar lista la conexión, seguidas de una sesión de capacitaci
 
 ## VozClinic ya está disponible
 
-VozClinic ya está disponible. Agenda una demo de 20 minutos con Mateo y tu clínica obtiene su primer mes gratis. Trae el nombre del calendario y el software que usas, y mira al agente agendar una cita real en él en [www.vozclinic.com](https://www.vozclinic.com), o manda tus dudas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic ya está disponible. Agenda una demo de 20 minutos. Si contratas en diciembre, no pagas la implementación ($399 USD). Trae el nombre del calendario y el software que usas, y mira al agente agendar una cita real en él en [www.vozclinic.com](https://www.vozclinic.com), o manda tus dudas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
-[Agenda una demo con Mateo →](/agendar-demo/)
+[Agenda una demo →](/agendar-demo/)
 
 <script type="application/ld+json">
 {

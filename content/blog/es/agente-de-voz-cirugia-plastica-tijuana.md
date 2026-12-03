@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/blog/agente-de-voz-cirugia-plastica-tijuana
 hreflang_alternate: https://www.vozclinic.com/en/blog/voice-agent-cosmetic-surgery-tijuana/
 title: "Un agente de voz con IA bilingüe para una clínica de cirugía plástica en Tijuana: qué hace de verdad"
 meta_title: "Agente de voz con IA para cirugía plástica en Tijuana | VozClinic"
-description: "Un agente de voz con IA para cirugía plástica contesta cada llamada y mensaje de WhatsApp en español e inglés, califica las consultas de pacientes del otro lado, explica qué incluye tu cotización y pasa las dudas clínicas a tu cirujano. Esto es lo que hace por una clínica en Tijuana. Agenda una demo con Mateo y tu primer mes es gratis."
+description: "Un agente de voz con IA para cirugía plástica contesta cada llamada y mensaje de WhatsApp en español e inglés, califica las consultas de pacientes del otro lado, explica qué incluye tu cotización y pasa las dudas clínicas a tu cirujano. Esto es lo que hace por una clínica en Tijuana. Agenda una demo de 20 minutos."
 primary_keyword: "agente de voz con IA para cirugía plástica"
 author: Lainie Mayfield
 date: 2026-10-03
@@ -88,7 +88,7 @@ El agente contesta logística, inclusiones y agenda, y está hecho explícitamen
 
 ## VozClinic ya está disponible
 
-VozClinic ya está disponible, sin lista de espera. Agenda una demo de 20 minutos con Mateo y tu clínica obtiene su primer mes gratis. Ve cómo un agente de voz bilingüe atiende tus consultas de cirugía plástica del otro lado en [www.vozclinic.com](https://www.vozclinic.com), o manda tus preguntas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic ya está disponible y tu clínica puede contratar hoy. Agenda una demo de 20 minutos. Si contratas en diciembre, no pagas la implementación ($399 USD). Ve cómo un agente de voz bilingüe atiende tus consultas de cirugía plástica del otro lado en [www.vozclinic.com](https://www.vozclinic.com), o manda tus preguntas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
 <script type="application/ld+json">
 {

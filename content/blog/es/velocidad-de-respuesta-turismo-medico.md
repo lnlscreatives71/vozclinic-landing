@@ -1,7 +1,7 @@
 ---
 title: "Velocidad de respuesta: por qué el primero en contestar gana la cita transfronteriza"
 meta_title: "Velocidad de respuesta: quien contesta primero gana la cita | VozClinic"
-description: "Los pacientes transfronterizos escriben a dos o tres clínicas a la vez. La que contesta primero se lleva la cita. Por qué la velocidad de respuesta decide las citas de turismo médico y cómo un agente de voz con IA bilingüe contesta en segundos. Agenda una demo con Mateo y tu primer mes es gratis."
+description: "Los pacientes transfronterizos escriben a dos o tres clínicas a la vez. La que contesta primero se lleva la cita. Por qué la velocidad de respuesta decide las citas de turismo médico y cómo un agente de voz con IA bilingüe contesta en segundos. Agenda una demo de 20 minutos."
 primary_keyword: "velocidad de respuesta turismo médico"
 author: Lainie Mayfield
 date: 2026-09-12
@@ -79,13 +79,13 @@ No, y ese es el punto. El agente de VozClinic responde la pregunta real del paci
 
 ## VozClinic ya está disponible
 
-VozClinic está en vivo y abierto a clínicas hoy. Agenda una demo de 20 minutos con Mateo y mira a Sofía contestar las consultas reales de tu clínica en español e inglés, en segundos, y si te convence puedes empezar el onboarding esa misma semana, con la mayoría de las clínicas contestando a pacientes en vivo en aproximadamente una semana. Agenda tu demo con Mateo y tu primer mes es gratis.
+VozClinic está en vivo y abierto a clínicas hoy. Agenda una demo de 20 minutos y mira a Sofía contestar las consultas reales de tu clínica en español e inglés, en segundos, y si te convence puedes empezar el onboarding esa misma semana, con la mayoría de las clínicas contestando a pacientes en vivo en aproximadamente una semana. Si contratas en diciembre, no pagas la implementación ($399 USD).
 
 [Agenda una demo →](/agendar-demo/)
 
 ¿Preguntas? Escríbenos a [hola@vozclinic.com](mailto:hola@vozclinic.com) y cuéntanos cuánto suele esperar una consulta nueva en tu clínica. Te mostramos qué cambiaría contestar primero.
 
-Deja de responder más rápido. Empieza a contestar primero. [Agenda una demo con Mateo →](/agendar-demo/)
+Deja de responder más rápido. Empieza a contestar primero. [Agenda una demo →](/agendar-demo/)
 
 <script type="application/ld+json">
 {

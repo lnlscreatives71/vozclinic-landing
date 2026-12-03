@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/en/blog/voice-agent-dental-tijuana/
 hreflang_alternate: https://www.vozclinic.com/blog/agente-de-voz-dental-tijuana/
 title: "A Bilingual AI Voice Agent for a Tijuana Dental Clinic: What It Actually Does"
 meta_title: "AI Voice Agent for Dental Clinics in Tijuana | VozClinic"
-description: "An AI voice agent for dental clinics answers every call and WhatsApp message in English and Spanish, books into your calendar, and cuts no-shows. Here is exactly what one does for a Tijuana dental practice. Book a demo with Mateo and get your first month free."
+description: "An AI voice agent for dental clinics answers every call and WhatsApp message in English and Spanish, books into your calendar, and cuts no-shows. Here is exactly what one does for a Tijuana dental practice. Book a 20-minute demo."
 primary_keyword: "AI voice agent for dental clinics"
 author: Lainie Mayfield
 date: 2026-09-19
@@ -85,13 +85,13 @@ The agent escalates it to your team in seconds. Sofía handles routine questions
 
 ## VozClinic is available now
 
-VozClinic is live and open to dental clinics today. Book a 20-minute demo with Mateo and watch Sofía handle your clinic's real cases in English and Spanish, and if it fits you can start onboarding the same week, with most clinics answering live patients within about a week. Book your demo with Mateo and your first month is free.
+VozClinic is live and open to dental clinics today. Book a 20-minute demo and watch Sofía handle your clinic's real cases in English and Spanish, and if it fits you can start onboarding the same week, with most clinics answering live patients within about a week. Sign up in December and there's no setup fee ($399 USD).
 
 [Book a demo →](/book-demo/)
 
 Questions? Email us at [hola@vozclinic.com](mailto:hola@vozclinic.com) and we will show you exactly how Sofía would answer your dental clinic's most common calls.
 
-Keep the chairs full. [Book a demo with Mateo →](/book-demo/)
+Keep the chairs full. [Book a demo →](/book-demo/)
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

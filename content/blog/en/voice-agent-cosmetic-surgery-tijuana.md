@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/en/blog/voice-agent-cosmetic-surgery-tijuan
 hreflang_alternate: https://www.vozclinic.com/blog/agente-de-voz-cirugia-plastica-tijuana/
 title: "A Bilingual AI Voice Agent for a Tijuana Cosmetic Surgery Practice: What It Actually Does"
 meta_title: "AI Voice Agent for Cosmetic Surgery Clinics in Tijuana | VozClinic"
-description: "An AI voice agent for cosmetic surgery clinics answers every call and WhatsApp in English and Spanish, qualifies cross-border consult requests, explains what your quoted price includes, and hands clinical questions to your surgeon. Here is what one does for a Tijuana practice. Book a demo with Mateo and get your first month free."
+description: "An AI voice agent for cosmetic surgery clinics answers every call and WhatsApp in English and Spanish, qualifies cross-border consult requests, explains what your quoted price includes, and hands clinical questions to your surgeon. Here is what one does for a Tijuana practice. Book a 20-minute demo."
 primary_keyword: "AI voice agent for cosmetic surgery clinics"
 author: Lainie Mayfield
 date: 2026-10-03
@@ -88,7 +88,7 @@ The agent answers logistics, inclusions, and scheduling, and it is explicitly bu
 
 ## VozClinic is available now
 
-VozClinic is available now, with no waitlist. Book a 20-minute demo with Mateo and your practice gets its first month free. See how a bilingual voice agent handles your cross-border cosmetic surgery inquiries at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic is available now, and your clinic can sign up today. Book a 20-minute demo. Sign up in December and there's no setup fee ($399 USD). See how a bilingual voice agent handles your cross-border cosmetic surgery inquiries at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
 <script type="application/ld+json">
 {

@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/en/blog/voice-agent-integrations-calendar-p
 hreflang_alternate: https://www.vozclinic.com/blog/integraciones-agente-de-voz-calendario-software-clinica/
 title: "Does an AI Voice Agent Work With My Calendar and Clinic Software? Integrations Explained"
 meta_title: "Does an AI Voice Agent Integrate With My Clinic Software? | VozClinic"
-description: "Before a clinic buys an AI voice agent, the real question is whether it works with the calendar and software they already run. Here is how a bilingual AI voice agent connects to Google Calendar, Outlook, and Open Dental, and books appointments straight in. Book a demo with Mateo and get your first month free."
+description: "Before a clinic buys an AI voice agent, the real question is whether it works with the calendar and software they already run. Here is how a bilingual AI voice agent connects to Google Calendar, Outlook, and Open Dental, and books appointments straight in. Book a 20-minute demo."
 primary_keyword: "AI voice agent calendar integration clinic"
 author: Lainie Mayfield
 date: 2026-10-17
@@ -95,9 +95,9 @@ About 48 hours to set up the connection, followed by a 90-minute training sessio
 
 ## VozClinic is available now
 
-VozClinic is available now. Book a 20-minute demo with Mateo and your clinic gets its first month free. Bring the name of the calendar and software you run, and see the agent book a real appointment into it at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic is available now. Book a 20-minute demo. Sign up in December and there's no setup fee ($399 USD). Bring the name of the calendar and software you run, and see the agent book a real appointment into it at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
-[Book a demo with Mateo →](/book-demo/)
+[Book a demo →](/book-demo/)
 
 <script type="application/ld+json">
 {

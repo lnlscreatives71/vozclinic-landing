@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/en/blog/clinic-owner-objections-ai-voice-ag
 hreflang_alternate: https://www.vozclinic.com/blog/objeciones-dueno-clinica-agente-de-voz/
 title: "7 Objections Clinic Owners Have About an AI Voice Agent (and the Honest Answer)"
 meta_title: "7 Objections to an AI Voice Agent for Clinics, Answered | VozClinic"
-description: "Are AI voice agents worth it for clinics? Here are the 7 real objections clinic owners raise, from 'it will sound robotic' to 'it will replace my staff', each with the honest answer. Book a demo with Mateo and get your first month free."
+description: "Are AI voice agents worth it for clinics? Here are the 7 real objections clinic owners raise, from 'it will sound robotic' to 'it will replace my staff', each with the honest answer. Book a 20-minute demo."
 primary_keyword: "are AI voice agents worth it for clinics"
 author: Lainie Mayfield
 date: 2026-10-17
@@ -77,9 +77,9 @@ VozClinic is built to be LFPDPPP-compliant: it captures patient consent in the c
 
 ## VozClinic is available now
 
-VozClinic is available now. Book a 20-minute demo with Mateo and your clinic gets its first month free. Bring your toughest objection and hear the honest answer, and the agent itself, at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic is available now. Book a 20-minute demo. Sign up in December and there's no setup fee ($399 USD). Bring your toughest objection and hear the honest answer, and the agent itself, at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
-[Book a demo with Mateo →](/book-demo/)
+[Book a demo →](/book-demo/)
 
 <script type="application/ld+json">
 {

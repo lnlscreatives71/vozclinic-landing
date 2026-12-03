@@ -3,7 +3,7 @@ canonical: https://www.vozclinic.com/blog/agente-de-voz-dental-tijuana/
 hreflang_alternate: https://www.vozclinic.com/en/blog/voice-agent-dental-tijuana/
 title: "Un agente de voz con IA bilingüe para una clínica dental en Tijuana: qué hace de verdad"
 meta_title: "Agente de voz con IA para clínicas dentales en Tijuana | VozClinic"
-description: "Un agente de voz con IA para clínicas dentales contesta cada llamada y mensaje de WhatsApp en español e inglés, agenda en tu calendario y reduce los no-shows. Esto es lo que hace por una clínica dental en Tijuana. Agenda una demo con Mateo y tu primer mes es gratis."
+description: "Un agente de voz con IA para clínicas dentales contesta cada llamada y mensaje de WhatsApp en español e inglés, agenda en tu calendario y reduce los no-shows. Esto es lo que hace por una clínica dental en Tijuana. Agenda una demo de 20 minutos."
 primary_keyword: "agente de voz con IA para clínicas dentales"
 author: Lainie Mayfield
 date: 2026-09-19
@@ -85,13 +85,13 @@ El agente la escala a tu equipo en segundos. Sofía maneja preguntas rutinarias 
 
 ## VozClinic ya está disponible
 
-VozClinic está en vivo y abierto para clínicas dentales hoy. Agenda una demo de 20 minutos con Mateo y mira a Sofía atender los casos reales de tu clínica en español e inglés, y si te acomoda puedes arrancar el onboarding esa misma semana, con la mayoría de las clínicas contestando pacientes en vivo en aproximadamente una semana. Agenda tu demo con Mateo y tu primer mes es gratis.
+VozClinic está en vivo y abierto para clínicas dentales hoy. Agenda una demo de 20 minutos y mira a Sofía atender los casos reales de tu clínica en español e inglés, y si te acomoda puedes arrancar el onboarding esa misma semana, con la mayoría de las clínicas contestando pacientes en vivo en aproximadamente una semana. Si contratas en diciembre, no pagas la implementación ($399 USD).
 
 [Agenda una demo →](/agendar-demo/)
 
 ¿Preguntas? Escríbenos a [hola@vozclinic.com](mailto:hola@vozclinic.com) y te enseñamos exactamente cómo contestaría Sofía las llamadas más comunes de tu clínica dental.
 
-Mantén las sillas llenas. [Agenda una demo con Mateo →](/agendar-demo/)
+Mantén las sillas llenas. [Agenda una demo →](/agendar-demo/)
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

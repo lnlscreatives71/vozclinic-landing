@@ -1,7 +1,7 @@
 ---
 title: "9 cosas que debes tener listas antes de activar el agente de voz con IA de tu clínica"
 meta_title: "9 cosas listas antes de activar el agente de voz de tu clínica | VozClinic"
-description: "El onboarding de un agente de voz con IA es rápido cuando llegas preparado. Estas son las 9 cosas que debes tener listas antes de activar tu agente de voz bilingüe, para que la sesión de entrenamiento de 90 minutos rinda. Agenda una demo con Mateo y tu primer mes es gratis."
+description: "El onboarding de un agente de voz con IA es rápido cuando llegas preparado. Estas son las 9 cosas que debes tener listas antes de activar tu agente de voz bilingüe, para que la sesión de entrenamiento de 90 minutos rinda. Agenda una demo de 20 minutos."
 primary_keyword: "onboarding agente de voz con IA para clínicas"
 author: Lainie Mayfield
 date: 2026-09-12
@@ -95,13 +95,13 @@ Sí. VozClinic opera bajo la LFPDPPP, la ley mexicana de protección de datos, c
 
 ## VozClinic ya está disponible
 
-VozClinic está en vivo y abierto a clínicas hoy. Agenda una demo de 20 minutos con Mateo y mira a Sofía manejar los casos reales de tu clínica en español e inglés, y si te convence puedes empezar el onboarding esa misma semana, con la mayoría de las clínicas contestando a pacientes en vivo en aproximadamente una semana. Agenda tu demo con Mateo y tu primer mes es gratis.
+VozClinic está en vivo y abierto a clínicas hoy. Agenda una demo de 20 minutos y mira a Sofía manejar los casos reales de tu clínica en español e inglés, y si te convence puedes empezar el onboarding esa misma semana, con la mayoría de las clínicas contestando a pacientes en vivo en aproximadamente una semana. Si contratas en diciembre, no pagas la implementación ($399 USD).
 
 [Agenda una demo →](/agendar-demo/)
 
 ¿Preguntas? Escríbenos a [hola@vozclinic.com](mailto:hola@vozclinic.com) y te mandamos la lista de preparación completa para que tu sesión de entrenamiento llegue lista.
 
-Ten tu lista lista. Actívate en aproximadamente una semana. [Agenda una demo con Mateo →](/agendar-demo/)
+Ten tu lista lista. Actívate en aproximadamente una semana. [Agenda una demo →](/agendar-demo/)
 
 <script type="application/ld+json">
 {

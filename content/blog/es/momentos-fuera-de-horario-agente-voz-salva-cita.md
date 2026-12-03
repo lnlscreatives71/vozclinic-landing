@@ -1,7 +1,7 @@
 ---
 title: "8 momentos fuera de horario donde un agente de voz salva una cita"
 meta_title: "8 momentos fuera de horario donde un agente de voz salva una cita | VozClinic"
-description: "La cita fuera de horario que nunca ves es la que se te fue a las 11pm. Aquí hay 8 momentos reales fuera de horario donde un agente de voz con IA bilingüe convierte un mensaje en una cita confirmada. Agenda una demo con Mateo y tu primer mes es gratis."
+description: "La cita fuera de horario que nunca ves es la que se te fue a las 11pm. Aquí hay 8 momentos reales fuera de horario donde un agente de voz con IA bilingüe convierte un mensaje en una cita confirmada. Agenda una demo de 20 minutos."
 primary_keyword: "citas fuera de horario clínica"
 author: Lainie Mayfield
 date: 2026-09-05
@@ -91,13 +91,13 @@ Sí. Es bilingüe por diseño, identifica el idioma del paciente, y responde de 
 
 ## VozClinic ya está disponible
 
-VozClinic está en vivo y abierto para las clínicas hoy. Agenda una demo de 20 minutos con Mateo y observa a Sofía atender los casos reales de tu clínica fuera de horario, en español e inglés, y si te queda puedes arrancar el onboarding esa misma semana. Agenda tu demo con Mateo y tu primer mes es gratis.
+VozClinic está en vivo y abierto para las clínicas hoy. Agenda una demo de 20 minutos y observa a Sofía atender los casos reales de tu clínica fuera de horario, en español e inglés, y si te queda puedes arrancar el onboarding esa misma semana. Si contratas en diciembre, no pagas la implementación ($399 USD).
 
 [Agenda una demo →](/agendar-demo/)
 
 ¿Preguntas? Escríbenos a [hola@vozclinic.com](mailto:hola@vozclinic.com) y te mostramos qué habrían agendado los mensajes fuera de horario de tu propia clínica.
 
-Deja de perder la cita de las 11pm. [Agenda una demo con Mateo →](/agendar-demo/)
+Deja de perder la cita de las 11pm. [Agenda una demo →](/agendar-demo/)
 
 <script type="application/ld+json">
 {

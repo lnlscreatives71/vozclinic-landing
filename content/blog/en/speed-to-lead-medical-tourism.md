@@ -1,7 +1,7 @@
 ---
 title: "Speed to Lead: Why Answering First Wins the Cross-Border Booking"
 meta_title: "Speed to Lead: Why Answering First Wins the Booking | VozClinic"
-description: "Cross-border patients message two or three clinics at once. The one that answers first books the appointment. Here is why speed to lead decides medical tourism bookings, and how a bilingual AI voice agent answers in seconds. Book a demo with Mateo and get your first month free."
+description: "Cross-border patients message two or three clinics at once. The one that answers first books the appointment. Here is why speed to lead decides medical tourism bookings, and how a bilingual AI voice agent answers in seconds. Book a 20-minute demo."
 primary_keyword: "speed to lead medical tourism"
 author: Lainie Mayfield
 date: 2026-09-12
@@ -79,13 +79,13 @@ No, and that is the point. VozClinic's agent answers the patient's real question
 
 ## VozClinic is available now
 
-VozClinic is live and open to clinics today. Book a 20-minute demo with Mateo and watch Sofía answer your clinic's real inquiries in English and Spanish, in seconds, and if it fits you can start onboarding the same week, with most clinics answering live patients within about a week. Book your demo with Mateo and your first month is free.
+VozClinic is live and open to clinics today. Book a 20-minute demo and watch Sofía answer your clinic's real inquiries in English and Spanish, in seconds, and if it fits you can start onboarding the same week, with most clinics answering live patients within about a week. Sign up in December and there's no setup fee ($399 USD).
 
 [Book a demo →](/book-demo/)
 
 Questions? Email us at [hola@vozclinic.com](mailto:hola@vozclinic.com) and tell us how long a new inquiry usually waits at your clinic. We will show you what answering first would change.
 
-Stop replying faster. Start answering first. [Book a demo with Mateo →](/book-demo/)
+Stop replying faster. Start answering first. [Book a demo →](/book-demo/)
 
 <script type="application/ld+json">
 {

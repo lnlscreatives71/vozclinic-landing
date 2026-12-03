@@ -1,7 +1,7 @@
 ---
 title: "9 Things to Have Ready Before Your Clinic's AI Voice Agent Goes Live"
 meta_title: "9 Things to Prepare Before Your Clinic's Voice Agent Goes Live | VozClinic"
-description: "AI voice agent onboarding for clinics is fast when you walk in prepared. Here are the 9 things to have ready before your bilingual voice agent goes live, so your 90-minute training session actually sticks. Book a demo with Mateo and get your first month free."
+description: "AI voice agent onboarding for clinics is fast when you walk in prepared. Here are the 9 things to have ready before your bilingual voice agent goes live, so your 90-minute training session actually sticks. Book a 20-minute demo."
 primary_keyword: "AI voice agent onboarding for clinics"
 author: Lainie Mayfield
 date: 2026-09-12
@@ -95,13 +95,13 @@ Yes. VozClinic operates under the LFPDPPP, Mexico's data protection law, with pa
 
 ## VozClinic is available now
 
-VozClinic is live and open to clinics today. Book a 20-minute demo with Mateo and watch Sofía handle your clinic's real cases in English and Spanish, and if it fits you can start onboarding the same week, with most clinics answering live patients within about a week. Book your demo with Mateo and your first month is free.
+VozClinic is live and open to clinics today. Book a 20-minute demo and watch Sofía handle your clinic's real cases in English and Spanish, and if it fits you can start onboarding the same week, with most clinics answering live patients within about a week. Sign up in December and there's no setup fee ($399 USD).
 
 [Book a demo →](/book-demo/)
 
 Questions? Email us at [hola@vozclinic.com](mailto:hola@vozclinic.com) and we will send you the full prep checklist so your training session is ready to go.
 
-Get your list ready. Go live in about a week. [Book a demo with Mateo →](/book-demo/)
+Get your list ready. Go live in about a week. [Book a demo →](/book-demo/)
 
 <script type="application/ld+json">
 {
