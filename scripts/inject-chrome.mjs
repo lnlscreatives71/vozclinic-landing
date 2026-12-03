@@ -22,8 +22,25 @@ const PAIRS = {
   'agendar-demo': 'book-demo',
   recomienda: 'refer',
   'gracias-referido': 'thanks-referral',
+  canales: 'channels',
+  afiliados: 'affiliates',
+  'terminos-afiliados': 'affiliate-terms',
 };
-const PAGES = Object.entries(PAIRS).flatMap(([es, en]) => [[es, en], [en, es]]);
+// Each entry: source page in dist/, where to write it, its language, and
+// whether it uses the shared css/vc-pages.css (the 7b pages keep their own
+// scoped inline styles under .vc-doc instead).
+const PAGES = Object.entries(PAIRS).flatMap(([es, en]) => [
+  { src: es, out: es, hrefs: { es: `/${es}/`, en: `/${en}/` } },
+  { src: en, out: en, hrefs: { es: `/${es}/`, en: `/${en}/` } },
+]);
+// The calculator is one bilingual page: its script picks the language from
+// the URL. /en/calculadora/ gets its own copy so the chrome is in English.
+const CALC = { es: '/calculadora/', en: '/en/calculadora/' };
+PAGES.push(
+  { src: 'calculadora', out: 'calculadora', hrefs: CALC },
+  { src: 'calculadora', out: 'en/calculadora', lang: 'en', hrefs: CALC },
+);
+const OWN_CSS = new Set(['canales', 'channels', 'afiliados', 'affiliates', 'terminos-afiliados', 'affiliate-terms', 'calculadora']);
 
 const { renderChrome } = await import(pathToFileURL(path.join(root, 'dist-server', 'entry-server.js')).href);
 const MAIN_CSS = /<link rel="stylesheet"[^>]*href="(\/assets\/[^"]+\.css)"/.exec(
@@ -36,8 +53,8 @@ const HEAD = `<link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="${MAIN_CSS}">
-  <link rel="stylesheet" href="/css/vc-pages.css">`;
+  <link rel="stylesheet" href="${MAIN_CSS}">`;
+const PAGES_CSS = '\n  <link rel="stylesheet" href="/css/vc-pages.css">';
 
 function fill(html, marker, value, file) {
   const n = html.split(marker).length - 1;
@@ -45,18 +62,25 @@ function fill(html, marker, value, file) {
   return html.replace(marker, () => value);
 }
 
-for (const [page, other] of PAGES) {
-  const file = path.join(dist, page, 'index.html');
-  let html = await fs.readFile(file, 'utf-8');
+// Read every source first: the calculator's English copy comes from the
+// same file as the Spanish one, which is rewritten in place.
+const sources = new Map();
+for (const { src } of PAGES) {
+  if (!sources.has(src)) sources.set(src, await fs.readFile(path.join(dist, src, 'index.html'), 'utf-8'));
+}
+
+for (const { src, out, lang: forceLang, hrefs } of PAGES) {
+  const file = path.join(dist, out, 'index.html');
+  let html = sources.get(src);
+  if (forceLang) html = html.replace(/<html lang="(es|en)"/, `<html lang="${forceLang}"`);
   const lang = /<html lang="(es|en)"/.exec(html)?.[1];
   if (!lang) throw new Error(`inject-chrome: no <html lang="es|en"> in ${file}`);
-  const self = `/${page}/`;
-  const langHrefs = lang === 'es' ? { es: self, en: `/${other}/` } : { es: `/${other}/`, en: self };
-  const c = renderChrome(lang, langHrefs);
-  html = fill(html, '<!--vc:head-->', HEAD, file);
+  const c = renderChrome(lang, hrefs);
+  html = fill(html, '<!--vc:head-->', OWN_CSS.has(src) ? HEAD : HEAD + PAGES_CSS, file);
   // The top bar is absolutely positioned; the wrapper reserves its height.
   html = fill(html, '<!--vc:header-->', `<div class="relative h-20 sm:h-32">${c.header}</div>`, file);
   html = fill(html, '<!--vc:footer-->', `${c.footer}\n  ${c.whatsapp}`, file);
+  await fs.mkdir(path.dirname(file), { recursive: true });
   await fs.writeFile(file, html, 'utf-8');
-  console.log(`✓ Chrome: ${self} (${lang})`);
+  console.log(`✓ Chrome: /${out}/ (${lang})`);
 }
