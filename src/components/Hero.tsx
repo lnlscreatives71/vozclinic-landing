@@ -37,7 +37,7 @@ export default function Hero() {
             <div className="flex flex-col sm:flex-row items-center lg:items-start gap-3 mb-10">
               <a
                 href={bookDemoUrl(lang)}
-                className="w-full sm:w-auto inline-flex items-center justify-center whitespace-nowrap bg-gold text-white font-semibold px-7 py-4 rounded-xl text-base hover:bg-gold-muted transition-colors shadow-lg shadow-gold/20"
+                className="w-full sm:w-auto inline-flex items-center justify-center whitespace-nowrap bg-teal text-white font-semibold px-7 py-4 rounded-xl text-base hover:bg-teal-dark transition-colors shadow-lg shadow-teal/20"
               >
                 {t(hero.primaryCta)}
               </a>
@@ -50,7 +50,7 @@ export default function Hero() {
             </div>
 
             {/* Trust strip */}
-            <p className="text-[11px] font-semibold tracking-widest uppercase text-gray-400 leading-relaxed">
+            <p className="text-xs font-semibold tracking-widest uppercase text-gray-600 leading-relaxed">
               {t(hero.trust)}
             </p>
           </div>

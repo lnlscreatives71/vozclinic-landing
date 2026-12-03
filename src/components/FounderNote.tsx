@@ -40,7 +40,7 @@ export default function FounderNote() {
                 href={waUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 bg-[#25D366] text-white font-semibold text-sm px-5 py-3 rounded-xl hover:opacity-90 transition-opacity shadow-md shadow-green-500/20 mx-auto md:mx-0"
+                className="inline-flex items-center gap-2.5 bg-[#25D366] text-charcoal font-semibold text-sm px-5 py-3 rounded-xl hover:opacity-90 transition-opacity shadow-md shadow-green-500/20 mx-auto md:mx-0"
               >
                 {/* WhatsApp icon */}
                 <svg viewBox="0 0 24 24" fill="currentColor" className="w-4.5 h-4.5 w-5 h-5" aria-hidden="true">
@@ -72,7 +72,7 @@ export default function FounderNote() {
                 {founder.credentials.map((cred, idx) => (
                   <span
                     key={idx}
-                    className="inline-block text-[11px] font-semibold tracking-wide uppercase text-teal bg-teal/10 border border-teal/20 rounded-full px-2.5 py-1"
+                    className="inline-block text-xs font-semibold tracking-wide uppercase text-teal-dark bg-teal/10 border border-teal/20 rounded-full px-2.5 py-1"
                   >
                     {typeof cred === 'string' ? cred : t(cred)}
                   </span>
@@ -87,7 +87,7 @@ export default function FounderNote() {
               </blockquote>
 
               {/* Signature */}
-              <p className="text-gray-400 text-sm font-medium">
+              <p className="text-gray-600 text-sm font-medium">
                 {founder.signature}
               </p>
             </div>

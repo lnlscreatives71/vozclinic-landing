@@ -25,7 +25,7 @@ export default function Footer() {
             <a href="/" className="font-bold text-xl text-white tracking-tight font-body">
               VozClinic
             </a>
-            <p className="text-sm mt-3 leading-relaxed text-gray-500">
+            <p className="text-sm mt-3 leading-relaxed text-gray-400">
               Tijuana, Baja California, MX
             </p>
             <div className="mt-3 space-y-1 text-sm">
@@ -37,14 +37,14 @@ export default function Footer() {
               </a>
             </div>
             <div className="mt-4 space-y-1 text-sm">
-              <p className="text-gray-500">{t({ es: 'Prueba a Sofía:', en: 'Try Sofía:' })}</p>
+              <p className="text-gray-400">{t({ es: 'Prueba a Sofía:', en: 'Try Sofía:' })}</p>
               {sofiaLines.lines.map((line) => (
                 <a key={line.href} href={line.href} className="block hover:text-white transition-colors">
                   {t(line.label)}: {line.display}
                 </a>
               ))}
             </div>
-            <p className="text-xs mt-4 text-gray-600">
+            <p className="text-xs mt-4 text-gray-400">
               {t(footerData.tagline)}
             </p>
           </div>
@@ -73,7 +73,7 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-xs text-gray-600">
+          <p className="text-xs text-gray-400">
             © 2026 VozClinic.{' '}
             {t({ es: 'Todos los derechos reservados.', en: 'All rights reserved.' })}
           </p>

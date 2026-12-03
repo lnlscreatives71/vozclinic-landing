@@ -73,7 +73,7 @@ export default function Contact() {
           </p>
 
           <div className="mt-8 space-y-3 text-sm">
-            <p className="text-gray-400 font-semibold">
+            <p className="text-gray-600 font-semibold">
               {t({ es: 'O escríbenos directo:', en: 'Or reach us directly:' })}
             </p>
             <a href={waUrl} className="flex items-center gap-3 text-charcoal font-semibold hover:text-teal transition-colors">
@@ -130,14 +130,14 @@ export default function Contact() {
                 <label className="block">
                   <span className="block text-sm font-semibold text-charcoal mb-1.5">
                     {t({ es: 'WhatsApp o teléfono', en: 'WhatsApp or phone' })}{' '}
-                    <span className="font-normal text-gray-400">{t({ es: '(opcional)', en: '(optional)' })}</span>
+                    <span className="font-normal text-gray-600">{t({ es: '(opcional)', en: '(optional)' })}</span>
                   </span>
                   <input name="phone" type="tel" maxLength={64} autoComplete="tel" className={inputClass} />
                 </label>
                 <label className="block">
                   <span className="block text-sm font-semibold text-charcoal mb-1.5">
                     {t({ es: 'Clínica', en: 'Clinic' })}{' '}
-                    <span className="font-normal text-gray-400">{t({ es: '(opcional)', en: '(optional)' })}</span>
+                    <span className="font-normal text-gray-600">{t({ es: '(opcional)', en: '(optional)' })}</span>
                   </span>
                   <input name="clinic_name" maxLength={255} autoComplete="organization" className={inputClass} />
                 </label>
@@ -178,7 +178,7 @@ export default function Contact() {
                   ? t({ es: 'Enviando…', en: 'Sending…' })
                   : t({ es: 'Enviar', en: 'Send' })}
               </button>
-              <p className="text-xs text-gray-400 text-center">
+              <p className="text-xs text-gray-600 text-center">
                 {t({ es: 'Al enviar, aceptas nuestro ', en: 'By sending, you agree to our ' })}
                 <a
                   href={lang === 'en' ? '/privacy/' : '/aviso-de-privacidad/'}

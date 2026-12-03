@@ -40,7 +40,7 @@ export default function Pricing() {
           <div className="max-w-3xl mx-auto -mt-6 mb-12 rounded-2xl border border-gold/40 bg-gold/10 px-6 py-5 text-left sm:text-center">
             <h3 className="font-bold text-charcoal">{t(pricing.promo.title)}</h3>
             <p className="text-sm text-charcoal/80 mt-1 leading-relaxed">{t(pricing.promo.body)}</p>
-            <a href={bookDemoUrl(lang)} className="inline-block mt-2 text-sm font-semibold text-teal hover:text-teal-dark underline underline-offset-2">
+            <a href={bookDemoUrl(lang)} className="inline-block mt-2 text-sm font-semibold text-teal-dark hover:text-charcoal underline underline-offset-2">
               {t(pricing.promo.cta)}
             </a>
           </div>
@@ -62,7 +62,7 @@ export default function Pricing() {
               {/* Recommended badge */}
               {plan.highlight && (
                 <div className="absolute -top-3.5 left-1/2 -translate-x-1/2">
-                  <span className="inline-block bg-gold text-white text-xs font-bold px-3 py-1 rounded-full shadow whitespace-nowrap">
+                  <span className="inline-block bg-gold text-charcoal text-xs font-bold px-3 py-1 rounded-full shadow whitespace-nowrap">
                     {t({ es: 'Más popular', en: 'Most popular' })}
                   </span>
                 </div>
@@ -78,14 +78,14 @@ export default function Pricing() {
                 <span className={`text-4xl font-extrabold ${plan.highlight ? 'text-white' : 'text-charcoal'}`}>
                   {plan.usd}
                 </span>
-                <span className={`text-sm ml-1 ${plan.highlight ? 'text-white/70' : 'text-gray-400'}`}>
+                <span className={`text-sm ml-1 ${plan.highlight ? 'text-white/70' : 'text-gray-600'}`}>
                   {t({ es: 'USD/mes', en: 'USD/mo' })}
                 </span>
               </div>
-              <p className={`text-xs mb-1 ${plan.highlight ? 'text-white/70' : 'text-gray-400'}`}>
+              <p className={`text-xs mb-1 ${plan.highlight ? 'text-white/70' : 'text-gray-600'}`}>
                 {t({ es: 'Impuestos no incluidos', en: 'Taxes not included' })}
               </p>
-              <p className={`text-sm mb-5 ${plan.highlight ? 'text-white/70' : 'text-gray-400'}`}>
+              <p className={`text-sm mb-5 ${plan.highlight ? 'text-white/70' : 'text-gray-600'}`}>
                 {t({ es: `aprox. ${plan.mxn} / mes`, en: `approx. ${plan.mxn} / mo` })}
               </p>
 
@@ -112,7 +112,7 @@ export default function Pricing() {
         </div>
 
         {/* Footer note: one line here, the full billing detail is in the Terms */}
-        <p className="text-center text-gray-400 text-sm mt-10 max-w-2xl mx-auto">
+        <p className="text-center text-gray-600 text-sm mt-10 max-w-2xl mx-auto">
           {t(pricing.footer)}
           {promoLive && t(pricing.promo.footerNote)}{' '}
           <a

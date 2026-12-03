@@ -33,7 +33,7 @@ export default function ChannelsAndAddons() {
             <h3 className="text-xl sm:text-2xl font-bold text-charcoal">
               {t({ es: 'Incluido en todos los planes', en: 'Included in every plan' })}
             </h3>
-            <span className="bg-teal/10 text-teal text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">
+            <span className="bg-teal/10 text-teal-dark text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">
               {t({ es: 'Base 24/7', en: '24/7 Base' })}
             </span>
           </div>
@@ -163,7 +163,7 @@ export default function ChannelsAndAddons() {
             {/* Widget */}
             <div className="bg-white rounded-2xl p-6 shadow-sm border-t-4 border-gold flex flex-col justify-between">
               <div>
-                <span className="text-gold text-xs font-bold uppercase tracking-wider block mb-2">
+                <span className="text-teal-dark text-xs font-bold uppercase tracking-wider block mb-2">
                   {t({ es: 'Complemento', en: 'Add-on' })}
                 </span>
                 <h4 className="font-bold text-lg text-charcoal mb-2">
@@ -181,7 +181,7 @@ export default function ChannelsAndAddons() {
             {/* Slack & Telegram */}
             <div className="bg-white rounded-2xl p-6 shadow-sm border-t-4 border-gold flex flex-col justify-between">
               <div>
-                <span className="text-gold text-xs font-bold uppercase tracking-wider block mb-2">
+                <span className="text-teal-dark text-xs font-bold uppercase tracking-wider block mb-2">
                   {t({ es: 'Complemento', en: 'Add-on' })}
                 </span>
                 <h4 className="font-bold text-lg text-charcoal mb-2">
@@ -199,7 +199,7 @@ export default function ChannelsAndAddons() {
             {/* SMS */}
             <div className="bg-white rounded-2xl p-6 shadow-sm border-t-4 border-gold flex flex-col justify-between">
               <div>
-                <span className="text-gold text-xs font-bold uppercase tracking-wider block mb-2">
+                <span className="text-teal-dark text-xs font-bold uppercase tracking-wider block mb-2">
                   {t({ es: 'Complemento', en: 'Add-on' })}
                 </span>
                 <h4 className="font-bold text-lg text-charcoal mb-2">
@@ -217,7 +217,7 @@ export default function ChannelsAndAddons() {
             {/* WhatsApp Promotions */}
             <div className="bg-white rounded-2xl p-6 shadow-sm border-t-4 border-gold flex flex-col justify-between">
               <div>
-                <span className="text-gold text-xs font-bold uppercase tracking-wider block mb-2">
+                <span className="text-teal-dark text-xs font-bold uppercase tracking-wider block mb-2">
                   {t({ es: 'Complemento', en: 'Add-on' })}
                 </span>
                 <h4 className="font-bold text-lg text-charcoal mb-2">
