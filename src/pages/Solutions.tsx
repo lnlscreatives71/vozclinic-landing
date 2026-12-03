@@ -9,7 +9,7 @@ import {
   FeatureCTA,
 } from './featureShared';
 
-// Solutions by practice type: dental, med spa, cosmetic surgery. Prerendered
+// Solutions by practice type: dental, med spa, cosmetic surgery, fertility. Prerendered
 // bilingual route (/soluciones/, /en/solutions/), see manifest.ts + routes.tsx.
 
 type B = { es: string; en: string };
@@ -72,6 +72,21 @@ const practices: Practice[] = [
       { es: 'Escala casos delicados a tu coordinadora con contexto', en: 'Escalates sensitive cases to your coordinator with context' },
     ],
   },
+  {
+    icon: 'sprout',
+    name: { es: 'Clínicas de fertilidad', en: 'Fertility clinics' },
+    pain: {
+      es: 'Parejas de Estados Unidos que investigan tratamientos en México escriben de noche con preguntas delicadas sobre costos, tiempos y el primer paso, y necesitan una respuesta clara y discreta en su idioma.',
+      en: 'US couples researching treatment in Mexico write at night with sensitive questions about cost, timing, and the first step, and they need a clear, discreet answer in their language.',
+    },
+    points: [
+      { es: 'Responde con discreción sobre tratamientos, costos y tiempos, con la información de tu clínica', en: 'Answers discreetly about treatments, costs, and timing, using your clinic’s own information' },
+      { es: 'Agenda la consulta inicial en español e inglés, 24/7', en: 'Books the first consultation in English and Spanish, 24/7' },
+      { es: 'Recopila historial e intake antes de la valoración', en: 'Collects history and intake before the first visit' },
+      { es: 'Recordatorios de citas de seguimiento y monitoreo', en: 'Reminders for follow-up and monitoring appointments' },
+      { es: 'Escala preguntas médicas a tu equipo con contexto', en: 'Escalates medical questions to your team with context' },
+    ],
+  },
 ];
 
 function PracticeBlocks() {
@@ -87,7 +102,7 @@ function PracticeBlocks() {
             {t({ es: 'La misma Sofía, entrenada en lo tuyo', en: 'The same Sofía, trained on your work' })}
           </h2>
         </div>
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {practices.map((p, i) => (
             <div key={i} className="bg-white border border-gray-100 rounded-lg p-7 flex flex-col">
               <div className="w-12 h-12 grid place-items-center rounded-lg bg-teal/10 text-teal mb-4">
@@ -139,11 +154,11 @@ export default function Solutions({ initialLang = 'es' }: { initialLang?: Lang }
         }}
         accent={{ es: 'de tu práctica', en: 'of your practice' }}
         sub={{
-          es: 'La misma recepcionista, entrenada en lo que tu clínica hace todos los días: dental, medspa o cirugía cosmética. Aprende tus tratamientos, precios y políticas en una sesión de 90 minutos.',
-          en: 'The same receptionist, trained on what your clinic does every day: dental, med spa, or cosmetic surgery. She learns your treatments, pricing, and policies in one 90-minute session.',
+          es: 'La misma recepcionista, entrenada en lo que tu clínica hace todos los días: dental, medspa, cirugía cosmética o fertilidad. Aprende tus tratamientos, precios y políticas en una sesión de 90 minutos.',
+          en: 'The same receptionist, trained on what your clinic does every day: dental, med spa, cosmetic surgery, or fertility. She learns your treatments, pricing, and policies in one 90-minute session.',
         }}
         facts={[
-          { v: '3', l: { es: 'Tipos de práctica atendidos hoy', en: 'Practice types served today' } },
+          { v: '4', l: { es: 'Tipos de práctica atendidos hoy', en: 'Practice types served today' } },
           { v: '90 min', l: { es: 'Una sesión para aprender tu clínica', en: 'One session to learn your clinic' } },
           { v: 'ES + EN', l: { es: 'En los dos idiomas', en: 'In both languages' } },
           { v: '24/7', l: { es: 'En todos tus canales', en: 'Across all your channels' } },

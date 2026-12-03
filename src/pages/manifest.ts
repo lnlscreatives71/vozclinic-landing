@@ -125,18 +125,18 @@ export const featurePages: FeaturePageDef[] = [
       es: {
         title: 'Recepcionista virtual con IA para dental, medspa y cirugía | VozClinic',
         description:
-          'Cómo Sofía, la recepcionista virtual con IA bilingüe, atiende clínicas dentales, medspas y prácticas de cirugía cosmética: agenda 24/7, reactivación de pacientes, seguimientos y verificación de seguros en español e inglés.',
+          'Cómo Sofía, la recepcionista virtual con IA bilingüe, atiende clínicas dentales, medspas, prácticas de cirugía cosmética y clínicas de fertilidad: agenda 24/7, reactivación de pacientes, seguimientos y verificación de seguros en español e inglés.',
       },
       en: {
         title: 'AI Receptionist for Dental Clinics, Med Spas & Surgery | VozClinic',
         description:
-          'How Sofía, the bilingual AI receptionist and dental answering service, serves dental clinics, med spas, and cosmetic surgery practices: 24/7 booking, patient reactivation, follow-ups, and insurance verification in English and Spanish.',
+          'How Sofía, the bilingual AI receptionist and dental answering service, serves dental clinics, med spas, cosmetic surgery practices, and fertility clinics: 24/7 booking, patient reactivation, follow-ups, and insurance verification in English and Spanish.',
       },
     },
     label: { es: 'Soluciones por práctica', en: 'Solutions by practice' },
     blurb: {
-      es: 'Dental, medspa y cirugía cosmética.',
-      en: 'Dental, med spa, and cosmetic surgery.',
+      es: 'Dental, medspa, cirugía cosmética y fertilidad.',
+      en: 'Dental, med spa, cosmetic surgery, and fertility.',
     },
   },
   {
