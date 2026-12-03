@@ -335,8 +335,8 @@ export default function SofiaAgent() {
           </h2>
           <p className="text-lg sm:text-xl text-gray-300 leading-relaxed">
             {t({
-              es: 'Tu recepcionista con IA, en vivo. Pulsa para hablar — responde en segundos, en español o inglés.',
-              en: 'Your AI receptionist, live. Tap to talk — she answers in seconds, in Spanish or English.',
+              es: 'Tu recepcionista con IA, en vivo. Pulsa para hablar: responde en segundos, en español o inglés.',
+              en: 'Your AI receptionist, live. Tap to talk: she answers in seconds, in Spanish or English.',
             })}
           </p>
         </div>
