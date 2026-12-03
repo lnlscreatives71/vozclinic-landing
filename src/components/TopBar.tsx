@@ -105,7 +105,7 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
         </nav>
 
         {/* Right side */}
-        <div className="flex items-center gap-2 sm:gap-4">
+        <div className="flex items-center gap-2 max-[359px]:gap-1 sm:gap-4">
           {/* Language toggle — real URLs so each language is indexable. On phones it
               moves into the menu below, to keep the bar inside a 320px screen. */}
           <div

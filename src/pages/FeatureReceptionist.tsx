@@ -147,7 +147,7 @@ function Channels() {
             {t({ es: 'Tú eliges los canales. Sofía se mantiene consistente en todos, en los dos idiomas.', en: 'You pick the channels. Sofía stays consistent across all of them, in both languages.' })}
           </p>
         </div>
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-5">
+        <div className="grid grid-cols-2 max-[359px]:grid-cols-1 sm:grid-cols-3 gap-5">
           {channels.map((c, i) => (
             <div key={i} className="flex items-start gap-4 bg-offwhite border border-gray-100 rounded-lg p-5">
               <span className="shrink-0 text-teal"><Icon name={c.icon} className="w-7 h-7" /></span>
