@@ -22,8 +22,15 @@ export default function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
           {/* Brand column */}
           <div className="col-span-2 md:col-span-1">
-            <a href="/" className="font-bold text-xl text-white tracking-tight font-body">
-              VozClinic
+            <a href="/" className="inline-block" aria-label="VozClinic">
+              <img
+                src="/brand/vozclinic-logo-white.svg"
+                alt="VozClinic"
+                className="h-8 w-auto"
+                width="660"
+                height="170"
+                loading="lazy"
+              />
             </a>
             <p className="text-sm mt-3 leading-relaxed text-gray-400">
               Tijuana, Baja California, MX

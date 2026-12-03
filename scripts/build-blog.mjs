@@ -165,11 +165,7 @@ function chrome(lang, toggleHref) {
   const header = `  <header class="blog-header">
     <div class="nav-container">
       <a href="${lang === 'en' ? '/en/' : '/'}" class="logo-link" aria-label="VozClinic Home">
-        <svg width="34" height="34" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect width="100" height="100" rx="20" fill="#008080"/>
-          <path d="M 20 25 L 46 80 Q 50 88 54 80 L 80 25 L 64 25 L 50 56 L 36 25 Z" fill="#FFFFFF"/>
-        </svg>
-        <span class="logo-text">VozClinic</span>
+        <img src="/brand/vozclinic-logo-color.svg" alt="VozClinic" width="660" height="170" style="height:32px;width:auto;display:block">
       </a>
       <nav class="site-nav" aria-label="${esc(n.menuLabel)}">
         <div class="nav-drop">

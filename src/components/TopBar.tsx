@@ -47,11 +47,11 @@ export default function TopBar() {
           aria-label="VozClinic home"
         >
           <img
-            src="/vozclinic-logo.png"
+            src="/brand/vozclinic-logo-color.svg"
             alt="VozClinic"
-            className="h-11 sm:h-28 w-auto"
-            width="440"
-            height="88"
+            className="h-8 sm:h-12 w-auto"
+            width="660"
+            height="170"
           />
         </a>
 
