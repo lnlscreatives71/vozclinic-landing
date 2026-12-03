@@ -102,10 +102,9 @@ export const testimonial = {
       en: 'From his public Google review.',
     } as Bilingual,
   },
-  // VozClinic Google Business Profile panel in Google Search (Lainie's link,
-  // minus her signed-in authuser/mat/ved/hl parameters).
-  reviewUrl:
-    'https://www.google.com/search?q=VozClinic&stick=H4sIAAAAAAAA_-NgU1IxqDAxNTFITTEwtUxLTTEzSUuxMqhIMTQ1Mk5JNEy2SAVSpotYOcPyq5xzMvMykwGAThT8NAAAAA',
+  // VozClinic Google Business Profile: Google's own share link (resolves to the
+  // profile panel by its knowledge-graph id, so it survives URL format changes).
+  reviewUrl: 'https://share.google/MZtRJJS0VhgrKpd4I',
   fullReview: {
     summary: {
       es: 'Leer la reseña completa (en inglés)',
