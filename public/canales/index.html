@@ -16,70 +16,43 @@
 <meta property="og:url" content="https://www.vozclinic.com/canales/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://www.vozclinic.com/blog-assets/vozclinic-communication-channels-hero-ES.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<!--vc:head-->
 <style>
-  :root {
-    --teal: #008080;
-    --teal-deep: #006666;
-    --charcoal: #1F2937;
-    --offwhite: #FAFAF7;
-    --muted: #E1E1DC;
-    --gold: #C9A961;
-    --heading: 'DM Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-    --body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { font-family: var(--body); background: var(--offwhite); color: var(--charcoal); font-size: 17px; line-height: 1.6; }
-
-  .top-nav {
-    max-width: 980px;
-    margin: 0 auto;
-    padding: 24px 24px 0;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
-  .brand-logo {
-    text-decoration: none;
-    font-family: var(--heading);
-    font-size: 22px;
-    font-weight: 700;
-    color: var(--charcoal);
-    letter-spacing: -0.02em;
+  .vc-doc {
+    --teal: var(--vc-accent);
+    --teal-deep: var(--vc-accent-hover);
+    --charcoal: var(--vc-light-fg);
+    --offwhite: var(--vc-light-bg);
+    --muted: var(--vc-light-border);
+    --gold: var(--vc-accent-2);
+    --heading: var(--vc-font-display);
+    --body: var(--vc-font-body);
   }
 
-  .lang-toggle { display: flex; gap: 6px; }
-  .lang-toggle button {
-    font-family: var(--heading); font-size: 13px; font-weight: 700; letter-spacing: 0.04em;
-    padding: 7px 14px; border-radius: 100px; border: 1px solid var(--teal);
-    background: transparent; color: var(--teal-deep); cursor: pointer;
-    transition: all 0.2s ease;
-  }
-  .lang-toggle button.active { background: var(--teal); color: var(--offwhite); }
+.vc-doc { font-family: var(--body); color: var(--charcoal); font-size: 17px; line-height: 1.6;
+}
 
-  main { max-width: 980px; margin: 0 auto; padding: 48px 24px 72px; }
-  .kicker { font-family: var(--heading); font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal-deep); margin-bottom: 10px; }
-  h1 { font-family: var(--heading); font-weight: 700; font-size: clamp(30px, 4.5vw, 44px); line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 14px; color: var(--charcoal); }
-  h2 { font-family: var(--heading); font-weight: 700; font-size: clamp(22px, 3.2vw, 28px); line-height: 1.2; margin: 48px 0 14px; padding-bottom: 10px; border-bottom: 3px solid var(--teal); }
-  p { margin-bottom: 14px; max-width: 76ch; }
-  .lede { font-size: 18px; color: #374151; }
+  .vc-doc main { max-width: 980px; margin: 0 auto; padding: 48px 24px 72px; }
+  .vc-doc .kicker { font-family: var(--heading); font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal-deep); margin-bottom: 10px; }
+  .vc-doc h1 { font-family: var(--heading); font-weight: 700; font-size: clamp(30px, 4.5vw, 44px); line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 14px; color: var(--charcoal); }
+  .vc-doc h2 { font-family: var(--heading); font-weight: 700; font-size: clamp(22px, 3.2vw, 28px); line-height: 1.2; margin: 48px 0 14px; padding-bottom: 10px; border-bottom: 3px solid var(--teal); }
+  .vc-doc p { margin-bottom: 14px; max-width: 76ch; }
+  .vc-doc .lede { font-size: 18px; color: #374151; }
 
-  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin: 18px 0 4px; }
-  .card { background: #fff; border-radius: 14px; padding: 24px; box-shadow: 0 1px 4px rgba(31,41,55,0.08); border-top: 4px solid var(--teal); }
-  .card.addon { border-top-color: var(--gold); }
-  .card .tag { font-family: var(--heading); font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px; color: var(--teal); }
-  .card.addon .tag { color: var(--gold); }
-  .card h3 { font-family: var(--heading); font-weight: 700; font-size: 19px; margin-bottom: 8px; }
-  .card p { font-size: 15.5px; margin: 0; color: #4B5563; }
-  .note { font-size: 13.5px; color: #6B7280; margin-top: 10px; }
+  .vc-doc .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin: 18px 0 4px; }
+  .vc-doc .card { background: #fff; border-radius: 14px; padding: 24px; box-shadow: 0 1px 4px rgba(31,41,55,0.08); border-top: 4px solid var(--teal); }
+  .vc-doc .card.addon { border-top-color: var(--gold); }
+  .vc-doc .card .tag { font-family: var(--heading); font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px; color: var(--teal); }
+  .vc-doc .card.addon .tag { color: var(--gold); }
+  .vc-doc .card h3 { font-family: var(--heading); font-weight: 700; font-size: 19px; margin-bottom: 8px; }
+  .vc-doc .card p { font-size: 15.5px; margin: 0; color: #4B5563; }
+  .vc-doc .note { font-size: 13.5px; color: #6B7280; margin-top: 10px; }
 
-  ul.inc { list-style: none; margin: 14px 0 4px; }
-  ul.inc li { padding: 12px 16px 12px 42px; position: relative; background: #fff; border: 1px solid var(--muted); border-radius: 10px; margin-bottom: 10px; font-size: 15.5px; color: #374151; }
-  ul.inc li::before { content: ""; position: absolute; left: 16px; top: 20px; width: 9px; height: 9px; border-radius: 50%; background: var(--teal); }
+  .vc-doc ul.inc { list-style: none; margin: 14px 0 4px; }
+  .vc-doc ul.inc li { padding: 12px 16px 12px 42px; position: relative; background: #fff; border: 1px solid var(--muted); border-radius: 10px; margin-bottom: 10px; font-size: 15.5px; color: #374151; }
+  .vc-doc ul.inc li::before { content: ""; position: absolute; left: 16px; top: 20px; width: 9px; height: 9px; border-radius: 50%; background: var(--teal); }
 
-  .final-cta {
+  .vc-doc .final-cta {
     margin-top: 56px;
     background: linear-gradient(135deg, var(--teal) 0%, var(--teal-deep) 100%);
     border-radius: 18px;
@@ -88,9 +61,9 @@
     text-align: center;
     box-shadow: 0 10px 25px rgba(0, 128, 128, 0.2);
   }
-  .final-cta h3 { font-family: var(--heading); font-size: 26px; font-weight: 700; margin-bottom: 10px; color: #fff; }
-  .final-cta p { margin: 0 auto 24px; font-size: 16.5px; color: rgba(250,250,247,0.92); max-width: 580px; }
-  .final-cta a.btn {
+  .vc-doc .final-cta h3 { font-family: var(--heading); font-size: 26px; font-weight: 700; margin-bottom: 10px; color: #fff; }
+  .vc-doc .final-cta p { margin: 0 auto 24px; font-size: 16.5px; color: rgba(250,250,247,0.92); max-width: 580px; }
+  .vc-doc .final-cta a.btn {
     display: inline-block;
     background: var(--offwhite);
     color: var(--teal-deep);
@@ -102,27 +75,14 @@
     text-decoration: none;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
-  .final-cta a.btn:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
-
-  footer { text-align: center; padding: 48px 24px 60px; font-size: 13.5px; color: #6B7280; border-top: 1px solid var(--muted); margin-top: 32px; }
-  footer a { color: var(--teal-deep); text-decoration: none; }
-  footer a:hover { text-decoration: underline; }
-
-  [data-lang="en"] { display: none; }
-  html.en [data-lang="es"] { display: none; }
-  html.en [data-lang="en"] { display: revert; }
+  .vc-doc .final-cta a.btn:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
 </style>
 </head>
 <body>
 
-<header class="top-nav">
-  <a href="/" class="brand-logo" aria-label="VozClinic"><img src="/brand/vozclinic-logo-color.svg" alt="VozClinic" width="660" height="170" style="height:32px;width:auto;display:block"></a>
-  <div class="lang-toggle">
-    <button id="btn-es" class="active" onclick="setLang('es')">ES</button>
-    <button id="btn-en" onclick="setLang('en')">EN</button>
-  </div>
-</header>
+<!--vc:header-->
 
+<div class="vc-doc">
 <main>
 
 <div data-lang="es">
@@ -191,19 +151,8 @@
 </div>
 
 </main>
+</div>
 
-<footer>
-  <span data-lang="es">VozClinic · Hecho en Tijuana · <a href="/">Inicio</a> · <a href="/#precios">Precios</a> · <a href="/aviso-de-privacidad/">Aviso de Privacidad</a> · <a href="https://wa.me/526633154686">WhatsApp +52 663 315 4686</a></span>
-</footer>
-
-<script>
-  // Each language has its own URL (/canales/ and /channels/), so the toggle navigates.
-  function setLang(l) { if (l === 'en') location.href = '/channels/'; }
-  if (new URLSearchParams(location.search).get('lang') === 'en') location.replace('/channels/');
-</script>
-
-  <!-- WhatsApp launcher: Sofía (one launcher site-wide) -->
-  <style>.vc-wa{position:fixed;right:20px;bottom:20px;z-index:9999;display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;box-shadow:0 4px 12px rgba(0,0,0,.2);text-decoration:none}.vc-wa:hover{background:#1ebe57}.vc-wa:focus-visible{outline:3px solid #fff;outline-offset:0;box-shadow:0 0 0 6px #1F2937}@media (max-width:640px){body{padding-bottom:88px}}</style>
-  <a class="vc-wa" href="https://wa.me/16193799701?text=Hola%20Sof%C3%ADa%2C%20quiero%20conocer%20VozClinic." target="_blank" rel="noopener noreferrer" aria-label="Escribir a Sofía por WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true" width="28" height="28"><path d="M16.004 3C9.376 3 4 8.376 4 15c0 2.36.69 4.56 1.88 6.42L4 29l7.78-1.84A11.93 11.93 0 0 0 16.004 27C22.633 27 28 21.624 28 15S22.633 3 16.004 3zm0 21.6c-1.86 0-3.6-.55-5.05-1.5l-.36-.23-4.62 1.1 1.13-4.51-.24-.37A9.5 9.5 0 0 1 6.4 15c0-5.3 4.3-9.6 9.6-9.6s9.6 4.3 9.6 9.6-4.3 9.6-9.6 9.6zm5.27-7.18c-.29-.14-1.7-.84-1.96-.94-.26-.1-.45-.14-.64.14-.19.29-.74.94-.9 1.13-.17.19-.33.21-.62.07-.29-.14-1.22-.45-2.33-1.44-.86-.77-1.44-1.72-1.6-2-.17-.29-.02-.45.13-.59.13-.13.29-.34.43-.5.14-.17.19-.29.29-.48.1-.19.05-.36-.02-.5-.07-.14-.64-1.55-.88-2.12-.23-.55-.47-.48-.64-.49-.16-.01-.36-.01-.55-.01-.19 0-.5.07-.76.36-.26.29-1 .98-1 2.38 0 1.4 1.02 2.76 1.17 2.95.14.19 2.01 3.07 4.87 4.3.68.29 1.21.47 1.63.6.68.22 1.31.19 1.8.12.55-.08 1.7-.69 1.94-1.36.24-.67.24-1.24.17-1.36-.07-.12-.26-.19-.55-.34z"/></svg></a>
+<!--vc:footer-->
 </body>
 </html>

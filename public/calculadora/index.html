@@ -21,132 +21,109 @@
 <meta name="twitter:title" content="¿Cuánto recupera tu clínica con Sofía? · Calculadora de ROI de VozClinic">
 <meta name="twitter:description" content="Calcula cuánto recupera tu clínica con VozClinic: ingresos recuperados y horas de personal ahorradas. Ajusta los valores y mira tu ROI anual.">
 <meta name="twitter:image" content="https://www.vozclinic.com/og-image.png">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!--vc:head-->
 <style>
-  :root{
-    --teal:#008080;
-    --teal-dark:#006666;
+  .vc-doc{
+    --teal:var(--vc-accent);
+    --teal-dark:var(--vc-accent-hover);
     --navy:#2B3748;
-    --gold:#C9A961;
-    --cream:#FAFAF7;
-    --ink:#1F2937;
-    --muted:#6B7280;
-    --line:#E7E6E0;
+    --gold:var(--vc-accent-2);
+    --cream:var(--vc-light-bg);
+    --ink:var(--vc-light-fg);
+    --muted:var(--vc-light-muted);
+    --line:var(--vc-light-border);
     --card:#FFFFFF;
     --green:#1A8F5E;
     --red:#C0492B;
     --radius:16px;
     --shadow:0 1px 2px rgba(43,55,72,.04), 0 12px 30px -12px rgba(43,55,72,.18);
   }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    font-family:'Manrope',system-ui,-apple-system,sans-serif;
-    background:var(--cream);
+.vc-doc{
+    font-family:var(--vc-font-body);
     color:var(--ink);
     line-height:1.5;
     -webkit-font-smoothing:antialiased;
-  }
-  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+}
+  .vc-doc .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 
   /* Top bar */
-  .topbar{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
-  .brand{display:inline-flex;align-items:center;transition:opacity .16s}
-  .brand:hover{opacity:.82}
-  .brand img{height:32px;width:auto;display:block}
-  .brand .dot{width:11px;height:11px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(0,128,128,.14)}
-  .lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
-  .lang button{font-family:inherit;font-weight:700;font-size:13px;letter-spacing:.02em;padding:8px 16px;border:0;background:transparent;color:var(--muted);cursor:pointer;transition:.18s}
-  .lang button.on{background:var(--teal);color:#fff}
 
   /* Hero */
-  .hero{text-align:center;padding:26px 0 8px}
-  .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);background:rgba(0,128,128,.08);padding:7px 14px;border-radius:999px;margin-bottom:18px}
-  h1{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:clamp(34px,5vw,56px);line-height:1.05;color:var(--navy);letter-spacing:-.01em}
-  h1 .accent{color:var(--teal)}
-  .sub{max-width:620px;margin:18px auto 0;color:var(--muted);font-size:18px}
+  .vc-doc .hero{text-align:center;padding:26px 0 8px}
+  .vc-doc .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);background:rgba(0,128,128,.08);padding:7px 14px;border-radius:999px;margin-bottom:18px}
+  .vc-doc h1{font-family:var(--vc-font-display);font-weight:600;font-size:clamp(34px,5vw,56px);line-height:1.05;color:var(--navy);letter-spacing:-.01em}
+  .vc-doc h1 .accent{color:var(--teal)}
+  .vc-doc .sub{max-width:620px;margin:18px auto 0;color:var(--muted);font-size:18px}
 
   /* Layout */
-  .grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:36px 0 56px;align-items:start}
-  @media(max-width:880px){.grid{grid-template-columns:1fr}}
+  .vc-doc .grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:36px 0 56px;align-items:start}
+  @media(max-width:880px){.vc-doc .grid{grid-template-columns:1fr}}
 
-  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px}
-  .card h2{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:21px;color:var(--navy);display:flex;align-items:center;gap:10px;margin-bottom:6px}
-  .card h2 .ic{width:30px;height:30px;display:grid;place-items:center;background:rgba(0,128,128,.1);border-radius:9px;font-size:16px}
+  .vc-doc .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px}
+  .vc-doc .card h2{font-family:var(--vc-font-display);font-weight:600;font-size:21px;color:var(--navy);display:flex;align-items:center;gap:10px;margin-bottom:6px}
+  .vc-doc .card h2 .ic{width:30px;height:30px;display:grid;place-items:center;background:rgba(0,128,128,.1);border-radius:9px;font-size:16px}
 
   /* Plan selector */
-  .planrow{margin:18px 0 6px}
-  .lbl{font-weight:700;font-size:14px;color:var(--navy);margin-bottom:10px;display:block}
-  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-  .plan{position:relative;border:1.5px solid var(--line);border-radius:12px;padding:12px 10px;cursor:pointer;text-align:center;transition:.16s;background:#fff}
-  .plan:hover{border-color:var(--teal)}
-  .plan.on{border-color:var(--teal);background:rgba(0,128,128,.06)}
-  .plan .pname{font-weight:700;font-size:13px;color:var(--navy)}
-  .plan .pprice{font-size:12px;color:var(--muted);margin-top:3px}
-  .plan.on .pprice{color:var(--teal-dark)}
-  .plan .tag{position:absolute;top:-9px;left:50%;transform:translateX(-50%);background:var(--gold);color:#fff;font-size:9px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:999px;white-space:nowrap}
+  .vc-doc .planrow{margin:18px 0 6px}
+  .vc-doc .lbl{font-weight:700;font-size:14px;color:var(--navy);margin-bottom:10px;display:block}
+  .vc-doc .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .vc-doc .plan{position:relative;border:1.5px solid var(--line);border-radius:12px;padding:12px 10px;cursor:pointer;text-align:center;transition:.16s;background:#fff}
+  .vc-doc .plan:hover{border-color:var(--teal)}
+  .vc-doc .plan.on{border-color:var(--teal);background:rgba(0,128,128,.06)}
+  .vc-doc .plan .pname{font-weight:700;font-size:13px;color:var(--navy)}
+  .vc-doc .plan .pprice{font-size:12px;color:var(--muted);margin-top:3px}
+  .vc-doc .plan.on .pprice{color:var(--teal-dark)}
+  .vc-doc .plan .tag{position:absolute;top:-9px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--vc-light-fg);font-size:9px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:999px;white-space:nowrap}
 
   /* Sliders */
-  .field{margin-top:22px}
-  .field .row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
-  .field .name{font-weight:700;font-size:14px;color:var(--navy)}
-  .field .val{font-weight:800;font-size:15px;color:var(--teal);white-space:nowrap;margin-left:12px}
-  input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:999px;background:var(--line);outline:none}
-  input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:20px;height:20px;border-radius:50%;background:var(--teal);border:3px solid #fff;box-shadow:0 2px 6px rgba(0,128,128,.4);cursor:pointer}
-  input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--teal);border:3px solid #fff;cursor:pointer}
-  .ends{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:7px}
+  .vc-doc .field{margin-top:22px}
+  .vc-doc .field .row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+  .vc-doc .field .name{font-weight:700;font-size:14px;color:var(--navy)}
+  .vc-doc .field .val{font-weight:800;font-size:15px;color:var(--teal);white-space:nowrap;margin-left:12px}
+  .vc-doc input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:999px;background:var(--line);outline:none}
+  .vc-doc input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:20px;height:20px;border-radius:50%;background:var(--teal);border:3px solid #fff;box-shadow:0 2px 6px rgba(0,128,128,.4);cursor:pointer}
+  .vc-doc input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--teal);border:3px solid #fff;cursor:pointer}
+  .vc-doc .ends{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:7px}
 
   /* Results */
-  .roihead{background:linear-gradient(135deg,var(--teal),var(--teal-dark));color:#fff;border:none}
-  .roihead h2{color:#fff}
-  .roihead h2 .ic{background:rgba(255,255,255,.18)}
-  .roi-big{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:54px;line-height:1;margin:14px 0 4px}
-  .roi-cap{opacity:.85;font-size:14px;font-weight:600}
+  .vc-doc .roihead{background:linear-gradient(135deg,var(--teal),var(--teal-dark));color:#fff;border:none}
+  .vc-doc .roihead h2{color:#fff}
+  .vc-doc .roihead h2 .ic{background:rgba(255,255,255,.18)}
+  .vc-doc .roi-big{font-family:var(--vc-font-display);font-weight:700;font-size:54px;line-height:1;margin:14px 0 4px}
+  .vc-doc .roi-cap{opacity:.85;font-size:14px;font-weight:600}
 
-  .line{display:flex;justify-content:space-between;align-items:center;padding:9px 0;font-size:14.5px}
-  .line + .line{border-top:1px solid var(--line)}
-  .line .k{color:var(--ink)}
-  .line .v{font-weight:700;white-space:nowrap;margin-left:12px}
-  .v.pos{color:var(--green)}
-  .v.neg{color:var(--red)}
-  .v.navy{color:var(--navy)}
+  .vc-doc .line{display:flex;justify-content:space-between;align-items:center;padding:9px 0;font-size:14.5px}
+  .vc-doc .line + .line{border-top:1px solid var(--line)}
+  .vc-doc .line .k{color:var(--ink)}
+  .vc-doc .line .v{font-weight:700;white-space:nowrap;margin-left:12px}
+  .vc-doc .v.pos{color:var(--green)}
+  .vc-doc .v.neg{color:var(--red)}
+  .vc-doc .v.navy{color:var(--navy)}
 
-  .totals{margin-top:6px}
-  .totals .line{font-size:15px}
-  .net{display:flex;justify-content:space-between;align-items:center;margin-top:10px;padding-top:14px;border-top:2px solid var(--line)}
-  .net .k{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:18px;color:var(--navy)}
-  .net .v{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:26px;color:var(--green)}
-  .net .v.loss{color:var(--red)}
-  .roi-be{margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.25);font-size:15px;font-weight:600}
-  .roi-be b{font-family:'Fraunces',Georgia,serif;font-size:22px}
+  .vc-doc .totals{margin-top:6px}
+  .vc-doc .totals .line{font-size:15px}
+  .vc-doc .net{display:flex;justify-content:space-between;align-items:center;margin-top:10px;padding-top:14px;border-top:2px solid var(--line)}
+  .vc-doc .net .k{font-family:var(--vc-font-display);font-weight:600;font-size:18px;color:var(--navy)}
+  .vc-doc .net .v{font-family:var(--vc-font-display);font-weight:700;font-size:26px;color:var(--green)}
+  .vc-doc .net .v.loss{color:var(--red)}
+  .vc-doc .roi-be{margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.25);font-size:15px;font-weight:600}
+  .vc-doc .roi-be b{font-family:var(--vc-font-display);font-size:22px}
 
-  .cta{display:block;width:100%;text-align:center;margin-top:20px;background:var(--teal);color:#fff;font-family:inherit;font-weight:800;font-size:16px;padding:16px;border:none;border-radius:14px;cursor:pointer;text-decoration:none;transition:.16s}
-  .cta:hover{background:var(--teal-dark);transform:translateY(-1px)}
-  .cta.gold{background:var(--gold)}
-  .cta.gold:hover{background:#b8985293}
+  .vc-doc .cta{display:block;width:100%;text-align:center;margin-top:20px;background:var(--teal);color:#fff;font-family:inherit;font-weight:800;font-size:16px;padding:16px;border:none;border-radius:14px;cursor:pointer;text-decoration:none;transition:.16s}
+  .vc-doc .cta:hover{background:var(--teal-dark);transform:translateY(-1px)}
 
-  .stack{display:flex;flex-direction:column;gap:24px}
-  .warn{display:none;margin-top:10px;padding:10px 12px;border-radius:10px;background:rgba(192,73,43,.08);color:var(--red);font-size:13px;font-weight:600;line-height:1.45}
-  .warn.on{display:block}
-  .note{font-size:12px;color:var(--muted);line-height:1.55;margin-top:18px;padding:0 2px}
-  .note b{color:var(--navy)}
-
-  footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;font-size:13px;color:var(--muted)}
-  footer a{color:var(--teal);text-decoration:none;font-weight:600}
+  .vc-doc .stack{display:flex;flex-direction:column;gap:24px}
+  .vc-doc .warn{display:none;margin-top:10px;padding:10px 12px;border-radius:10px;background:rgba(192,73,43,.08);color:var(--red);font-size:13px;font-weight:600;line-height:1.45}
+  .vc-doc .warn.on{display:block}
+  .vc-doc .note{font-size:12px;color:var(--muted);line-height:1.55;margin-top:18px;padding:0 2px}
+  .vc-doc .note b{color:var(--navy)}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <div class="topbar">
-    <a class="brand" id="homeLink" href="/" aria-label="VozClinic, inicio"><img src="/brand/vozclinic-logo-color.svg" alt="VozClinic" width="660" height="170"></a>
-    <div class="lang">
-      <button id="es" class="on" onclick="setLang('es')">ES</button>
-      <button id="en" onclick="setLang('en')">EN</button>
-    </div>
-  </div>
+<!--vc:header-->
+
+<div class="vc-doc">
+<main class="wrap">
 
   <div class="hero">
     <span class="eyebrow" data-i="eyebrow">Calculadora de ROI</span>
@@ -252,16 +229,16 @@
         <div class="line"><span class="k" data-i="t1">Ingreso recuperado y ahorro al año</span><span class="v navy" id="tSave"></span></div>
         <div class="line"><span class="k" data-i="t2">Costo anual de VozClinic</span><span class="v neg" id="tCost"></span></div>
         <div class="net"><span class="k" data-i="t3">Diferencia neta al año</span><span class="v" id="tNet"></span></div>
-        <a class="cta gold" id="ctaBtn" href="https://www.vozclinic.com/agendar-demo/" target="_blank" rel="noopener" data-i="cta">Agenda una demo →</a>
+        <a class="cta" id="ctaBtn" href="https://www.vozclinic.com/agendar-demo/" target="_blank" rel="noopener" data-i="cta">Agenda una demo →</a>
         <p class="note" data-i="note">Estimaciones ilustrativas con valores conservadores. Tus citas salen de las llamadas y mensajes que sí contestas; esa es tu tasa de cita. Las citas perdidas son las que no contestas multiplicadas por esa misma tasa. Sofía contesta todas las llamadas y mensajes, así que esas citas se recuperan; como algunos de esos pacientes también faltarían, aplicamos tu tasa de inasistencia. Los recordatorios cuentan solo como tiempo de personal (citas al mes × minutos por recordatorio); no sumamos la posible reducción de inasistencias, para que el cálculo sea conservador. El valor de la cita es ingreso, no utilidad. Si parte de tus citas viene de seguimientos en consulta, baja «Citas al mes». Ajusta los valores a tu clínica. Precios de lista: Esencial $299, Profesional $599, Avanzado $1,499 USD/mes.</p>
       </div>
     </div>
   </div>
 
-  <footer>
-    <span data-i="footer">VozClinic · Hecho en Tijuana</span> · <a href="https://www.vozclinic.com" target="_blank" rel="noopener">vozclinic.com</a> · <a href="https://wa.me/526633154686" target="_blank" rel="noopener">WhatsApp +52 663 315 4686</a>
-  </footer>
+</main>
 </div>
+
+<!--vc:footer-->
 
 <script>
 /* ---------- Pricing (real VozClinic tiers, USD/mo) ---------- */
@@ -352,11 +329,6 @@ function pickPlan(id){planId=id;buildPlans();calc();}
 function setLang(l){
   lang=l;
   document.documentElement.lang=l;
-  $('es').classList.toggle('on',l==='es');
-  $('en').classList.toggle('on',l==='en');
-  // Logo links back to the landing page in the active language.
-  $('homeLink').setAttribute('href', l==='en' ? '/en/' : '/');
-  $('homeLink').setAttribute('aria-label', l==='en' ? 'VozClinic, home' : 'VozClinic, inicio');
   document.querySelectorAll('[data-i]').forEach(el=>{
     const v=T[l][el.getAttribute('data-i')];
     if(typeof v==='string') el.textContent=v;

@@ -189,11 +189,11 @@
   "rewrites": [
     {
       "source": "/en/calculadora",
-      "destination": "/calculadora/index.html"
+      "destination": "/en/calculadora/index.html"
     },
     {
       "source": "/en/calculadora/",
-      "destination": "/calculadora/index.html"
+      "destination": "/en/calculadora/index.html"
     }
   ]
 }
