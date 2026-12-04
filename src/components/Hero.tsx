@@ -8,11 +8,11 @@ export default function Hero() {
 
   return (
     <section
-      className="relative min-h-screen flex items-center bg-offwhite overflow-hidden pt-32 sm:pt-36"
+      className="relative lg:min-h-screen flex items-center bg-offwhite overflow-hidden pt-24 sm:pt-36"
       aria-label="Hero"
     >
 
-      <div className="section-container w-full py-16 lg:py-24">
+      <div className="section-container w-full py-6 sm:py-16 lg:py-24">
         <div className="flex flex-col lg:flex-row items-center justify-center gap-10 lg:gap-10 max-w-6xl mx-auto">
           {/* Left — copy */}
           <div className="flex-1 max-w-2xl text-center lg:text-left">
@@ -23,7 +23,7 @@ export default function Hero() {
             </h1>
 
             {/* Subheadline */}
-            <p className="text-xl sm:text-2xl text-gray-700 leading-relaxed mb-8 font-body text-pretty">
+            <p className="text-lg sm:text-2xl text-gray-700 leading-relaxed mb-6 sm:mb-8 font-body text-pretty">
               {t(hero.sub)}
             </p>
 
