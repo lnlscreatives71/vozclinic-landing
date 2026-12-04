@@ -30,7 +30,7 @@ export default function FounderNote() {
                 {/* Overlay label */}
                 <div className="absolute bottom-0 left-0 right-0 rounded-b-lg px-3 py-2 text-center bg-charcoal/75">
                   <p className="text-white text-xs font-semibold">Lainie Mayfield</p>
-                  <p className="text-white/70 text-[10px]">Tijuana, BC</p>
+                  <p className="text-white text-[10px]">Tijuana, BC</p>
                 </div>
               </div>
 
