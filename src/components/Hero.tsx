@@ -49,9 +49,22 @@ export default function Hero() {
             </p>
           </div>
 
-          {/* Right — phone mockup */}
-          <div className="relative shrink-0 w-full max-w-[300px] lg:max-w-[340px]">
-            <PhoneMockup />
+          {/* Right: Sofía beside the phone mockup (Sofía shows from lg up) */}
+          <div className="relative shrink-0 flex items-end justify-center">
+            <img
+              src="/img/sofia-480.webp"
+              srcSet="/img/sofia-480.webp 480w, /img/sofia-960.webp 960w"
+              sizes="260px"
+              width={480}
+              height={851}
+              loading="lazy"
+              decoding="async"
+              alt={lang === 'es' ? 'Sofía, la recepcionista de VozClinic' : "Sofía, VozClinic's receptionist"}
+              className="hidden lg:block w-[220px] xl:w-[260px] h-auto -mr-4 xl:-mr-6 select-none"
+            />
+            <div className="relative z-10 w-full max-w-[300px] lg:max-w-[340px]">
+              <PhoneMockup />
+            </div>
           </div>
         </div>
       </div>

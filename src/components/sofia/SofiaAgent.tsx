@@ -328,6 +328,16 @@ export default function SofiaAgent() {
     >
       <div className="section-container relative">
         <div className="max-w-2xl mx-auto text-center mb-10 sm:mb-12">
+          <img
+            src="/img/sofia-bust-160.webp"
+            srcSet="/img/sofia-bust-160.webp 1x, /img/sofia-bust-320.webp 2x"
+            width={160}
+            height={160}
+            loading="lazy"
+            decoding="async"
+            alt={t({ es: 'Sofía, la recepcionista de VozClinic', en: "Sofía, VozClinic's receptionist" })}
+            className="block mx-auto mb-6 w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-teal/20 border-2 border-teal/50"
+          />
           <span className="inline-flex items-center gap-2 bg-teal/20 text-teal-light text-sm font-bold px-4 py-1.5 rounded-full mb-6 border border-teal/40 tracking-wide uppercase">
             {t({ es: 'Demostración en vivo', en: 'Live demo' })}
           </span>
