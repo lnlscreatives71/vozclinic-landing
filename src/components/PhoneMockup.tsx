@@ -109,7 +109,7 @@ export default function PhoneMockup() {
       </div>
 
       {/* Floating badge: 24/7 */}
-      <div className="absolute -right-6 bottom-28 bg-teal-dark rounded-lg px-3 py-2 shadow-float" style={{ minWidth: 108 }}>
+      <div className="absolute -left-8 bottom-4 bg-teal-dark rounded-lg px-3 py-2 shadow-float" style={{ minWidth: 108 }}>
         <p className="text-white text-[12px] font-bold leading-none">24/7 Activo</p>
         <p className="text-white text-[11px] mt-1 leading-none">sin días libres</p>
       </div>
