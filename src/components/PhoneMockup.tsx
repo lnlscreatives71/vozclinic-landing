@@ -4,7 +4,7 @@ import Icon from './Icon';
    own greens. Every text size is 11px or more and every text color passes
    WCAG AA (4.5:1) on the surface it sits on. Copy is unchanged. */
 
-const SCREEN_H = 600;
+const SCREEN_H = 632;
 const HEADER_H = 84;
 const INPUT_H = 52;
 
