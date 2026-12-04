@@ -27,8 +27,8 @@ export default function App({ initialLang = 'es' }: { initialLang?: Lang }) {
       <div className="min-h-screen font-body">
         <TopBar />
         <main>
-          <SofiaAgent />
           <Hero />
+          <SofiaAgent />
           <PainPoints />
           <HowItWorks />
           <Features />
