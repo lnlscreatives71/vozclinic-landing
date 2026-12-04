@@ -64,7 +64,7 @@ export default function PhoneMockup() {
           </div>
 
           {/* Chat messages */}
-          <div className="p-3 space-y-2.5 overflow-hidden" style={{ height: SCREEN_H - HEADER_H - INPUT_H }}>
+          <div className="p-3 space-y-2.5 overflow-y-auto" style={{ height: SCREEN_H - HEADER_H - INPUT_H }}>
             <div className="flex justify-center">
               <span className="text-[11px] font-semibold text-gray-600 bg-white border border-gray-200 rounded-full px-3 py-0.5">
                 HOY · 10:47 PM
