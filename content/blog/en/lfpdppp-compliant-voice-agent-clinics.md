@@ -93,7 +93,7 @@ HIPAA is a US law, and VozClinic is built for clinics operating in Mexico under 
 
 ## VozClinic is available now
 
-VozClinic is available now. Book a 25-minute demo. Sign up in December and there's no setup fee ($399 USD). See exactly how the agent captures consent, works under your privacy notice, and logs every conversation at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic is available now. Book a 25-minute demo. See exactly how the agent captures consent, works under your privacy notice, and logs every conversation at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
 [Book a demo →](/book-demo/)
 
