@@ -15,17 +15,22 @@ import { featurePages } from './manifest';
 
 type B = { es: string; en: string };
 
+// `pageId` is the page's id in manifest.ts, so the header's ES/EN toggle
+// links to this page's own translation instead of the home page.
 export function FeaturePageShell({
   initialLang,
+  pageId,
   children,
 }: {
   initialLang: Lang;
+  pageId: string;
   children: ReactNode;
 }) {
+  const page = featurePages.find((p) => p.id === pageId);
   return (
     <LangProvider initialLang={initialLang}>
       <div className="min-h-screen font-body">
-        <TopBar />
+        <TopBar langHrefs={page?.path} />
         <main>{children}</main>
         <FloatingWhatsApp />
         <Footer />

@@ -6,6 +6,7 @@ import FloatingWhatsApp from '../components/FloatingWhatsApp';
 import Footer from '../components/Footer';
 import { bookDemoUrl, calculatorUrl } from '../utils/links';
 import { MoreFeatures } from './featureShared';
+import { featurePages } from './manifest';
 
 // Flagship feature page: the AI voice & WhatsApp receptionist. Rendered as an
 // integrated, prerendered route (see routes.tsx + manifest.ts). Pre-launch, so
@@ -189,7 +190,7 @@ export default function FeatureReceptionist({ initialLang = 'es' }: { initialLan
   return (
     <LangProvider initialLang={initialLang}>
       <div className="min-h-screen font-body">
-        <TopBar />
+        <TopBar langHrefs={featurePages.find((p) => p.id === 'feature-receptionist')?.path} />
         <main>
           <Hero />
           <Capabilities />

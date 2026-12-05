@@ -19,7 +19,7 @@ import { onboardingSteps, pricingAnswer, fitFaq } from './featureContent';
 
 export default function DentalAnsweringService({ initialLang = 'es' }: { initialLang?: Lang }) {
   return (
-    <FeaturePageShell initialLang={initialLang}>
+    <FeaturePageShell initialLang={initialLang} pageId="lp-dental-answering">
       <FeatureHero
         kicker={{ es: 'Servicio de contestación dental', en: 'Dental answering service' }}
         title={{ es: 'El servicio de contestación dental que', en: 'The dental answering service that' }}

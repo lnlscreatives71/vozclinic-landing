@@ -14,7 +14,7 @@ import {
 
 export default function FeatureCommunication({ initialLang = 'es' }: { initialLang?: Lang }) {
   return (
-    <FeaturePageShell initialLang={initialLang}>
+    <FeaturePageShell initialLang={initialLang} pageId="feature-communication">
       <FeatureHero
         image={{
           src: '/feature-comunicacion.webp',

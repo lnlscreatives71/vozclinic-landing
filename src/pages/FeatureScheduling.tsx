@@ -14,7 +14,7 @@ import {
 
 export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?: Lang }) {
   return (
-    <FeaturePageShell initialLang={initialLang}>
+    <FeaturePageShell initialLang={initialLang} pageId="feature-scheduling">
       <FeatureHero
         image={{
           src: '/feature-agenda.webp',

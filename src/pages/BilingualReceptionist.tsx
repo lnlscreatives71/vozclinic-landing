@@ -19,7 +19,7 @@ import { onboardingSteps, pricingAnswer, fitFaq } from './featureContent';
 
 export default function BilingualReceptionist({ initialLang = 'es' }: { initialLang?: Lang }) {
   return (
-    <FeaturePageShell initialLang={initialLang}>
+    <FeaturePageShell initialLang={initialLang} pageId="lp-bilingual-receptionist">
       <FeatureHero
         kicker={{ es: 'Recepcionista virtual bilingüe', en: 'Bilingual virtual receptionist' }}
         title={{
