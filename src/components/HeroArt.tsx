@@ -50,11 +50,11 @@ export default function HeroArt({
 }) {
   const { t } = useLang();
   return (
-    <div className="relative mx-auto max-w-5xl">
+    <div className="relative mx-auto max-w-3xl">
       <img
         src={`/img/hero/${name}-1536.webp`}
         srcSet={`/img/hero/${name}-768.webp 768w, /img/hero/${name}-1536.webp 1536w`}
-        sizes="(min-width: 1024px) 1024px, 100vw"
+        sizes="(min-width: 768px) 768px, 100vw"
         width={1536}
         height={1024}
         alt={t(alt)}
