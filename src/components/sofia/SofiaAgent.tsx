@@ -15,7 +15,7 @@ const tokenSource = TokenSource.endpoint('/api/livekit-token');
 
 // VozClinic teal so the orb is on-brand (was LiveKit's default cyan #1FD5F9).
 const AURA_COLOR = '#008080';
-const AURA_CLASS = 'aspect-square size-auto w-full max-w-sm mx-auto';
+const AURA_CLASS = 'aspect-square size-auto w-full max-w-[240px] sm:max-w-[280px] mx-auto';
 
 /** The live orb: reads agent state + audio from session context. */
 function LiveOrb({ onEnd }: { onEnd: () => void }) {
@@ -324,7 +324,7 @@ export default function SofiaAgent() {
     <section
       id="sofia"
       aria-labelledby="sofia-title"
-      className="relative bg-charcoal text-white pt-32 sm:pt-40 pb-20 sm:pb-28 overflow-hidden"
+      className="relative bg-charcoal text-white py-20 sm:py-28 overflow-hidden scroll-mt-20"
     >
       <div className="section-container relative">
         <div className="max-w-2xl mx-auto text-center mb-10 sm:mb-12">
@@ -341,12 +341,9 @@ export default function SofiaAgent() {
           <span className="inline-flex items-center gap-2 bg-teal/20 text-teal-light text-sm font-bold px-4 py-1.5 rounded-full mb-6 border border-teal/40 tracking-wide uppercase">
             {t({ es: 'Demostración en vivo', en: 'Live demo' })}
           </span>
-          {/* Not a heading: this demo sits above the hero, and the page's one
-              H1 (the tagline in Hero) must be the first heading. The section
-              is still named by this line through aria-labelledby. */}
-          <p id="sofia-title" className="font-display text-4xl sm:text-5xl font-semibold leading-tight mb-5">
+          <h2 id="sofia-title" className="font-display text-4xl sm:text-5xl font-semibold leading-tight mb-5">
             {t({ es: 'Habla con Sofía ahora mismo', en: 'Talk to Sofía right now' })}
-          </p>
+          </h2>
           <p className="text-lg sm:text-xl text-gray-300 leading-relaxed">
             {t({
               es: 'Tu recepcionista con IA, en vivo. Pulsa para hablar: responde en segundos, en español o inglés.',
