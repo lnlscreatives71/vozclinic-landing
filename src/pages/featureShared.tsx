@@ -173,7 +173,7 @@ export function CapabilitiesSection({
               }
             >
               {it.visual ? (
-                <div className="mb-5">{it.visual}</div>
+                <div className="mb-5 sm:min-h-[172px] flex flex-col justify-center">{it.visual}</div>
               ) : (
                 <div
                   className={`w-11 h-11 grid place-items-center rounded-lg mb-4 ${
@@ -235,7 +235,7 @@ export function StepsSection({
                 {i + 1}
               </div>
               <div className={s.visual ? 'flex-1' : 'flex-1 bg-offwhite border border-gray-200 rounded-lg p-5'}>
-              {s.visual && <div className="mb-4">{s.visual}</div>}
+              {s.visual && <div className="mb-4 sm:min-h-[140px] flex flex-col justify-center">{s.visual}</div>}
               <h3 className="font-semibold text-charcoal mb-1.5">{t(s.t)}</h3>
               <p className="text-gray-600 text-sm leading-relaxed">{t(s.d)}</p>
               </div>
