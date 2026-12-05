@@ -51,7 +51,7 @@ function ChatCard({ messages, channel }: { messages: SceneMessage[]; channel: B 
           <p className="text-white text-[11px] mt-0.5">{t(channel)}</p>
         </div>
       </div>
-      <div className="p-3 space-y-2.5">
+      <div className="p-3 pb-9 sm:pb-3 space-y-2.5">
         {messages.map((m, i) => (
           <Bubble key={i} from={m.from} time={m.time}>
             {t(m.text)}
@@ -87,9 +87,10 @@ function FloatCard({ card }: { card: SceneCard }) {
   );
 }
 
-// Chat on the left, the result of the conversation floating over its lower
-// right corner. Below sm the card stacks under the chat, overlapping it
-// slightly, so nothing is positioned outside the column (no sideways scroll).
+// Chat on the left, the result of the conversation floating at its lower
+// right, overlapping only the chat's padding so no message is covered. Below
+// sm the card stacks under the chat, over the chat's extra bottom padding, so
+// nothing is positioned outside the column (no sideways scroll).
 export default function FeatureScene({
   label,
   channel,
@@ -103,11 +104,11 @@ export default function FeatureScene({
 }) {
   const { t } = useLang();
   return (
-    <div role="img" aria-label={t(label)} className="relative mx-auto w-full max-w-xl select-none">
-      <div className="sm:w-[78%]">
+    <div role="img" aria-label={t(label)} className="relative mx-auto w-full max-w-2xl select-none">
+      <div className="sm:w-[66%]">
         <ChatCard messages={messages} channel={channel} />
       </div>
-      <div className="relative -mt-6 ml-auto w-[82%] sm:absolute sm:mt-0 sm:right-0 sm:bottom-6 sm:w-60">
+      <div className="relative -mt-6 ml-auto w-[82%] sm:absolute sm:mt-0 sm:right-0 sm:bottom-8 sm:w-60">
         <FloatCard card={card} />
       </div>
     </div>
