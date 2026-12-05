@@ -68,9 +68,10 @@ function walk(p, out) {
 // non-& character before the # and 3, 4, 6 or 8 hex digits after it.
 const HEX = /(^|[^\w&/=?])(#(?:[0-9a-fA-F]{8}|[0-9a-fA-F]{6}|[0-9a-fA-F]{3,4}))(?![0-9a-zA-Z_-])/g;
 // Matched against the whole file, so a value that starts on the next line is
-// still read. Groups: font-family, fontFamily (JS), font-[…] (Tailwind),
+// still read. A value stops at ; } < > or an unquoted quote mark, so one
+// inline style can't swallow the next element's. Groups: font-family, fontFamily (JS), font-[…] (Tailwind),
 // font shorthand.
-const FONT_DECL = /font-family\s*:\s*([^;}]+)|fontFamily\s*:\s*['"`]([^'"`]+)['"`]|\bfont-\[([^\]\s]+)\]|(?<![\w-])font\s*:\s*([^;}]+)/g;
+const FONT_DECL = /font-family\s*:\s*((?:"[^"\n]*"|'[^'\n]*'|[^;}"'<>`])+)|fontFamily\s*:\s*['"`]([^'"`]+)['"`]|\bfont-\[([^\]\s]+)\]|(?<![\w-])font\s*:\s*((?:"[^"\n]*"|'[^'\n]*'|[^;}"'<>`])+)/g;
 
 // The family list of a `font` shorthand is everything after the size
 // (`700 16px/1.4 "DM Sans", sans-serif`). Keywords like inherit have none.

@@ -23,6 +23,11 @@ test('catches off-brand fonts in every declaration form', () => {
   assert.ok(flags('a{font-family:\n  Inter, sans-serif;}'), 'multi-line font-family');
   assert.ok(flags('a{font: 700 16px/1.4 "Inter", sans-serif}'), 'font shorthand');
   assert.ok(flags('<p style="font-family: Geist">x</p>'), 'inline style');
+  assert.ok(
+    flags('<p style="font-family: DM Sans">ok</p>\n<p style="font-family: Inter">bad</p>'),
+    'off-brand style after an allowed one',
+  );
+  assert.ok(flags("<p style=\"font-family: 'DM Sans', Inter\">x</p>"), 'quoted family then off-brand');
   assert.ok(flags('const s = { fontFamily: "Syne" };'), 'fontFamily');
   assert.ok(flags('<b className="font-[Inter]">'), 'Tailwind font-[…]');
   assert.ok(flags('<link href="https://fonts.googleapis.com/css2?family=Inter">'), 'Google Fonts');
