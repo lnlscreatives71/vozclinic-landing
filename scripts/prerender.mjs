@@ -154,7 +154,18 @@ for (const page of featurePages) {
     const rel = page.path[lang].replace(/^\/+/, '').replace(/\/+$/, '');
     const outPath = path.join(clientDist, rel, 'index.html');
     await fs.mkdir(path.dirname(outPath), { recursive: true });
-    await fs.writeFile(outPath, featureHtml(page, lang), 'utf-8');
+    const html = featureHtml(page, lang);
+    // Guard: the header's language toggle (desktop and mobile menu) must link
+    // to this page's own translation, not to the home pages.
+    const other = lang === 'es' ? 'en' : 'es';
+    const toggle = `href="${page.path[other]}" hrefLang="${other}"`;
+    const toggles = html.split(toggle).length - 1;
+    if (toggles < 2) {
+      throw new Error(
+        `/${rel}/ (${lang}): expected the desktop and mobile language toggles to link to ${page.path[other]}, found ${toggles}`,
+      );
+    }
+    await fs.writeFile(outPath, html, 'utf-8');
     console.log(`✓ Prerendered /${rel}/ (${lang})`);
   }
 }
