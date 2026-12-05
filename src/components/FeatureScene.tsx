@@ -102,15 +102,28 @@ export default function FeatureScene({
   messages: SceneMessage[];
   card: SceneCard;
 }) {
-  const { t } = useLang();
+  const { lang, t } = useLang();
   return (
-    <div role="img" aria-label={t(label)} className="relative mx-auto w-full max-w-2xl select-none">
+    <div className="flex items-end justify-center">
+    <div role="img" aria-label={t(label)} className="relative w-full max-w-2xl select-none">
       <div className="sm:w-[66%]">
         <ChatCard messages={messages} channel={channel} />
       </div>
       <div className="relative -mt-6 ml-auto w-[82%] sm:absolute sm:mt-0 sm:right-0 sm:bottom-8 sm:w-60">
         <FloatCard card={card} />
       </div>
+    </div>
+      {/* Sofía beside the scene from lg up, facing the chat (she faces left) */}
+      <img
+        src="/img/sofia-480.webp"
+        srcSet="/img/sofia-480.webp 480w, /img/sofia-960.webp 960w"
+        sizes="200px"
+        width={480}
+        height={851}
+        decoding="async"
+        alt={lang === 'es' ? 'Sofía, la recepcionista de VozClinic' : "Sofía, VozClinic's receptionist"}
+        className="hidden lg:block w-[200px] h-auto ml-6 shrink-0 select-none"
+      />
     </div>
   );
 }

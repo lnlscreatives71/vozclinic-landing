@@ -9,6 +9,7 @@ import {
   FeatureCTA,
 } from './featureShared';
 import FeatureScene from '../components/FeatureScene';
+import { agendaCapabilityVisuals, agendaStepVisuals } from './agendaVisuals';
 
 // Feature page: scheduling & reminders. Prerendered bilingual route
 // (/funciones/agenda/, /en/features/scheduling/), see manifest.ts + routes.tsx.
@@ -88,6 +89,7 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
         items={[
           {
             icon: 'calendar-days',
+            visual: agendaCapabilityVisuals.books,
             t: { es: 'Agenda directo en tu calendario', en: 'Books straight into your calendar' },
             d: {
               es: 'Revisa disponibilidad real y confirma la cita en el momento, sin idas y vueltas.',
@@ -96,6 +98,7 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
           },
           {
             icon: 'compass',
+            visual: agendaCapabilityVisuals.qualifies,
             t: { es: 'Califica antes de agendar', en: 'Qualifies before booking' },
             d: {
               es: 'Pregunta lo esencial: tratamiento, urgencia e idioma, antes de apartar el espacio.',
@@ -104,6 +107,7 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
           },
           {
             icon: 'bell-ring',
+            visual: agendaCapabilityVisuals.reminders,
             t: { es: 'Recordatorios con respuesta', en: 'Reminders patients can answer' },
             d: {
               es: 'No es un mensaje de una sola vía: el paciente confirma, mueve su cita o pregunta ahí mismo.',
@@ -112,6 +116,7 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
           },
           {
             icon: 'calendar-clock',
+            visual: agendaCapabilityVisuals.reschedules,
             t: { es: 'Reagenda y cancelaciones', en: 'Reschedules & cancellations' },
             d: {
               es: 'Mueve citas, confirma cambios y avisa a tu equipo sin que nadie levante el teléfono.',
@@ -120,6 +125,7 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
           },
           {
             icon: 'calendar-plus',
+            visual: agendaCapabilityVisuals.fillsGaps,
             t: { es: 'Llena los huecos', en: 'Fills the gaps' },
             d: {
               es: 'Cuando alguien cancela, Sofía ofrece el espacio a quien está esperando una cita.',
@@ -128,6 +134,7 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
           },
           {
             icon: 'message-circle',
+            visual: agendaCapabilityVisuals.sameDay,
             t: { es: 'Confirmaciones el mismo día', en: 'Same-day confirmations' },
             d: {
               es: 'Un toque final antes de la cita para que tu agenda del día sea la agenda real.',
@@ -145,6 +152,7 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
         }}
         steps={[
           {
+            visual: agendaStepVisuals[0],
             t: { es: 'Una semana antes', en: 'One week out' },
             d: {
               es: 'Recordatorio en el idioma del paciente, con opción de confirmar o mover la cita.',
@@ -152,6 +160,7 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
             },
           },
           {
+            visual: agendaStepVisuals[1],
             t: { es: 'Un día antes', en: 'One day out' },
             d: {
               es: 'Confirmación final. Si el paciente cancela, Sofía ofrece el espacio a alguien más.',
@@ -159,6 +168,7 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
             },
           },
           {
+            visual: agendaStepVisuals[2],
             t: { es: 'Después de la cita', en: 'After the visit' },
             d: {
               es: 'Seguimiento y, cuando toca, la siguiente cita queda propuesta antes de que se olvide.',
