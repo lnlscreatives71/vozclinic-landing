@@ -8,6 +8,8 @@ import {
   MoreFeatures,
   FeatureCTA,
 } from './featureShared';
+import HeroArt from '../components/HeroArt';
+import { practiceVisuals } from './solutionsVisuals';
 
 // Solutions by practice type: dental, med spa, cosmetic surgery, fertility. Prerendered
 // bilingual route (/soluciones/, /en/solutions/), see manifest.ts + routes.tsx.
@@ -92,28 +94,32 @@ const practices: Practice[] = [
 function PracticeBlocks() {
   const { t } = useLang();
   return (
-    <section className="bg-offwhite py-24">
+    <section className="bg-charcoal py-24">
       <div className="section-container">
         <div className="text-center max-w-2xl mx-auto mb-14">
-          <span className="text-teal text-xs font-bold tracking-widest uppercase">
+          <span className="text-teal-light text-xs font-bold tracking-widest uppercase">
             {t({ es: 'Por tipo de práctica', en: 'By practice type' })}
           </span>
-          <h2 className="font-display text-3xl sm:text-4xl font-bold text-charcoal mt-3 leading-tight">
+          <h2 className="font-display text-3xl sm:text-4xl font-bold text-white mt-3 leading-tight">
             {t({ es: 'La misma Sofía, entrenada en lo tuyo', en: 'The same Sofía, trained on your work' })}
           </h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {practices.map((p, i) => (
-            <div key={i} className="bg-white border border-gray-100 rounded-lg p-7 flex flex-col">
-              <div className="w-12 h-12 grid place-items-center rounded-lg bg-teal/10 text-teal mb-4">
-                <Icon name={p.icon} className="w-7 h-7" />
+            <div key={i} className="bg-charcoal-light border border-white/10 rounded-lg p-7 flex flex-col">
+              {/* What Sofía does for this practice, shown before it is described */}
+              <div className="mb-6 md:min-h-[156px] flex flex-col justify-center">{practiceVisuals[i]}</div>
+              <div className="flex items-center gap-3">
+                <span className="text-teal-light shrink-0">
+                  <Icon name={p.icon} className="w-6 h-6" />
+                </span>
+                <h3 className="font-display text-xl font-bold text-white">{t(p.name)}</h3>
               </div>
-              <h3 className="font-display text-xl font-bold text-charcoal">{t(p.name)}</h3>
-              <p className="text-gray-500 text-sm leading-relaxed mt-2 mb-5">{t(p.pain)}</p>
+              <p className="text-gray-300 text-sm leading-relaxed mt-2 mb-5">{t(p.pain)}</p>
               <ul className="space-y-2.5 mt-auto">
                 {p.points.map((pt, j) => (
-                  <li key={j} className="flex items-start gap-2.5 text-sm text-charcoal">
-                    <span className="text-teal font-bold shrink-0" aria-hidden="true">✓</span>
+                  <li key={j} className="flex items-start gap-2.5 text-sm text-gray-100">
+                    <span className="text-teal-light font-bold shrink-0" aria-hidden="true">✓</span>
                     <span>{t(pt)}</span>
                   </li>
                 ))}
@@ -121,7 +127,7 @@ function PracticeBlocks() {
               {p.link && (
                 <a
                   href={t(p.link.href)}
-                  className="text-teal text-sm font-semibold mt-5 inline-block underline-offset-2 hover:underline"
+                  className="text-teal-light text-sm font-semibold mt-5 inline-block underline-offset-2 hover:underline"
                 >
                   {t(p.link.label)}
                 </a>
@@ -138,15 +144,23 @@ export default function Solutions({ initialLang = 'es' }: { initialLang?: Lang }
   return (
     <FeaturePageShell initialLang={initialLang} pageId="solutions">
       <FeatureHero
-        image={{
-          src: '/feature-soluciones.webp',
-          width: 1536,
-          height: 1024,
-          alt: {
-            es: 'Sofía, la recepcionista de IA de VozClinic, conectada a una clínica dental, un medspa y un quirófano de cirugía cosmética',
-            en: 'Sofía, VozClinic’s AI receptionist, connected to a dental clinic, a med spa, and a cosmetic surgery suite',
-          },
-        }}
+        scene={
+          <HeroArt
+            name="soluciones"
+            alt={{
+              es: 'Ilustración: Sofía, la recepcionista de VozClinic, recibe a una clienta en la recepción de un medspa',
+              en: 'Illustration: Sofía, VozClinic’s receptionist, welcomes a client at a med spa front desk',
+            }}
+            cardSide="right"
+            card={{
+              icon: 'sparkles',
+              label: { es: 'Medspa · Retoque', en: 'Med spa · Touch-up' },
+              title: { es: 'Jueves 5:00 PM · Retoque', en: 'Thursday 5:00 PM · Touch-up' },
+              detail: { es: 'Clienta frecuente', en: 'Returning client' },
+              status: { es: 'Agendado', en: 'Booked' },
+            }}
+          />
+        }
         kicker={{ es: 'Soluciones', en: 'Solutions' }}
         title={{
           es: 'Sofía habla el idioma',

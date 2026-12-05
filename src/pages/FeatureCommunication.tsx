@@ -8,6 +8,8 @@ import {
   MoreFeatures,
   FeatureCTA,
 } from './featureShared';
+import HeroArt from '../components/HeroArt';
+import { communicationCapabilityVisuals as cv, communicationStepVisuals } from './communicationVisuals';
 
 // Feature page: patient communication & reactivation. Prerendered bilingual
 // route (/funciones/comunicacion/, /en/features/communication/).
@@ -16,15 +18,23 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
   return (
     <FeaturePageShell initialLang={initialLang} pageId="feature-communication">
       <FeatureHero
-        image={{
-          src: '/feature-comunicacion.webp',
-          width: 1200,
-          height: 896,
-          alt: {
-            es: 'Sofía, la recepcionista de IA de VozClinic, conectada a la reactivación de listas, el recall, los seguimientos, las promociones y el reporte semanal, en español e inglés',
-            en: 'Sofía, VozClinic’s AI receptionist, connected to list reactivation, recall, follow-ups, promotions, and the weekly report, in Spanish and English',
-          },
-        }}
+        scene={
+          <HeroArt
+            name="comunicacion"
+            alt={{
+              es: 'Ilustración: Sofía, la recepcionista de VozClinic, envía mensajes a pacientes desde su computadora',
+              en: 'Illustration: Sofía, VozClinic’s receptionist, sends messages to patients from her laptop',
+            }}
+            cardSide="left"
+            card={{
+              icon: 'repeat',
+              label: { es: 'Reactivación', en: 'Reactivation' },
+              title: { es: 'Sábado 11:00 AM · Limpieza', en: 'Saturday 11:00 AM · Cleaning' },
+              detail: { es: 'Última visita: hace 14 meses', en: 'Last visit: 14 months ago' },
+              status: { es: 'De vuelta en la agenda', en: 'Back on the calendar' },
+            }}
+          />
+        }
         kicker={{ es: 'Comunicación y reactivación', en: 'Communication & reactivation' }}
         title={{
           es: 'Cada paciente escucha de ti',
@@ -43,6 +53,7 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
         ]}
       />
       <CapabilitiesSection
+        bg="dark"
         kicker={{ es: 'Qué hace Sofía', en: 'What Sofía does' }}
         title={{
           es: 'Tu lista de pacientes, trabajando de nuevo',
@@ -51,6 +62,7 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
         items={[
           {
             icon: 'repeat',
+            visual: cv.reactivation,
             t: { es: 'Reactivación de listas', en: 'List reactivation' },
             d: {
               es: 'Contacta a pacientes que no regresan y los vuelve a agendar, uno por uno.',
@@ -59,6 +71,7 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
           },
           {
             icon: 'bell-ring',
+            visual: cv.recall,
             t: { es: 'Recall de pacientes', en: 'Patient recall' },
             d: {
               es: 'Avisa a quien ya toca limpieza, retoque o revisión anual, y le propone fecha.',
@@ -67,6 +80,7 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
           },
           {
             icon: 'message-circle',
+            visual: cv.followUps,
             t: { es: 'Seguimientos post-cita', en: 'Post-visit follow-ups' },
             d: {
               es: 'Da seguimiento después del tratamiento y detecta a quien necesita atención.',
@@ -75,6 +89,7 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
           },
           {
             icon: 'gift',
+            visual: cv.promotions,
             t: { es: 'Promociones y campañas', en: 'Promotions & campaigns' },
             d: {
               es: 'Lanza una oferta, responde las dudas y agenda a quien dice que sí.',
@@ -83,6 +98,7 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
           },
           {
             icon: 'globe',
+            visual: cv.bilingual,
             t: { es: 'Bilingüe de verdad', en: 'Genuinely bilingual' },
             d: {
               es: 'Detecta el idioma del paciente y cambia a media conversación si hace falta.',
@@ -91,6 +107,7 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
           },
           {
             icon: 'trending-up',
+            visual: cv.weeklyReport,
             t: { es: 'Reporte semanal por WhatsApp', en: 'Weekly WhatsApp report' },
             d: {
               es: 'Cada semana te llega lo importante: quién respondió, quién agendó y quién pide a un humano.',
@@ -104,6 +121,7 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
         title={{ es: 'Así se reactiva una lista', en: 'How a list gets reactivated' }}
         steps={[
           {
+            visual: communicationStepVisuals[0],
             t: { es: 'Compartes tu lista', en: 'You share your list' },
             d: {
               es: 'Nos das tus pacientes inactivos o conectamos tu sistema de agenda.',
@@ -111,6 +129,7 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
             },
           },
           {
+            visual: communicationStepVisuals[1],
             t: { es: 'Sofía conversa', en: 'Sofía starts the conversation' },
             d: {
               es: 'Mensaje personalizado en el idioma del paciente, con tu tono y tus tratamientos.',
@@ -118,6 +137,7 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
             },
           },
           {
+            visual: communicationStepVisuals[2],
             t: { es: 'Tu agenda recibe', en: 'Your calendar fills' },
             d: {
               es: 'Quien dice que sí queda agendado. Quien pide a una persona pasa a tu equipo con contexto.',
