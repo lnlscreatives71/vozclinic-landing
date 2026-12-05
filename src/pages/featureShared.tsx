@@ -138,19 +138,21 @@ export function CapabilitiesSection({
   sub,
   items,
   bg = 'offwhite',
+  id,
 }: {
   kicker: B;
   title: B;
   sub?: B;
   items: CapabilityItem[];
   bg?: 'offwhite' | 'white' | 'dark';
+  id?: string;
 }) {
   const { t } = useLang();
   // 'dark' puts the section on the charcoal canvas (white headings, cards on
   // the dark surface) to break up the light page.
   const dark = bg === 'dark';
   return (
-    <section className={`${dark ? 'bg-charcoal' : bg === 'white' ? 'bg-white' : 'bg-offwhite'} py-24`}>
+    <section id={id} className={`${dark ? 'bg-charcoal' : bg === 'white' ? 'bg-white' : 'bg-offwhite'} py-24`}>
       <div className="section-container">
         <div className="text-center max-w-2xl mx-auto mb-14">
           <span className={`${dark ? 'text-teal-light' : 'text-teal'} text-xs font-bold tracking-widest uppercase`}>

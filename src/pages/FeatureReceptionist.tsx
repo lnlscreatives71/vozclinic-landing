@@ -5,7 +5,12 @@ import TopBar from '../components/TopBar';
 import FloatingWhatsApp from '../components/FloatingWhatsApp';
 import Footer from '../components/Footer';
 import { bookDemoUrl, calculatorUrl } from '../utils/links';
-import { MoreFeatures } from './featureShared';
+import { MoreFeatures, CapabilitiesSection, type CapabilityItem } from './featureShared';
+import FeatureScene from '../components/FeatureScene';
+import { agendaCapabilityVisuals as av } from './agendaVisuals';
+import { communicationCapabilityVisuals as cv } from './communicationVisuals';
+import { insuranceCapabilityVisuals as iv } from './insuranceVisuals';
+import { answersVisual } from './solutionsVisuals';
 import { featurePages } from './manifest';
 
 // Flagship feature page: the AI voice & WhatsApp receptionist. Rendered as an
@@ -17,19 +22,54 @@ function Hero() {
   return (
     <section className="relative bg-offwhite overflow-hidden pt-36 sm:pt-44 pb-20">
       <div className="section-container relative">
-        {/* Omnichannel orb: Sofía connected to every channel, in one image */}
-        <img
-          src="/sofia-hub.webp"
-          alt={t({
-            es: 'Sofía, la recepcionista de IA de VozClinic, conectada a WhatsApp, teléfono, Telegram, SMS y tu sitio web',
-            en: 'Sofía, VozClinic’s AI receptionist, connected to WhatsApp, phone, Telegram, SMS, and your website',
-          })}
-          width="1264"
-          height="848"
-          className="mx-auto w-full max-w-2xl lg:max-w-3xl h-auto select-none"
+        {/* Sofía answering a late-night call */}
+        <FeatureScene
+          label={{
+            es: 'Ejemplo: Sofía contesta una llamada a las 11:48 de la noche y agenda una cita de urgencia',
+            en: 'Example: Sofía answers a call at 11:48 at night and books an urgent visit',
+          }}
+          channel={{ es: 'Llamada de voz · Transcripción', en: 'Voice call · Transcript' }}
+          messages={[
+            {
+              from: 'patient',
+              time: '11:48 PM',
+              text: {
+                es: 'Hola, se me rompió un diente y mañana regreso a San Diego. ¿Me pueden ver temprano?',
+                en: 'Hi, I broke a tooth and I head back to San Diego tomorrow. Can you see me early?',
+              },
+            },
+            {
+              from: 'sofia',
+              time: '11:48 PM',
+              text: {
+                es: 'Lo siento mucho. Tengo mañana a las 8:30 AM con el Dr. Salas. ¿Le aparto el espacio?',
+                en: 'I’m so sorry. I have tomorrow at 8:30 AM with Dr. Salas. Shall I hold it for you?',
+              },
+            },
+            {
+              from: 'patient',
+              time: '11:49 PM',
+              text: { es: 'Sí, por favor.', en: 'Yes, please.' },
+            },
+            {
+              from: 'sofia',
+              time: '11:49 PM',
+              text: {
+                es: 'Listo. Le envío la ubicación por WhatsApp.',
+                en: 'Done. I’ll send you the location on WhatsApp.',
+              },
+            },
+          ]}
+          card={{
+            icon: 'phone',
+            label: { es: 'Llamada atendida · 11:48 PM', en: 'Call answered · 11:48 PM' },
+            title: { es: 'Mañana 8:30 AM · Urgencia dental', en: 'Tomorrow 8:30 AM · Dental urgency' },
+            detail: { es: 'Paciente de San Diego · Dr. Salas', en: 'Patient from San Diego · Dr. Salas' },
+            status: { es: 'Agendada', en: 'Booked' },
+          }}
         />
 
-        <div className="text-center max-w-3xl mx-auto mt-5">
+        <div className="text-center max-w-3xl mx-auto mt-12">
           {/* Intro line: the copy around the orb */}
           <p className="text-base sm:text-lg font-semibold text-teal mb-4">
             {t({
@@ -87,40 +127,25 @@ function Hero() {
 }
 
 function Capabilities() {
-  const { t } = useLang();
   const items = [
-    { icon: 'phone', t: { es: 'Contesta 24/7', en: 'Answers 24/7' }, d: { es: 'Cada llamada y mensaje, sin buzón y sin horario de oficina.', en: 'Every call and message, no voicemail and no office-hours gap.' } },
-    { icon: 'calendar-days', t: { es: 'Agenda citas', en: 'Books appointments' }, d: { es: 'Califica al paciente y agenda directo en tu calendario.', en: 'Qualifies the patient and books straight into your calendar.' } },
-    { icon: 'repeat', t: { es: 'Reactivación de listas', en: 'List reactivation' }, d: { es: 'Contacta a pacientes dormidos y los vuelve a agendar.', en: 'Reaches dormant patients and gets them booked again.' } },
-    { icon: 'bell-ring', t: { es: 'Recall de pacientes', en: 'Patient recall' }, d: { es: 'Avisa a quien ya toca limpieza, retoque o seguimiento.', en: 'Nudges anyone due for a cleaning, touch-up, or follow-up.' } },
-    { icon: 'message-circle', t: { es: 'Seguimientos post-cita', en: 'Post-appointment follow-ups' }, d: { es: 'Da seguimiento después del tratamiento, en su idioma.', en: 'Follows up after treatment, in the patient’s language.' } },
-    { icon: 'calendar-clock', t: { es: 'Reagenda y cancelaciones', en: 'Reschedules & cancellations' }, d: { es: 'Mueve, confirma y llena huecos sin llamadas manuales.', en: 'Moves, confirms, and fills gaps with no manual calls.' } },
-    { icon: 'gift', t: { es: 'Promociones y campañas', en: 'Promotions & campaigns' }, d: { es: 'Lanza una oferta, responde dudas y agenda a quien dice que sí.', en: 'Launches an offer, answers questions, and books the yeses.' } },
-    { icon: 'shield-check', t: { es: 'Verificación de seguros e intake', en: 'Insurance verification & intake' }, d: { es: 'Recopila datos y resuelve dudas de cobertura antes de la cita.', en: 'Collects details and clears coverage questions before the visit.' } },
-    { icon: 'globe', t: { es: 'Bilingüe de verdad', en: 'Genuinely bilingual' }, d: { es: 'Detecta el idioma y cambia a media conversación.', en: 'Detects the language and switches mid-conversation.' } },
-  ] satisfies ({ icon: IconName } & Record<string, unknown>)[];
+    { icon: 'phone', visual: answersVisual, t: { es: 'Contesta 24/7', en: 'Answers 24/7' }, d: { es: 'Cada llamada y mensaje, sin buzón y sin horario de oficina.', en: 'Every call and message, no voicemail and no office-hours gap.' } },
+    { icon: 'calendar-days', visual: av.books, t: { es: 'Agenda citas', en: 'Books appointments' }, d: { es: 'Califica al paciente y agenda directo en tu calendario.', en: 'Qualifies the patient and books straight into your calendar.' } },
+    { icon: 'repeat', visual: cv.reactivation, t: { es: 'Reactivación de listas', en: 'List reactivation' }, d: { es: 'Contacta a pacientes dormidos y los vuelve a agendar.', en: 'Reaches dormant patients and gets them booked again.' } },
+    { icon: 'bell-ring', visual: cv.recall, t: { es: 'Recall de pacientes', en: 'Patient recall' }, d: { es: 'Avisa a quien ya toca limpieza, retoque o seguimiento.', en: 'Nudges anyone due for a cleaning, touch-up, or follow-up.' } },
+    { icon: 'message-circle', visual: cv.followUps, t: { es: 'Seguimientos post-cita', en: 'Post-appointment follow-ups' }, d: { es: 'Da seguimiento después del tratamiento, en su idioma.', en: 'Follows up after treatment, in the patient’s language.' } },
+    { icon: 'calendar-clock', visual: av.reschedules, t: { es: 'Reagenda y cancelaciones', en: 'Reschedules & cancellations' }, d: { es: 'Mueve, confirma y llena huecos sin llamadas manuales.', en: 'Moves, confirms, and fills gaps with no manual calls.' } },
+    { icon: 'gift', visual: cv.promotions, t: { es: 'Promociones y campañas', en: 'Promotions & campaigns' }, d: { es: 'Lanza una oferta, responde dudas y agenda a quien dice que sí.', en: 'Launches an offer, answers questions, and books the yeses.' } },
+    { icon: 'shield-check', visual: iv.collects, t: { es: 'Verificación de seguros e intake', en: 'Insurance verification & intake' }, d: { es: 'Recopila datos y resuelve dudas de cobertura antes de la cita.', en: 'Collects details and clears coverage questions before the visit.' } },
+    { icon: 'globe', visual: cv.bilingual, t: { es: 'Bilingüe de verdad', en: 'Genuinely bilingual' }, d: { es: 'Detecta el idioma y cambia a media conversación.', en: 'Detects the language and switches mid-conversation.' } },
+  ] satisfies CapabilityItem[];
   return (
-    <section className="bg-offwhite py-24" id="capacidades">
-      <div className="section-container">
-        <div className="text-center max-w-2xl mx-auto mb-14">
-          <span className="text-teal text-xs font-bold tracking-widest uppercase">
-            {t({ es: 'Qué hace Sofía', en: 'What Sofía does' })}
-          </span>
-          <h2 className="font-display text-3xl sm:text-4xl font-bold text-charcoal mt-3 leading-tight">
-            {t({ es: 'Una recepcionista que nunca duerme', en: 'A receptionist that never sleeps' })}
-          </h2>
-        </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          {items.map((it, i) => (
-            <div key={i} className="bg-white border border-gray-100 rounded-lg p-6 hover:border-teal/30 transition-all">
-              <div className="w-11 h-11 grid place-items-center rounded-lg bg-teal/10 text-teal mb-4"><Icon name={it.icon} /></div>
-              <h3 className="font-semibold text-charcoal mb-1.5">{t(it.t)}</h3>
-              <p className="text-gray-500 text-sm leading-relaxed">{t(it.d)}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
+    <CapabilitiesSection
+      id="capacidades"
+      bg="dark"
+      kicker={{ es: 'Qué hace Sofía', en: 'What Sofía does' }}
+      title={{ es: 'Una recepcionista que nunca duerme', en: 'A receptionist that never sleeps' }}
+      items={items}
+    />
   );
 }
 

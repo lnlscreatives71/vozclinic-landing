@@ -8,6 +8,8 @@ import {
   MoreFeatures,
   FeatureCTA,
 } from './featureShared';
+import FeatureScene from '../components/FeatureScene';
+import { insuranceCapabilityVisuals as iv, insuranceStepVisuals } from './insuranceVisuals';
 
 // Feature page: insurance verification & intake, the cross-border edge.
 // Prerendered bilingual route (/funciones/seguros/, /en/features/insurance/).
@@ -18,15 +20,53 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
   return (
     <FeaturePageShell initialLang={initialLang} pageId="feature-insurance">
       <FeatureHero
-        image={{
-          src: '/feature-seguros.webp',
-          width: 1264,
-          height: 848,
-          alt: {
-            es: 'Sofía, la recepcionista de IA de VozClinic, conectada a la verificación de seguros, el intake, el expediente del paciente y pacientes de Estados Unidos',
-            en: 'Sofía, VozClinic’s AI receptionist, connected to insurance verification, intake, the patient file, and US patients',
-          },
-        }}
+        scene={
+          <FeatureScene
+            label={{
+              es: 'Ejemplo: un paciente de San Diego pregunta por su seguro a las 9 de la noche y Sofía arma su expediente',
+              en: 'Example: a patient in San Diego asks about insurance at 9 pm and Sofía builds the patient file',
+            }}
+            channel={{ es: 'WhatsApp · En línea', en: 'WhatsApp · Online' }}
+            messages={[
+              {
+                from: 'patient',
+                time: '9:04 PM',
+                text: {
+                  es: 'Hola, vivo en San Diego. ¿Aceptan mi seguro dental para un implante?',
+                  en: 'Hi, I live in San Diego. Do you take my dental insurance for an implant?',
+                },
+              },
+              {
+                from: 'sofia',
+                time: '9:04 PM',
+                text: {
+                  es: 'Aceptamos planes PPO. ¿Me comparte el nombre de su plan y su número de póliza?',
+                  en: 'We accept PPO plans. Could you share your plan name and policy number?',
+                },
+              },
+              {
+                from: 'patient',
+                time: '9:06 PM',
+                text: { es: 'Claro, aquí está la foto de mi tarjeta.', en: 'Sure, here’s a photo of my card.' },
+              },
+              {
+                from: 'sofia',
+                time: '9:06 PM',
+                text: {
+                  es: 'Gracias, ya quedó en su expediente. El equipo confirma su cobertura antes de la cita.',
+                  en: 'Thank you, it’s in your file. Our team confirms your coverage before the visit.',
+                },
+              },
+            ]}
+            card={{
+              icon: 'shield-check',
+              label: { es: 'Expediente · Paciente nuevo', en: 'Patient file · New patient' },
+              title: { es: 'Seguro e intake completos', en: 'Insurance and intake complete' },
+              detail: { es: 'Plan PPO dental · Póliza registrada', en: 'Dental PPO · Policy recorded' },
+              status: { es: 'Listo para la cita', en: 'Ready for the visit' },
+            }}
+          />
+        }
         kicker={{ es: 'Seguros e intake', en: 'Insurance & intake' }}
         title={{
           es: 'El papeleo listo',
@@ -48,6 +88,7 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
         ]}
       />
       <CapabilitiesSection
+        bg="dark"
         kicker={{ es: 'Qué hace Sofía', en: 'What Sofía does' }}
         title={{
           es: 'Del primer mensaje al expediente completo',
@@ -56,6 +97,7 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
         items={[
           {
             icon: 'shield-check',
+            visual: iv.collects,
             t: { es: 'Recopila los datos del seguro', en: 'Collects insurance details' },
             d: {
               es: 'Aseguradora, número de póliza y titular, capturados en la misma conversación.',
@@ -64,6 +106,7 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
           },
           {
             icon: 'circle-question-mark',
+            visual: iv.coverage,
             t: { es: 'Resuelve dudas de cobertura', en: 'Clears coverage questions' },
             d: {
               es: 'Explica qué acepta tu clínica y qué necesita confirmar tu equipo antes de la cita.',
@@ -72,6 +115,7 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
           },
           {
             icon: 'clipboard-list',
+            visual: iv.intake,
             t: { es: 'Completa el intake', en: 'Completes intake' },
             d: {
               es: 'Historial, alergias, medicamentos y motivo de consulta, antes de la visita.',
@@ -80,6 +124,7 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
           },
           {
             icon: 'plane',
+            visual: iv.usPatients,
             t: { es: 'Pacientes de Estados Unidos', en: 'Patients from the United States' },
             d: {
               es: 'Responde en inglés sobre precios, cobertura de seguros dentales y logística transfronteriza.',
@@ -88,6 +133,7 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
           },
           {
             icon: 'siren',
+            visual: iv.escalates,
             t: { es: 'Escala lo complejo', en: 'Escalates the complex' },
             d: {
               es: 'Los casos fuera de guion pasan a tu equipo con todo el contexto de la conversación.',
@@ -96,6 +142,7 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
           },
           {
             icon: 'phone',
+            visual: iv.verifies,
             t: { es: 'Verifica con la aseguradora y sigue reclamaciones', en: 'Verifies with the insurer and tracks claims' },
             d: {
               es: 'Complemento de Seguros y reclamaciones: Sofía llama a la aseguradora para confirmar beneficios, vigencia y autorización previa, y da seguimiento al estatus de tus reclamaciones. $149 USD/mes + $2 por revisión.',
@@ -116,6 +163,7 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
         }}
         steps={[
           {
+            visual: insuranceStepVisuals[0],
             t: { es: 'El paciente pregunta', en: 'The patient asks' },
             d: {
               es: '"Do you take my insurance?" a las 9 pm desde San Diego. Sofía contesta en el momento.',
@@ -123,6 +171,7 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
             },
           },
           {
+            visual: insuranceStepVisuals[1],
             t: { es: 'Sofía arma el expediente', en: 'Sofía builds the file' },
             d: {
               es: 'Póliza, historial e intake completos en la conversación, en el idioma del paciente.',
@@ -130,6 +179,7 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
             },
           },
           {
+            visual: insuranceStepVisuals[2],
             t: { es: 'Tu equipo confirma', en: 'Your team confirms' },
             d: {
               es: 'Recibe todo organizado y la cita queda cerrada. Con el complemento de Seguros y reclamaciones, Sofía confirma la cobertura con la aseguradora por tu equipo.',
