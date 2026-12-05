@@ -22,6 +22,9 @@ function Hero() {
   return (
     <section className="relative bg-offwhite overflow-hidden pt-36 sm:pt-44 pb-20">
       <div className="section-container relative">
+        {/* Stacked on phones and tablets; from lg, copy left and art right */}
+        <div className="lg:grid lg:grid-cols-2 lg:items-center lg:gap-12">
+        <div className="lg:order-2">
         {/* Sofía at the front desk, and the call she just booked */}
         <HeroArt
           name="recepcionista"
@@ -39,7 +42,8 @@ function Hero() {
           }}
         />
 
-        <div className="text-center max-w-3xl mx-auto mt-12">
+        </div>
+        <div className="text-center max-w-3xl mx-auto mt-12 lg:mt-0 lg:text-left">
           {/* Intro line: the copy around the orb */}
           <p className="text-base sm:text-lg font-semibold text-teal mb-4">
             {t({
@@ -47,7 +51,7 @@ function Hero() {
               en: 'One receptionist, every channel, both languages.',
             })}
           </p>
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-charcoal leading-tight">
+          <h1 className="font-display text-4xl sm:text-5xl font-bold text-charcoal leading-tight">
           {t({
             es: 'Sofía contesta cada llamada y mensaje, ',
             en: 'Sofía answers every call and message, ',
@@ -62,7 +66,7 @@ function Hero() {
             en: 'In English and Spanish, on the channel your patient already uses. Never voicemail, never after-hours gaps. She books, reactivates, and follows up without adding to your front desk.',
           })}
         </p>
-        <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
+        <div className="mt-9 flex flex-wrap items-center justify-center gap-3 lg:justify-start">
           <a
             href={bookDemoUrl(lang)}
             className="inline-flex items-center bg-teal text-white font-semibold px-6 py-3.5 rounded-lg hover:bg-teal-dark transition-colors"
@@ -77,7 +81,7 @@ function Hero() {
           </a>
         </div>
         {/* Capability facts (truthful, not results claims) */}
-        <div className="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-6">
+        <div className="mt-12 grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-6">
           {[
             { v: '24/7', l: { es: 'Siempre disponible', en: 'Always on' } },
             { v: 'ES + EN', l: { es: 'Bilingüe nativa', en: 'Natively bilingual' } },
@@ -89,6 +93,7 @@ function Hero() {
               <div className="text-gray-500 text-sm mt-1">{t(s.l)}</div>
             </div>
           ))}
+        </div>
         </div>
         </div>
       </div>

@@ -87,14 +87,17 @@ export function FeatureHero({
             className="mx-auto w-full max-w-2xl lg:max-w-3xl h-auto select-none"
           />
         )}
-        {scene}
-        <div className={`text-center max-w-3xl mx-auto${image ? ' mt-5' : scene ? ' mt-12' : ''}`}>
+        {/* With a scene: stacked on phones and tablets, side by side from lg
+            (copy left, art right) so the headline and CTA sit above the fold */}
+        <div className={scene ? 'lg:grid lg:grid-cols-2 lg:items-center lg:gap-12' : ''}>
+        {scene && <div className="lg:order-2">{scene}</div>}
+        <div className={`text-center max-w-3xl mx-auto${image ? ' mt-5' : scene ? ' mt-12 lg:mt-0 lg:text-left' : ''}`}>
           <p className="text-base sm:text-lg font-semibold text-teal mb-4">{t(kicker)}</p>
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-charcoal leading-tight">
+          <h1 className={`font-display text-4xl sm:text-5xl font-bold text-charcoal leading-tight ${scene ? '' : 'lg:text-6xl'}`}>
             {t(title)} <span className="text-teal">{t(accent)}</span>
           </h1>
           <p className="text-gray-500 text-lg sm:text-xl mt-6 leading-relaxed">{t(sub)}</p>
-          <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
+          <div className={`mt-9 flex flex-wrap items-center justify-center gap-3${scene ? ' lg:justify-start' : ''}`}>
             <a
               href={bookDemoUrl(lang)}
               className="inline-flex items-center bg-teal text-white font-semibold px-6 py-3.5 rounded-lg hover:bg-teal-dark transition-colors"
@@ -109,7 +112,7 @@ export function FeatureHero({
             </a>
           </div>
           {/* Capability facts (truthful, not results claims) */}
-          <div className="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-6">
+          <div className={`mt-12 grid grid-cols-2 sm:grid-cols-4 gap-6${scene ? ' lg:grid-cols-2' : ''}`}>
             {facts.map((s, i) => (
               <div key={i}>
                 <div className="font-display text-3xl font-bold text-teal">{s.v}</div>
@@ -117,6 +120,7 @@ export function FeatureHero({
               </div>
             ))}
           </div>
+        </div>
         </div>
       </div>
     </section>
