@@ -16,7 +16,7 @@ import { agendaCapabilityVisuals, agendaStepVisuals } from './agendaVisuals';
 
 export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?: Lang }) {
   return (
-    <FeaturePageShell initialLang={initialLang}>
+    <FeaturePageShell initialLang={initialLang} pageId="feature-scheduling">
       <FeatureHero
         scene={
           <FeatureScene
