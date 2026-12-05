@@ -136,7 +136,7 @@ function PracticeBlocks() {
 
 export default function Solutions({ initialLang = 'es' }: { initialLang?: Lang }) {
   return (
-    <FeaturePageShell initialLang={initialLang}>
+    <FeaturePageShell initialLang={initialLang} pageId="solutions">
       <FeatureHero
         image={{
           src: '/feature-soluciones.webp',

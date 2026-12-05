@@ -16,7 +16,7 @@ import {
 
 export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?: Lang }) {
   return (
-    <FeaturePageShell initialLang={initialLang}>
+    <FeaturePageShell initialLang={initialLang} pageId="feature-insurance">
       <FeatureHero
         image={{
           src: '/feature-seguros.webp',
