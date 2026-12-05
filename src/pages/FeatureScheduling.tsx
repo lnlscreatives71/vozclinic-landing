@@ -8,7 +8,7 @@ import {
   MoreFeatures,
   FeatureCTA,
 } from './featureShared';
-import FeatureScene from '../components/FeatureScene';
+import HeroArt from '../components/HeroArt';
 import { agendaCapabilityVisuals, agendaStepVisuals } from './agendaVisuals';
 
 // Feature page: scheduling & reminders. Prerendered bilingual route
@@ -19,43 +19,13 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
     <FeaturePageShell initialLang={initialLang} pageId="feature-scheduling">
       <FeatureHero
         scene={
-          <FeatureScene
-            label={{
-              es: 'Ejemplo: una paciente pide cita por WhatsApp y Sofía la agenda en el calendario de la clínica',
-              en: 'Example: a patient asks for an appointment on WhatsApp and Sofía books it in the clinic calendar',
+          <HeroArt
+            name="agenda"
+            alt={{
+              es: 'Ilustración: Sofía, la recepcionista de VozClinic, confirma una cita en el calendario desde la recepción de una clínica dental',
+              en: 'Illustration: Sofía, VozClinic’s receptionist, confirms an appointment on the calendar at a dental clinic front desk',
             }}
-            channel={{ es: 'WhatsApp · En línea', en: 'WhatsApp · Online' }}
-            messages={[
-              {
-                from: 'patient',
-                time: '9:12 PM',
-                text: {
-                  es: 'Hola, ¿tienen espacio esta semana para una valoración de carillas?',
-                  en: 'Hi, do you have anything this week for a veneers consultation?',
-                },
-              },
-              {
-                from: 'sofia',
-                time: '9:12 PM',
-                text: {
-                  es: '¡Claro! Tengo jueves a las 10:00 AM o viernes a las 4:30 PM con la Dra. Ruiz. ¿Cuál le acomoda?',
-                  en: 'Of course! I have Thursday at 10:00 AM or Friday at 4:30 PM with Dr. Ruiz. Which works best for you?',
-                },
-              },
-              {
-                from: 'patient',
-                time: '9:13 PM',
-                text: { es: 'El viernes, por favor.', en: 'Friday, please.' },
-              },
-              {
-                from: 'sofia',
-                time: '9:13 PM',
-                text: {
-                  es: 'Listo, quedó agendada. Le envío la ubicación y un recordatorio un día antes.',
-                  en: 'Done, you’re booked. I’ll send you the location and a reminder the day before.',
-                },
-              },
-            ]}
+            cardSide="left"
             card={{
               icon: 'calendar-days',
               label: { es: 'Agenda · Viernes', en: 'Calendar · Friday' },

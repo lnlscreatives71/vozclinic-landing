@@ -4,7 +4,7 @@ import { useLang } from '../context/LangContext';
 
 /* Tiny product fragments for feature cards and steps: a calendar slot, a
    reminder with reply buttons, a checklist. Same language as the hero phone
-   mockup and FeatureScene: tokens only, one 8px radius, no shadows, text 11px
+   mockup and HeroArt: tokens only, one 8px radius, no shadows, text 11px
    or more with AA contrast. Each one sits on a light "screen" so it reads on
    both the charcoal and the light sections. Decorative: the card's own title
    and text carry the meaning, so screens are aria-hidden. */

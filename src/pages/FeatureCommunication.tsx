@@ -8,7 +8,7 @@ import {
   MoreFeatures,
   FeatureCTA,
 } from './featureShared';
-import FeatureScene from '../components/FeatureScene';
+import HeroArt from '../components/HeroArt';
 import { communicationCapabilityVisuals as cv, communicationStepVisuals } from './communicationVisuals';
 
 // Feature page: patient communication & reactivation. Prerendered bilingual
@@ -19,40 +19,13 @@ export default function FeatureCommunication({ initialLang = 'es' }: { initialLa
     <FeaturePageShell initialLang={initialLang} pageId="feature-communication">
       <FeatureHero
         scene={
-          <FeatureScene
-            label={{
-              es: 'Ejemplo: Sofía escribe por WhatsApp a una paciente que no ha regresado y la vuelve a agendar',
-              en: 'Example: Sofía messages a patient who stopped coming back on WhatsApp and books her again',
+          <HeroArt
+            name="comunicacion"
+            alt={{
+              es: 'Ilustración: Sofía, la recepcionista de VozClinic, envía mensajes a pacientes desde su computadora',
+              en: 'Illustration: Sofía, VozClinic’s receptionist, sends messages to patients from her laptop',
             }}
-            channel={{ es: 'WhatsApp · En línea', en: 'WhatsApp · Online' }}
-            messages={[
-              {
-                from: 'sofia',
-                time: '10:30 AM',
-                text: {
-                  es: 'Hola Laura, le escribe Sofía de la clínica de la Dra. Ruiz. Ya le toca su limpieza de cada seis meses. ¿Le busco un espacio?',
-                  en: 'Hi Laura, this is Sofía from Dr. Ruiz’s clinic. Your six-month cleaning is due. Shall I find you a time?',
-                },
-              },
-              {
-                from: 'patient',
-                time: '10:42 AM',
-                text: { es: '¡Sí! ¿Tienen algo el sábado?', en: 'Yes! Anything on Saturday?' },
-              },
-              {
-                from: 'sofia',
-                time: '10:42 AM',
-                text: {
-                  es: 'Tengo el sábado a las 11:00 AM. ¿Se lo aparto?',
-                  en: 'I have Saturday at 11:00 AM. Shall I hold it for you?',
-                },
-              },
-              {
-                from: 'patient',
-                time: '10:43 AM',
-                text: { es: 'Perfecto, gracias.', en: 'Perfect, thank you.' },
-              },
-            ]}
+            cardSide="left"
             card={{
               icon: 'repeat',
               label: { es: 'Reactivación', en: 'Reactivation' },

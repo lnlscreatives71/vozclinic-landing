@@ -55,7 +55,7 @@ export interface HeroImage {
 
 // Hero shared by the feature pages: same layout language as the flagship
 // receptionist page (teal kicker, display h1 with teal accent, CTA pair, facts
-// row). Pass `scene` (a FeatureScene) to show Sofía doing the job above the
+// row). Pass `scene` (a HeroArt) to show Sofía doing the job above the
 // copy, or `image` for a raster illustration; omit both for a text-only hero.
 export function FeatureHero({
   kicker,

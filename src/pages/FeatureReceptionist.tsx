@@ -6,7 +6,7 @@ import FloatingWhatsApp from '../components/FloatingWhatsApp';
 import Footer from '../components/Footer';
 import { bookDemoUrl, calculatorUrl } from '../utils/links';
 import { MoreFeatures, CapabilitiesSection, type CapabilityItem } from './featureShared';
-import FeatureScene from '../components/FeatureScene';
+import HeroArt from '../components/HeroArt';
 import { agendaCapabilityVisuals as av } from './agendaVisuals';
 import { communicationCapabilityVisuals as cv } from './communicationVisuals';
 import { insuranceCapabilityVisuals as iv } from './insuranceVisuals';
@@ -22,44 +22,14 @@ function Hero() {
   return (
     <section className="relative bg-offwhite overflow-hidden pt-36 sm:pt-44 pb-20">
       <div className="section-container relative">
-        {/* Sofía answering a late-night call */}
-        <FeatureScene
-          label={{
-            es: 'Ejemplo: Sofía contesta una llamada a las 11:48 de la noche y agenda una cita de urgencia',
-            en: 'Example: Sofía answers a call at 11:48 at night and books an urgent visit',
+        {/* Sofía at the front desk, and the call she just booked */}
+        <HeroArt
+          name="recepcionista"
+          alt={{
+            es: 'Ilustración: Sofía, la recepcionista de VozClinic, recibe a una paciente en el mostrador de una clínica dental',
+            en: 'Illustration: Sofía, VozClinic’s receptionist, checks in a patient at a dental clinic front desk',
           }}
-          channel={{ es: 'Llamada de voz · Transcripción', en: 'Voice call · Transcript' }}
-          messages={[
-            {
-              from: 'patient',
-              time: '11:48 PM',
-              text: {
-                es: 'Hola, se me rompió un diente y mañana regreso a San Diego. ¿Me pueden ver temprano?',
-                en: 'Hi, I broke a tooth and I head back to San Diego tomorrow. Can you see me early?',
-              },
-            },
-            {
-              from: 'sofia',
-              time: '11:48 PM',
-              text: {
-                es: 'Lo siento mucho. Tengo mañana a las 8:30 AM con el Dr. Salas. ¿Le aparto el espacio?',
-                en: 'I’m so sorry. I have tomorrow at 8:30 AM with Dr. Salas. Shall I hold it for you?',
-              },
-            },
-            {
-              from: 'patient',
-              time: '11:49 PM',
-              text: { es: 'Sí, por favor.', en: 'Yes, please.' },
-            },
-            {
-              from: 'sofia',
-              time: '11:49 PM',
-              text: {
-                es: 'Listo. Le envío la ubicación por WhatsApp.',
-                en: 'Done. I’ll send you the location on WhatsApp.',
-              },
-            },
-          ]}
+          cardSide="right"
           card={{
             icon: 'phone',
             label: { es: 'Llamada atendida · 11:48 PM', en: 'Call answered · 11:48 PM' },

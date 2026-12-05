@@ -8,7 +8,7 @@ import {
   MoreFeatures,
   FeatureCTA,
 } from './featureShared';
-import FeatureScene from '../components/FeatureScene';
+import HeroArt from '../components/HeroArt';
 import { practiceVisuals } from './solutionsVisuals';
 
 // Solutions by practice type: dental, med spa, cosmetic surgery, fertility. Prerendered
@@ -145,43 +145,13 @@ export default function Solutions({ initialLang = 'es' }: { initialLang?: Lang }
     <FeaturePageShell initialLang={initialLang} pageId="solutions">
       <FeatureHero
         scene={
-          <FeatureScene
-            label={{
-              es: 'Ejemplo: una clienta de medspa pregunta por su retoque y Sofía se lo agenda',
-              en: 'Example: a med spa client asks about her touch-up and Sofía books it',
+          <HeroArt
+            name="soluciones"
+            alt={{
+              es: 'Ilustración: Sofía, la recepcionista de VozClinic, recibe a una clienta en la recepción de un medspa',
+              en: 'Illustration: Sofía, VozClinic’s receptionist, welcomes a client at a med spa front desk',
             }}
-            channel={{ es: 'WhatsApp · En línea', en: 'WhatsApp · Online' }}
-            messages={[
-              {
-                from: 'patient',
-                time: '8:15 PM',
-                text: {
-                  es: 'Hola, ¿cuándo me toca mi siguiente retoque?',
-                  en: 'Hi, when is my next touch-up due?',
-                },
-              },
-              {
-                from: 'sofia',
-                time: '8:15 PM',
-                text: {
-                  es: 'Según su última visita, ya le toca. Tengo el jueves a las 5:00 PM. ¿Se lo aparto?',
-                  en: 'Based on your last visit, it’s due now. I have Thursday at 5:00 PM. Shall I hold it?',
-                },
-              },
-              {
-                from: 'patient',
-                time: '8:16 PM',
-                text: { es: 'Sí, perfecto.', en: 'Yes, perfect.' },
-              },
-              {
-                from: 'sofia',
-                time: '8:16 PM',
-                text: {
-                  es: 'Listo, quedó agendado. Le mando un recordatorio un día antes.',
-                  en: 'Done, you’re booked. I’ll send you a reminder the day before.',
-                },
-              },
-            ]}
+            cardSide="right"
             card={{
               icon: 'sparkles',
               label: { es: 'Medspa · Retoque', en: 'Med spa · Touch-up' },

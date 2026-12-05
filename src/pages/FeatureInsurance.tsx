@@ -8,7 +8,7 @@ import {
   MoreFeatures,
   FeatureCTA,
 } from './featureShared';
-import FeatureScene from '../components/FeatureScene';
+import HeroArt from '../components/HeroArt';
 import { insuranceCapabilityVisuals as iv, insuranceStepVisuals } from './insuranceVisuals';
 
 // Feature page: insurance verification & intake, the cross-border edge.
@@ -21,43 +21,13 @@ export default function FeatureInsurance({ initialLang = 'es' }: { initialLang?:
     <FeaturePageShell initialLang={initialLang} pageId="feature-insurance">
       <FeatureHero
         scene={
-          <FeatureScene
-            label={{
-              es: 'Ejemplo: un paciente de San Diego pregunta por su seguro a las 9 de la noche y Sofía arma su expediente',
-              en: 'Example: a patient in San Diego asks about insurance at 9 pm and Sofía builds the patient file',
+          <HeroArt
+            name="seguros"
+            alt={{
+              es: 'Un teléfono con una conversación de WhatsApp entre un paciente de San Diego y VozClinic, sobre un mapa de la frontera entre Estados Unidos y México',
+              en: 'A phone showing a WhatsApp conversation between a patient in San Diego and VozClinic, over a map of the US–Mexico border',
             }}
-            channel={{ es: 'WhatsApp · En línea', en: 'WhatsApp · Online' }}
-            messages={[
-              {
-                from: 'patient',
-                time: '9:04 PM',
-                text: {
-                  es: 'Hola, vivo en San Diego. ¿Aceptan mi seguro dental para un implante?',
-                  en: 'Hi, I live in San Diego. Do you take my dental insurance for an implant?',
-                },
-              },
-              {
-                from: 'sofia',
-                time: '9:04 PM',
-                text: {
-                  es: 'Aceptamos planes PPO. ¿Me comparte el nombre de su plan y su número de póliza?',
-                  en: 'We accept PPO plans. Could you share your plan name and policy number?',
-                },
-              },
-              {
-                from: 'patient',
-                time: '9:06 PM',
-                text: { es: 'Claro, aquí está la foto de mi tarjeta.', en: 'Sure, here’s a photo of my card.' },
-              },
-              {
-                from: 'sofia',
-                time: '9:06 PM',
-                text: {
-                  es: 'Gracias, ya quedó en su expediente. El equipo confirma su cobertura antes de la cita.',
-                  en: 'Thank you, it’s in your file. Our team confirms your coverage before the visit.',
-                },
-              },
-            ]}
+            cardSide="left"
             card={{
               icon: 'shield-check',
               label: { es: 'Expediente · Paciente nuevo', en: 'Patient file · New patient' },
