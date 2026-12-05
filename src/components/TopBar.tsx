@@ -35,6 +35,7 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
 
   // The contact form lives at the bottom of the home page in each language.
   const contactHref = lang === 'en' ? '/en/#contacto' : '/#contacto';
+  const channelsHref = lang === 'en' ? '/channels/' : '/canales/';
 
   const otherLang = lang === 'es'
     ? { href: langHrefs.en, hrefLang: 'en', label: 'English' }
@@ -92,6 +93,9 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
           </div>
           <a href={solutionsPage.path[lang]} className="inline-flex items-center min-h-[44px] hover:text-teal transition-colors">
             {t({ es: 'Soluciones', en: 'Solutions' })}
+          </a>
+          <a href={channelsHref} className="inline-flex items-center min-h-[44px] hover:text-teal transition-colors">
+            {t({ es: 'Canales', en: 'Channels' })}
           </a>
           <a href={calculatorUrl(lang)} className="inline-flex items-center min-h-[44px] hover:text-teal transition-colors">
             {t({ es: 'Calculadora', en: 'Calculator' })}
@@ -181,6 +185,9 @@ export default function TopBar({ langHrefs = HOME_HREFS }: { langHrefs?: LangHre
                 <div className="my-2 border-t border-gray-100" />
                 <a href={solutionsPage.path[lang]} className="block rounded-lg px-3 py-2.5 hover:bg-teal/5 transition-colors">
                   {t({ es: 'Soluciones', en: 'Solutions' })}
+                </a>
+                <a href={channelsHref} className="block rounded-lg px-3 py-2.5 hover:bg-teal/5 transition-colors">
+                  {t({ es: 'Canales', en: 'Channels' })}
                 </a>
                 <a href={calculatorUrl(lang)} className="block rounded-lg px-3 py-2.5 hover:bg-teal/5 transition-colors">
                   {t({ es: 'Calculadora', en: 'Calculator' })}
