@@ -91,7 +91,7 @@ Yes. It is bilingual by design, identifies the patient's language, and responds 
 
 ## VozClinic is available now
 
-VozClinic is live and open to clinics today. Book a 25-minute demo and watch Sofía handle your clinic's real after-hours cases in English and Spanish, and if it fits you can start onboarding the same week. Sign up in December and there's no setup fee ($399 USD).
+VozClinic is live and open to clinics today. Book a 25-minute demo and watch Sofía handle your clinic's real after-hours cases in English and Spanish, and if it fits you can start onboarding the same week.
 
 [Book a demo →](/book-demo/)
 

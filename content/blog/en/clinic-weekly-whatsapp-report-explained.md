@@ -110,7 +110,7 @@ A spike usually clusters around one new thing, a service you just started offeri
 
 ## VozClinic is available now
 
-VozClinic is available now. Book a 25-minute demo. Sign up in December and there's no setup fee ($399 USD). Ask to see a sample weekly report and the daily summary, so you know exactly what you will be reading every Monday, at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic is available now. Book a 25-minute demo. Ask to see a sample weekly report and the daily summary, so you know exactly what you will be reading every Monday, at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
 [Book a demo →](/book-demo/)
 

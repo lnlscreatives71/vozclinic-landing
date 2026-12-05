@@ -88,7 +88,7 @@ The agent answers logistics, inclusions, and scheduling, and it is explicitly bu
 
 ## VozClinic is available now
 
-VozClinic is available now, and your clinic can sign up today. Book a 25-minute demo. Sign up in December and there's no setup fee ($399 USD). See how a bilingual voice agent handles your cross-border cosmetic surgery inquiries at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic is available now, and your clinic can sign up today. Book a 25-minute demo. See how a bilingual voice agent handles your cross-border cosmetic surgery inquiries at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
 <script type="application/ld+json">
 {

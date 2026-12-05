@@ -89,7 +89,7 @@ VozClinic arranca en $299 USD al mes para un doctor y una ubicación, con planes
 
 ## VozClinic ya está disponible
 
-VozClinic está en vivo y abierto para las clínicas hoy. Agenda una demo de 25 minutos y observa a Sofía atender los casos reales de tu clínica en español e inglés, y si te queda puedes arrancar el onboarding esa misma semana, con la mayoría de las clínicas contestando pacientes en vivo en cerca de una semana. Si contratas en diciembre, no pagas la implementación ($399 USD).
+VozClinic está en vivo y abierto para las clínicas hoy. Agenda una demo de 25 minutos y observa a Sofía atender los casos reales de tu clínica en español e inglés, y si te queda puedes arrancar el onboarding esa misma semana, con la mayoría de las clínicas contestando pacientes en vivo en cerca de una semana.
 
 [Agenda una demo →](/agendar-demo/)
 

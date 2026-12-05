@@ -91,7 +91,7 @@ Sí. Es bilingüe por diseño, identifica el idioma del paciente, y responde de 
 
 ## VozClinic ya está disponible
 
-VozClinic está en vivo y abierto para las clínicas hoy. Agenda una demo de 25 minutos y observa a Sofía atender los casos reales de tu clínica fuera de horario, en español e inglés, y si te queda puedes arrancar el onboarding esa misma semana. Si contratas en diciembre, no pagas la implementación ($399 USD).
+VozClinic está en vivo y abierto para las clínicas hoy. Agenda una demo de 25 minutos y observa a Sofía atender los casos reales de tu clínica fuera de horario, en español e inglés, y si te queda puedes arrancar el onboarding esa misma semana.
 
 [Agenda una demo →](/agendar-demo/)
 

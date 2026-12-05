@@ -89,7 +89,7 @@ VozClinic starts at $299 USD per month for a single doctor and location, with hi
 
 ## VozClinic is available now
 
-VozClinic is live and open to clinics today. Book a 25-minute demo and watch Sofía handle your clinic's real cases in English and Spanish, and if it fits you can start onboarding the same week, with most clinics answering live patients within about a week. Sign up in December and there's no setup fee ($399 USD).
+VozClinic is live and open to clinics today. Book a 25-minute demo and watch Sofía handle your clinic's real cases in English and Spanish, and if it fits you can start onboarding the same week, with most clinics answering live patients within about a week.
 
 [Book a demo →](/book-demo/)
 
