@@ -135,30 +135,43 @@ export function CapabilitiesSection({
   title: B;
   sub?: B;
   items: CapabilityItem[];
-  bg?: 'offwhite' | 'white';
+  bg?: 'offwhite' | 'white' | 'dark';
 }) {
   const { t } = useLang();
+  // 'dark' puts the section on the charcoal canvas (white headings, cards on
+  // the dark surface) to break up the light page.
+  const dark = bg === 'dark';
   return (
-    <section className={`${bg === 'white' ? 'bg-white' : 'bg-offwhite'} py-24`}>
+    <section className={`${dark ? 'bg-charcoal' : bg === 'white' ? 'bg-white' : 'bg-offwhite'} py-24`}>
       <div className="section-container">
         <div className="text-center max-w-2xl mx-auto mb-14">
-          <span className="text-teal text-xs font-bold tracking-widest uppercase">{t(kicker)}</span>
-          <h2 className="font-display text-3xl sm:text-4xl font-bold text-charcoal mt-3 leading-tight">
+          <span className={`${dark ? 'text-teal-light' : 'text-teal'} text-xs font-bold tracking-widest uppercase`}>
+            {t(kicker)}
+          </span>
+          <h2 className={`font-display text-3xl sm:text-4xl font-bold mt-3 leading-tight ${dark ? 'text-white' : 'text-charcoal'}`}>
             {t(title)}
           </h2>
-          {sub && <p className="text-gray-500 mt-4">{t(sub)}</p>}
+          {sub && <p className={`mt-4 ${dark ? 'text-gray-300' : 'text-gray-500'}`}>{t(sub)}</p>}
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {items.map((it, i) => (
             <div
               key={i}
-              className="bg-white border border-gray-100 rounded-lg p-6 hover:border-teal/30 transition-all"
+              className={`rounded-lg p-6 transition-all ${
+                dark
+                  ? 'bg-charcoal-light border border-white/10'
+                  : 'bg-white border border-gray-100 hover:border-teal/30'
+              }`}
             >
-              <div className="w-11 h-11 grid place-items-center rounded-lg bg-teal/10 text-teal mb-4">
+              <div
+                className={`w-11 h-11 grid place-items-center rounded-lg mb-4 ${
+                  dark ? 'bg-teal-light text-teal-dark' : 'bg-teal/10 text-teal'
+                }`}
+              >
                 <Icon name={it.icon} />
               </div>
-              <h3 className="font-semibold text-charcoal mb-1.5">{t(it.t)}</h3>
-              <p className="text-gray-500 text-sm leading-relaxed">{t(it.d)}</p>
+              <h3 className={`font-semibold mb-1.5 ${dark ? 'text-white' : 'text-charcoal'}`}>{t(it.t)}</h3>
+              <p className={`text-sm leading-relaxed ${dark ? 'text-gray-300' : 'text-gray-500'}`}>{t(it.d)}</p>
             </div>
           ))}
         </div>

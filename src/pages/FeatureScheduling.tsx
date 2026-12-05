@@ -82,6 +82,7 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
         ]}
       />
       <CapabilitiesSection
+        bg="dark"
         kicker={{ es: 'Qué hace Sofía', en: 'What Sofía does' }}
         title={{ es: 'Tu agenda, administrada de punta a punta', en: 'Your calendar, managed end to end' }}
         items={[
