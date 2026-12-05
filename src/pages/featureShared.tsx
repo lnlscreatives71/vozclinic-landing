@@ -50,8 +50,8 @@ export interface HeroImage {
 
 // Hero shared by the feature pages: same layout language as the flagship
 // receptionist page (teal kicker, display h1 with teal accent, CTA pair, facts
-// row). Pass `image` to show a transparent orb illustration above the copy (as
-// on the receptionist page); omit it for a text-only hero.
+// row). Pass `scene` (a FeatureScene) to show Sofía doing the job above the
+// copy, or `image` for a raster illustration; omit both for a text-only hero.
 export function FeatureHero({
   kicker,
   title,
@@ -59,6 +59,7 @@ export function FeatureHero({
   sub,
   facts,
   image,
+  scene,
 }: {
   kicker: B;
   title: B;
@@ -66,6 +67,7 @@ export function FeatureHero({
   sub: B;
   facts: HeroFact[];
   image?: HeroImage;
+  scene?: ReactNode;
 }) {
   const { lang, t } = useLang();
   return (
@@ -80,7 +82,8 @@ export function FeatureHero({
             className="mx-auto w-full max-w-2xl lg:max-w-3xl h-auto select-none"
           />
         )}
-        <div className={`text-center max-w-3xl mx-auto${image ? ' mt-5' : ''}`}>
+        {scene}
+        <div className={`text-center max-w-3xl mx-auto${image ? ' mt-5' : scene ? ' mt-12' : ''}`}>
           <p className="text-base sm:text-lg font-semibold text-teal mb-4">{t(kicker)}</p>
           <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-charcoal leading-tight">
             {t(title)} <span className="text-teal">{t(accent)}</span>

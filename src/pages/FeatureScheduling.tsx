@@ -8,6 +8,7 @@ import {
   MoreFeatures,
   FeatureCTA,
 } from './featureShared';
+import FeatureScene from '../components/FeatureScene';
 
 // Feature page: scheduling & reminders. Prerendered bilingual route
 // (/funciones/agenda/, /en/features/scheduling/), see manifest.ts + routes.tsx.
@@ -16,15 +17,53 @@ export default function FeatureScheduling({ initialLang = 'es' }: { initialLang?
   return (
     <FeaturePageShell initialLang={initialLang}>
       <FeatureHero
-        image={{
-          src: '/feature-agenda.webp',
-          width: 1264,
-          height: 848,
-          alt: {
-            es: 'Sofía, la recepcionista de IA de VozClinic, conectada a la agenda de citas, los recordatorios, el reagendado, las confirmaciones y las cancelaciones',
-            en: 'Sofía, VozClinic’s AI receptionist, connected to appointment booking, reminders, reschedules, confirmations, and cancellations',
-          },
-        }}
+        scene={
+          <FeatureScene
+            label={{
+              es: 'Ejemplo: una paciente pide cita por WhatsApp y Sofía la agenda en el calendario de la clínica',
+              en: 'Example: a patient asks for an appointment on WhatsApp and Sofía books it in the clinic calendar',
+            }}
+            channel={{ es: 'WhatsApp · En línea', en: 'WhatsApp · Online' }}
+            messages={[
+              {
+                from: 'patient',
+                time: '9:12 PM',
+                text: {
+                  es: 'Hola, ¿tienen espacio esta semana para una valoración de carillas?',
+                  en: 'Hi, do you have anything this week for a veneers consultation?',
+                },
+              },
+              {
+                from: 'sofia',
+                time: '9:12 PM',
+                text: {
+                  es: '¡Claro! Tengo jueves a las 10:00 AM o viernes a las 4:30 PM con la Dra. Ruiz. ¿Cuál le acomoda?',
+                  en: 'Of course! I have Thursday at 10:00 AM or Friday at 4:30 PM with Dr. Ruiz. Which works best for you?',
+                },
+              },
+              {
+                from: 'patient',
+                time: '9:13 PM',
+                text: { es: 'El viernes, por favor.', en: 'Friday, please.' },
+              },
+              {
+                from: 'sofia',
+                time: '9:13 PM',
+                text: {
+                  es: 'Listo, quedó agendada. Le envío la ubicación y un recordatorio un día antes.',
+                  en: 'Done, you’re booked. I’ll send you the location and a reminder the day before.',
+                },
+              },
+            ]}
+            card={{
+              icon: 'calendar-days',
+              label: { es: 'Agenda · Viernes', en: 'Calendar · Friday' },
+              title: { es: '4:30 PM · Valoración de carillas', en: '4:30 PM · Veneers consultation' },
+              detail: { es: 'Paciente nueva · Dra. Ruiz', en: 'New patient · Dr. Ruiz' },
+              status: { es: 'Confirmada', en: 'Confirmed' },
+            }}
+          />
+        }
         kicker={{ es: 'Agenda y recordatorios', en: 'Scheduling & reminders' }}
         title={{
           es: 'Citas agendadas, confirmadas y recuperadas,',
