@@ -13,7 +13,7 @@ import { websiteParticipantAttributes } from '@/lib/website-token';
 // `vozclinic` agent dispatch into room_config before POSTing here.
 const tokenSource = TokenSource.endpoint('/api/livekit-token');
 
-// VozClinic teal so the orb is on-brand (was LiveKit's default cyan #1FD5F9).
+// VozClinic teal so the orb is on-brand (was LiveKit's default cyan).
 const AURA_COLOR = '#008080';
 const AURA_CLASS = 'aspect-square size-auto w-full max-w-[240px] sm:max-w-[280px] mx-auto';
 

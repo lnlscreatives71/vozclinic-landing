@@ -78,7 +78,7 @@ export default function Contact() {
               {t({ es: 'O escríbenos directo:', en: 'Or reach us directly:' })}
             </p>
             <a href={waUrl} className="flex items-center gap-3 text-charcoal font-semibold hover:text-teal transition-colors">
-              <span className="w-9 h-9 rounded-full bg-[#25D366]/15 text-[#1a9e4b] flex items-center justify-center" aria-hidden="true">WA</span>
+              <span className="w-9 h-9 rounded-full bg-whatsapp/15 text-whatsapp-deep flex items-center justify-center" aria-hidden="true">WA</span>
               WhatsApp
             </a>
             <a href="mailto:hola@vozclinic.com" className="flex items-center gap-3 text-charcoal font-semibold hover:text-teal transition-colors">

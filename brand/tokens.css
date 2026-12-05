@@ -25,6 +25,12 @@
   --vc-accent-2: #C9A961;        /* gold: links on dark, premium badges. Never a fill under white text */
   --vc-accent-2-deep: #B8943E;   /* gold-muted */
   --vc-whatsapp: #25D366;        /* third-party mark: WhatsApp button only */
+  --vc-whatsapp-hover: #1EBE57;  /* WhatsApp button hover */
+  --vc-whatsapp-deep: #1A9E4B;   /* WhatsApp green as text on its own tint */
+
+  /* Status: positive and negative values, form errors. Not decoration. */
+  --vc-success: #157A50;         /* 5.6:1 on white */
+  --vc-error: #C0492B;           /* 5.0:1 on white */
 
   /* Type: DM Sans everywhere, weights 400 and 700 */
   --vc-font-display: "DM Sans", system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;

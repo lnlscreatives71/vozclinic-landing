@@ -16,6 +16,9 @@
   --color-charcoal-light: var(--vc-dark-surface);
   --color-gold: var(--vc-accent-2);
   --color-gold-muted: var(--vc-accent-2-deep);
+  --color-whatsapp: var(--vc-whatsapp);
+  --color-whatsapp-hover: var(--vc-whatsapp-hover);
+  --color-whatsapp-deep: var(--vc-whatsapp-deep);
 
   --font-sans: var(--vc-font-body);
   /* One corner radius (8px) and one shadow, both from brand/tokens.css.

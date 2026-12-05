@@ -19,7 +19,7 @@ export default function FloatingWhatsApp() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label={label}
-      className="fixed bottom-5 right-5 z-50 inline-flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] text-white shadow-float hover:bg-[#1ebe57] transition-colors focus-visible:outline-3 focus-visible:outline-white focus-visible:shadow-[0_0_0_6px_#1F2937]"
+      className="fixed bottom-5 right-5 z-50 inline-flex items-center justify-center w-14 h-14 rounded-full bg-whatsapp text-white shadow-float hover:bg-whatsapp-hover transition-colors focus-visible:outline-3 focus-visible:outline-white focus-visible:shadow-[0_0_0_6px_#1F2937]"
     >
       <svg
         viewBox="0 0 32 32"

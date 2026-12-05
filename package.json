@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && npm run build:client && npm run build:server && npm run prerender && npm run build:blog && npm run build:chrome && npm run build:sitemap",
+    "build": "npm run check:brand && tsc -b && npm run build:client && npm run build:server && npm run prerender && npm run build:blog && npm run build:chrome && npm run build:sitemap",
     "build:client": "vite build",
     "build:server": "vite build --ssr src/entry-server.tsx --outDir dist-server",
     "prerender": "node scripts/prerender.mjs",
@@ -14,7 +14,8 @@
     "build:sitemap": "node scripts/build-sitemap.mjs",
     "lint": "eslint .",
     "test": "node --experimental-strip-types --import ./tests/resolve-ts.mjs --test tests/*.test.ts",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "check:brand": "node scripts/check-brand.mjs"
   },
   "dependencies": {
     "@livekit/components-react": "^2.9.21",
