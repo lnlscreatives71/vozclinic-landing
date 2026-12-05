@@ -49,7 +49,6 @@
 
   /* Hero */
   .vc-doc .hero{text-align:center;padding:26px 0 8px}
-  .vc-doc .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--vc-accent-hover);background:rgba(0,128,128,.08);padding:7px 14px;border-radius:999px;margin-bottom:18px}
   .vc-doc h1{font-family:var(--vc-font-display);font-weight:600;font-size:clamp(34px,5vw,56px);line-height:1.05;color:var(--navy);letter-spacing:-.01em}
   .vc-doc h1 .accent{color:var(--teal)}
   .vc-doc .sub{max-width:620px;margin:18px auto 0;color:var(--muted);font-size:18px}
@@ -125,7 +124,6 @@
 <main class="wrap">
 
   <div class="hero">
-    <span class="eyebrow" data-i="eyebrow">Calculadora de ROI</span>
     <h1><span data-i="h1a">¿Cuánto recupera tu clínica</span> <span class="accent" data-i="h1b">con Sofía?</span></h1>
     <p class="sub" data-i="sub">Mira cuántos ingresos recuperas y cuántas horas ahorras cuando Sofía contesta, agenda y reactiva pacientes 24/7.</p>
   </div>
@@ -258,7 +256,6 @@ const CAPTURE   = 1.00;  // share of lost appointments Sofía recovers
 /* ---------- i18n ---------- */
 const T = {
   es:{
-    eyebrow:"Calculadora de ROI",
     h1a:"¿Cuánto recupera tu clínica", h1b:"con Sofía?",
     sub:"Mira cuántos ingresos recuperas y cuántas horas ahorras cuando Sofía contesta, agenda y reactiva pacientes 24/7.",
     inputsTitle:"Datos de tu clínica",
@@ -282,7 +279,6 @@ const T = {
     warn:(b,a)=>`Con estos números contestas ${a} y agendas ${b}: no puedes agendar más citas de las que contestas. Sube las llamadas y mensajes o baja el % sin contestar. Calculamos con una tasa de cita de 100%.`
   },
   en:{
-    eyebrow:"ROI Calculator",
     h1a:"How much does your clinic", h1b:"recover with Sofía?",
     sub:"See the revenue you recover and the hours you save when Sofía answers, books, and reactivates patients 24/7.",
     inputsTitle:"Your clinic details",
