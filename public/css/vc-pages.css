@@ -16,11 +16,11 @@
   
   /* Borders */
   --border-card: rgba(229, 231, 235, 0.7);
-  --border-input: #D1D5DB;
+  --border-input: var(--vc-light-border);
   
   /* Accent & Semantic Colors */
-  --color-success: #15803D;    /* Semantic Green for YES fit */
-  --color-error: #DC2626;      /* Semantic Red for errors */
+  --color-success: var(--vc-success);
+  --color-error: var(--vc-error);
   --accent-gold: var(--vc-accent-2);      /* Gold reserved for premium moments */
   
   /* Layout constraints */
