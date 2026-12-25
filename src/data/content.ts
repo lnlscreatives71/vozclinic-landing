@@ -351,8 +351,8 @@ export const faq = {
     {
       q: { es: '¿Quién hace los cambios al agente después de los primeros 7 días?', en: 'Who handles changes to the agent after the first 7 days?' } as Bilingual,
       a: {
-        es: 'Yo. Si necesitas cambiar algo en tu agente, me dices y yo lo hago. No tiene costo extra: está incluido en tu mensualidad.',
-        en: "I do. If you need something changed in your agent, tell me and I'll take care of it. There's no extra charge: it's included in your monthly fee.",
+        es: 'Yo. Si necesitas cambiar algo en la configuración de tu agente, me dices y yo lo hago. No tiene costo extra: está incluido en tu mensualidad.',
+        en: "I do. If you need a change to your agent's configuration or setup, tell me and I'll take care of it. There's no extra charge: it's included in your monthly fee.",
       } as Bilingual,
     },
     {
