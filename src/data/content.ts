@@ -349,6 +349,13 @@ export const faq = {
       } as Bilingual,
     },
     {
+      q: { es: '¿Quién hace los cambios al agente después de los primeros 7 días?', en: 'Who handles changes to the agent after the first 7 days?' } as Bilingual,
+      a: {
+        es: 'Yo. Si necesitas cambiar algo en tu agente, me dices y yo lo hago. No tiene costo extra: está incluido en tu mensualidad.',
+        en: "I do. If you need something changed in your agent, tell me and I'll take care of it. There's no extra charge: it's included in your monthly fee.",
+      } as Bilingual,
+    },
+    {
       q: { es: '¿Cumple con la ley mexicana de protección de datos?', en: 'Does it comply with Mexican data protection law?' } as Bilingual,
       a: {
         es: 'Sí. Cumplimos con la LFPDPPP, la ley mexicana de protección de datos: consentimiento del paciente capturado en la conversación, Aviso de Privacidad publicado, registros auditables, y nunca compartimos datos con terceros.',
