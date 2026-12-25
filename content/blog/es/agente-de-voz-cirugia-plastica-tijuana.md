@@ -88,7 +88,7 @@ El agente contesta logística, inclusiones y agenda, y está hecho explícitamen
 
 ## VozClinic ya está disponible
 
-VozClinic ya está disponible y tu clínica puede contratar hoy. Agenda una demo de 25 minutos. Si contratas en diciembre, no pagas la implementación ($399 USD). Ve cómo un agente de voz bilingüe atiende tus consultas de cirugía plástica del otro lado en [www.vozclinic.com](https://www.vozclinic.com), o manda tus preguntas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic ya está disponible y tu clínica puede contratar hoy. Agenda una demo de 25 minutos. Ve cómo un agente de voz bilingüe atiende tus consultas de cirugía plástica del otro lado en [www.vozclinic.com](https://www.vozclinic.com), o manda tus preguntas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
 <script type="application/ld+json">
 {

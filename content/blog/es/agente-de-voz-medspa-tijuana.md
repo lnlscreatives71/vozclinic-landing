@@ -91,7 +91,7 @@ Sí, porque se mantiene dentro de una frontera estricta. Sofía contesta pregunt
 
 ## VozClinic ya está disponible
 
-VozClinic está en vivo y abierto para med spas hoy. Agenda una demo de 25 minutos y mira a Sofía atender los casos reales de tu spa en español e inglés, y si te acomoda puedes arrancar el onboarding esa misma semana, con la mayoría de las clínicas contestando clientes en vivo en aproximadamente una semana. Si contratas en diciembre, no pagas la implementación ($399 USD).
+VozClinic está en vivo y abierto para med spas hoy. Agenda una demo de 25 minutos y mira a Sofía atender los casos reales de tu spa en español e inglés, y si te acomoda puedes arrancar el onboarding esa misma semana, con la mayoría de las clínicas contestando clientes en vivo en aproximadamente una semana.
 
 [Agenda una demo →](/agendar-demo/)
 

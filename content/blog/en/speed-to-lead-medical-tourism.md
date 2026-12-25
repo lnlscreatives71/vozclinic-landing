@@ -79,7 +79,7 @@ No, and that is the point. VozClinic's agent answers the patient's real question
 
 ## VozClinic is available now
 
-VozClinic is live and open to clinics today. Book a 25-minute demo and watch Sofía answer your clinic's real inquiries in English and Spanish, in seconds, and if it fits you can start onboarding the same week, with most clinics answering live patients within about a week. Sign up in December and there's no setup fee ($399 USD).
+VozClinic is live and open to clinics today. Book a 25-minute demo and watch Sofía answer your clinic's real inquiries in English and Spanish, in seconds, and if it fits you can start onboarding the same week, with most clinics answering live patients within about a week.
 
 [Book a demo →](/book-demo/)
 

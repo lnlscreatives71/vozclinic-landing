@@ -77,7 +77,7 @@ VozClinic está hecho para cumplir la LFPDPPP: captura el consentimiento del pac
 
 ## VozClinic ya está disponible
 
-VozClinic ya está disponible. Agenda una demo de 25 minutos. Si contratas en diciembre, no pagas la implementación ($399 USD). Trae tu objeción más dura y escucha la respuesta honesta, y al agente mismo, en [www.vozclinic.com](https://www.vozclinic.com), o manda tus dudas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic ya está disponible. Agenda una demo de 25 minutos. Trae tu objeción más dura y escucha la respuesta honesta, y al agente mismo, en [www.vozclinic.com](https://www.vozclinic.com), o manda tus dudas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
 [Agenda una demo →](/agendar-demo/)
 

@@ -110,7 +110,7 @@ Un salto casi siempre se agrupa alrededor de una cosa nueva, un servicio que aca
 
 ## VozClinic ya está disponible
 
-VozClinic ya está disponible. Agenda una demo de 25 minutos. Si contratas en diciembre, no pagas la implementación ($399 USD). Pide ver un reporte semanal de ejemplo y el resumen diario, para que sepas exactamente qué vas a estar leyendo cada lunes, en [www.vozclinic.com](https://www.vozclinic.com), o manda tus preguntas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic ya está disponible. Agenda una demo de 25 minutos. Pide ver un reporte semanal de ejemplo y el resumen diario, para que sepas exactamente qué vas a estar leyendo cada lunes, en [www.vozclinic.com](https://www.vozclinic.com), o manda tus preguntas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
 [Agenda una demo →](/agendar-demo/)
 

@@ -77,7 +77,7 @@ VozClinic is built to be LFPDPPP-compliant: it captures patient consent in the c
 
 ## VozClinic is available now
 
-VozClinic is available now. Book a 25-minute demo. Sign up in December and there's no setup fee ($399 USD). Bring your toughest objection and hear the honest answer, and the agent itself, at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic is available now. Book a 25-minute demo. Bring your toughest objection and hear the honest answer, and the agent itself, at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
 [Book a demo →](/book-demo/)
 
