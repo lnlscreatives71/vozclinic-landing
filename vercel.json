@@ -6,6 +6,46 @@
   },
   "redirects": [
     {
+      "source": "/afiliados",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/afiliados/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/terminos-afiliados",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/terminos-afiliados/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/affiliates",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/affiliates/",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/affiliate-terms",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/affiliate-terms/",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
       "source": "/waitlist",
       "destination": "/book-demo/",
       "permanent": true

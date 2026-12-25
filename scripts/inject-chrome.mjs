@@ -23,8 +23,6 @@ const PAIRS = {
   recomienda: 'refer',
   'gracias-referido': 'thanks-referral',
   canales: 'channels',
-  afiliados: 'affiliates',
-  'terminos-afiliados': 'affiliate-terms',
 };
 // Each entry: source page in dist/, where to write it, its language, and
 // whether it uses the shared css/vc-pages.css (the 7b pages keep their own
@@ -40,7 +38,7 @@ PAGES.push(
   { src: 'calculadora', out: 'calculadora', hrefs: CALC },
   { src: 'calculadora', out: 'en/calculadora', lang: 'en', hrefs: CALC },
 );
-const OWN_CSS = new Set(['canales', 'channels', 'afiliados', 'affiliates', 'terminos-afiliados', 'affiliate-terms', 'calculadora']);
+const OWN_CSS = new Set(['canales', 'channels', 'calculadora']);
 
 const { renderChrome } = await import(pathToFileURL(path.join(root, 'dist-server', 'entry-server.js')).href);
 const MAIN_CSS = /<link rel="stylesheet"[^>]*href="(\/assets\/[^"]+\.css)"/.exec(

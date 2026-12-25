@@ -445,7 +445,6 @@ export const footerData = {
     label: { es: 'Empresa', en: 'Company' } as Bilingual,
     links: [
       { label: { es: 'Sobre nosotros', en: 'About us' } as Bilingual, href: '#' },
-      { label: { es: 'Afiliados', en: 'Affiliates' } as Bilingual, href: { es: '/afiliados/', en: '/affiliates/' } as Bilingual },
       { label: { es: 'Blog', en: 'Blog' } as Bilingual, href: '/blog/' },
       { label: { es: 'Contacto', en: 'Contact' } as Bilingual, href: { es: '/#contacto', en: '/en/#contacto' } as Bilingual },
     ],
