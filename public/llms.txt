@@ -86,8 +86,6 @@ All plans are month-to-month with no long-term contracts. Setup takes approximat
 - [Channels and Add-ons (Spanish)](https://www.vozclinic.com/canales/)
 - [Channels and Add-ons (English)](https://www.vozclinic.com/channels/)
 - [ROI Calculator](https://www.vozclinic.com/calculadora/)
-- [Affiliate Program (Spanish)](https://www.vozclinic.com/afiliados/)
-- [Affiliate Program (English)](https://www.vozclinic.com/affiliates/)
 - [Privacy Notice](https://www.vozclinic.com/aviso-de-privacidad/)
 
 ### Feature Deep-Dives
