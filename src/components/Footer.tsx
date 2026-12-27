@@ -79,11 +79,31 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <div className="border-t border-white/10 pt-6 flex flex-col lg:flex-row items-center justify-between gap-5">
           <p className="text-xs text-gray-400">
             © 2026 VozClinic.{' '}
             {t({ es: 'Todos los derechos reservados.', en: 'All rights reserved.' })}
           </p>
+          {/* LiveKit Startup Program badge (snippet supplied by LiveKit) */}
+          <a
+            href="https://livekit.com/startups?partnerRef=spa_eKKdzsLCurG9"
+            target="_blank"
+            rel="noopener"
+            className="relative block max-w-full"
+          >
+            <img
+              src="https://livekit.com/startups/badge/livekit-startups-badge-dark.png?pid=spa_eKKdzsLCurG9"
+              alt="LiveKit Startup Program member"
+              className="w-[280px] max-w-full h-auto"
+              width="361"
+              height="73"
+              loading="lazy"
+            />
+            <span aria-hidden="true" className="sr-only">LiveKit Startup Program member</span>
+            <span className="sr-only">
+              LiveKit is an open source cloud platform for voice, video, and physical AI
+            </span>
+          </a>
           <div className="flex items-center gap-2.5">
             <span className="relative flex h-3 w-3" aria-label="Online">
               <span className="absolute inline-flex h-full w-full rounded-full bg-teal opacity-70 animate-ping" />
