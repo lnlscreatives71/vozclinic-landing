@@ -95,7 +95,7 @@ Sí. VozClinic opera bajo la LFPDPPP, la ley mexicana de protección de datos, c
 
 ## VozClinic ya está disponible
 
-VozClinic está en vivo y abierto a clínicas hoy. Agenda una demo de 25 minutos y mira a Sofía manejar los casos reales de tu clínica en español e inglés, y si te convence puedes empezar el onboarding esa misma semana, con la mayoría de las clínicas contestando a pacientes en vivo en aproximadamente una semana. Si contratas en diciembre, no pagas la implementación ($399 USD).
+VozClinic está en vivo y abierto a clínicas hoy. Agenda una demo de 25 minutos y mira a Sofía manejar los casos reales de tu clínica en español e inglés, y si te convence puedes empezar el onboarding esa misma semana, con la mayoría de las clínicas contestando a pacientes en vivo en aproximadamente una semana.
 
 [Agenda una demo →](/agendar-demo/)
 

@@ -85,7 +85,7 @@ El agente la escala a tu equipo en segundos. Sofía maneja preguntas rutinarias 
 
 ## VozClinic ya está disponible
 
-VozClinic está en vivo y abierto para clínicas dentales hoy. Agenda una demo de 25 minutos y mira a Sofía atender los casos reales de tu clínica en español e inglés, y si te acomoda puedes arrancar el onboarding esa misma semana, con la mayoría de las clínicas contestando pacientes en vivo en aproximadamente una semana. Si contratas en diciembre, no pagas la implementación ($399 USD).
+VozClinic está en vivo y abierto para clínicas dentales hoy. Agenda una demo de 25 minutos y mira a Sofía atender los casos reales de tu clínica en español e inglés, y si te acomoda puedes arrancar el onboarding esa misma semana, con la mayoría de las clínicas contestando pacientes en vivo en aproximadamente una semana.
 
 [Agenda una demo →](/agendar-demo/)
 

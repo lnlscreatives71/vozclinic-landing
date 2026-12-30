@@ -293,18 +293,6 @@ export const pricing = {
     es: 'Detalles de cobro, conversaciones y tipo de cambio en los Términos',
     en: 'Billing, conversation and exchange-rate details are in our Terms',
   } as Bilingual,
-  // December 2026 promotion. Hidden automatically after `promoEnds`
-  // (end of Dec 31, 2026, Tijuana time). Remove or replace once it expires.
-  promoEnds: '2027-01-01T00:00:00-08:00',
-  promo: {
-    title: { es: 'Promoción de diciembre', en: 'December offer' } as Bilingual,
-    body: {
-      es: 'Firma tu orden de servicio a más tardar el 31 de diciembre de 2026 (hora de Tijuana) y no pagas la implementación ($399 USD). Para clínicas nuevas, una vez por clínica. Los complementos se cobran a su precio normal.',
-      en: 'Sign your service order by December 31, 2026 (Tijuana time) and there\'s no setup fee: the $399 USD implementation fee is waived. New clinics, once per clinic. Add-ons are billed at their regular price.',
-    } as Bilingual,
-    cta: { es: 'Agenda tu demo →', en: 'Book your demo →' } as Bilingual,
-    footerNote: { es: ' Sin costo con la promoción de diciembre.', en: ' Waived under the December offer.' } as Bilingual,
-  },
 };
 
 // ──────────────────────────────────────────────────────────────

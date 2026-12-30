@@ -93,7 +93,7 @@ La HIPAA es una ley de Estados Unidos, y VozClinic está hecho para clínicas qu
 
 ## VozClinic ya está disponible
 
-VozClinic ya está disponible. Agenda una demo de 25 minutos. Si contratas en diciembre, no pagas la implementación ($399 USD). Mira exactamente cómo el agente captura el consentimiento, trabaja bajo tu aviso de privacidad y registra cada conversación en [www.vozclinic.com](https://www.vozclinic.com), o manda tus dudas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic ya está disponible. Agenda una demo de 25 minutos. Mira exactamente cómo el agente captura el consentimiento, trabaja bajo tu aviso de privacidad y registra cada conversación en [www.vozclinic.com](https://www.vozclinic.com), o manda tus dudas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
 [Agenda una demo →](/agendar-demo/)
 

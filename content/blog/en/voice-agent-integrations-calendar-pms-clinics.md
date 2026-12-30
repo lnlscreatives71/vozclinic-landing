@@ -95,7 +95,7 @@ About 48 hours to set up the connection, followed by a 90-minute training sessio
 
 ## VozClinic is available now
 
-VozClinic is available now. Book a 25-minute demo. Sign up in December and there's no setup fee ($399 USD). Bring the name of the calendar and software you run, and see the agent book a real appointment into it at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic is available now. Book a 25-minute demo. Bring the name of the calendar and software you run, and see the agent book a real appointment into it at [www.vozclinic.com](https://www.vozclinic.com), or send your questions to [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
 [Book a demo →](/book-demo/)
 

@@ -95,7 +95,7 @@ Unas 48 horas en dejar lista la conexión, seguidas de una sesión de capacitaci
 
 ## VozClinic ya está disponible
 
-VozClinic ya está disponible. Agenda una demo de 25 minutos. Si contratas en diciembre, no pagas la implementación ($399 USD). Trae el nombre del calendario y el software que usas, y mira al agente agendar una cita real en él en [www.vozclinic.com](https://www.vozclinic.com), o manda tus dudas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
+VozClinic ya está disponible. Agenda una demo de 25 minutos. Trae el nombre del calendario y el software que usas, y mira al agente agendar una cita real en él en [www.vozclinic.com](https://www.vozclinic.com), o manda tus dudas a [hola@vozclinic.com](mailto:hola@vozclinic.com). Hecho en Tijuana.
 
 [Agenda una demo →](/agendar-demo/)
 
