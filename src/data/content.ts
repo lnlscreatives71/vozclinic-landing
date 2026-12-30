@@ -80,6 +80,36 @@ export const trustBand = {
 };
 
 // ──────────────────────────────────────────────────────────────
+// Partners — logo strip under the testimonial
+// ──────────────────────────────────────────────────────────────
+export const partners = {
+  heading: { es: 'Aliados', en: 'Partners' } as Bilingual,
+  items: [
+    {
+      name: 'Baja Health Cluster',
+      role: { es: 'Aliado estratégico', en: 'Strategic partner' } as Bilingual,
+      logo: {
+        es: '/img/partners/baja-health-cluster.webp',
+        en: '/img/partners/baja-health-cluster.webp',
+      } as Bilingual,
+      width: 507,
+      height: 288,
+    },
+    {
+      name: 'Fertilité',
+      role: { es: 'Clínica aliada', en: 'Partner clinic' } as Bilingual,
+      // The clinic supplies a separate logo lockup for each language.
+      logo: {
+        es: '/img/partners/fertilite-es.webp',
+        en: '/img/partners/fertilite-en.webp',
+      } as Bilingual,
+      width: 553,
+      height: 288,
+    },
+  ],
+};
+
+// ──────────────────────────────────────────────────────────────
 // Testimonial — Fertilité · Centro de Medicina Reproductiva (Dr. Walters)
 // ──────────────────────────────────────────────────────────────
 export const testimonial = {
